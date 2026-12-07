@@ -5,11 +5,12 @@ SAMPLES = ["SRR35571890", "SRR35571891", "SRR35571892", "SRR35571893", "SRR35571
 
 rule all:
     input:
-        # Fastp report
-        expand("results/fastp/{sample}.html", sample=SAMPLES),
-        # FastQC
-        expand("results/fastqc/{sample}_1_fastqc.html", sample=SAMPLES),
-        expand("results/fastqc/{sample}_2_fastqc.html", sample=SAMPLES),
+        # fastplong report
+        expand("results/fastplong/{sample}.html", sample=SAMPLES),
+        # NanoPlot
+        expand(
+            "results/nanoplot/{sample}/{sample}_NanoPlot-report.html", sample=SAMPLES
+        ),
         # Kraken
         expand("results/kraken/{sample}_kraken.out", sample=SAMPLES),
         expand("results/kraken2/{sample}_kraken2.out", sample=SAMPLES),
@@ -29,92 +30,53 @@ rule all:
         "results/gtdbtk/classify.done",
 
 
-rule bbduk:
+# Replaces bbduk + fastp
+rule fastplong:
     input:
-        infile1="raw_reads/{sample}_1.fastq.gz",
-        infile2="raw_reads/{sample}_2.fastq.gz",
+        infile1="raw_reads/{sample}.fastq",
+        adapters="pacbio_adapters.fa",
     output:
-        outfile1="results/bbduk/{sample}_1.bbduk.trim.fastq.gz",
-        outfile2="results/bbduk/{sample}_2.bbduk.trim.fastq.gz",
-        singletons="results/bbduk/{sample}_s.bbduk.trim.fastq.gz",
-    envmodules:
-        "tools",
-        "jdk/19",
-        "bbmap/38.90",
-    threads: 10
-    resources:
-        mem_gb=40,
-    params:
-        minlength=50,
-        time="results/bbduk/time.{sample}.log",
-    shell:
-        """
-        /usr/bin/time -v -o {params.time} bbduk.sh in={input.infile1} in2={input.infile2} out={output.outfile1} out2={output.outfile2} outs={output.singletons} threads={threads} minlength={params.minlength} k=19 kmin=11 ktrim=r qtrim=r trimq=20 minlength=50 overwrite=t tbo ziplevel=6 ref=/home/projects/co_23260/data/adaptors/adaptors.fa
-        """
-
-
-rule fastp:
-    input:
-        infile1="raw_reads/{sample}_1.fastq.gz",
-        infile2="raw_reads/{sample}_2.fastq.gz",
-    output:
-        out="results/fastp/{sample}_1.fastp.trim.fastq.gz",
-        out2="results/fastp/{sample}_2.fastp.trim.fastq.gz",
-        outs="results/fastp/{sample}_s.fastp.trim.fastq.gz",
-        html="results/fastp/{sample}.html",
-        json="results/fastp/{sample}.json",
-    envmodules:
-        "tools",
-        "fastp/0.23.2",
+        out="results/fastplong/{sample}.fastplong.trim.fastq.gz",
+        html="results/fastplong/{sample}.html",
+        json="results/fastplong/{sample}.json",
+    conda:
+        "envs/fastplong.yaml"
     threads: 10
     resources:
         mem_gb=20,
     params:
-        minlength=50,
-        outm="results/fastp/{sample}_m.fastp.trim.fastq.gz",
-        time="results/fastp/time.{sample}.log",
+        minlength=1000,
+        time="results/fastplong/time.{sample}.log",
     shell:
         """
-        /usr/bin/time -v -o {params.time} fastp -i {input.infile1} -I {input.infile2} -o {output.out} -O {output.out2} --merge --merged_out {params.outm} --unpaired1 {output.outs} --unpaired2 {output.outs} --thread {threads} --average_qual 20 --length_required {params.minlength} --cut_tail -h {output.html} -j {output.json} --overlap_diff_limit 1 --detect_adapter_for_pe
-        cat {params.outm} >>{output.outs}
-        rm {params.outm}
+        /usr/bin/time -v -o {params.time} fastplong -i {input.infile1} -o {output.out} -a {input.adapters} --thread {threads} --mean_qual 20 --length_required {params.minlength} -h {output.html} -j {output.json}
         """
 
 
-rule fastqc:
+# Replaces FastQC
+rule nanoplot:
     input:
-        "raw_reads/{sample}_1.fastq.gz",
-        "raw_reads/{sample}_2.fastq.gz",
-        "results/bbduk/{sample}_1.bbduk.trim.fastq.gz",
-        "results/bbduk/{sample}_2.bbduk.trim.fastq.gz",
-        "results/bbduk/{sample}_s.bbduk.trim.fastq.gz",
-        "results/fastp/{sample}_1.fastp.trim.fastq.gz",
-        "results/fastp/{sample}_2.fastp.trim.fastq.gz",
-        "results/fastp/{sample}_s.fastp.trim.fastq.gz",
+        "raw_reads/{sample}.fastq",
     output:
-        "results/fastqc/{sample}_1_fastqc.html",
-        "results/fastqc/{sample}_2_fastqc.html",
+        "results/nanoplot/{sample}/{sample}_NanoPlot-report.html",
     envmodules:
         "tools",
-        "perl/5.30.2",
-        "jdk/19",
-        "fastqc/0.11.9",
+        "nanoplot/1.47.1",
     threads: 10
     resources:
         mem_gb=10,
     params:
-        outdir="results/fastqc",
-        time="results/fastqc/time.{sample}.log",
+        outdir="results/nanoplot/{sample}",
+        time="results/nanoplot/time.{sample}.log",
     shell:
         """
-        /usr/bin/time -v -o {params.time} fastqc --threads {threads} -o {params.outdir} {input}
+        /usr/bin/time -v -o {params.time} NanoPlot --fastq {input} -t {threads} -o {params.outdir} -p {wildcards.sample}_ --N50 --loglength
         """
 
 
 rule kraken:
     input:
-        in1="results/bbduk/{sample}_1.bbduk.trim.fastq.gz",
-        in2="results/bbduk/{sample}_2.bbduk.trim.fastq.gz",
+        in0="results/fastplong/{sample}.fastplong.trim.fastq.gz",
     output:
         out="results/kraken/{sample}_kraken.out",
         report="results/kraken/{sample}_kraken.report",
@@ -129,15 +91,14 @@ rule kraken:
         db="/home/projects/co_23260/data/databases/minikraken_20171013_4GB",
     shell:
         """
-        /usr/bin/time -v -o {params.time} kraken --gzip-compressed --fastq-input --threads {threads} --db {params.db} --output {output.out} --paired {input.in1} {input.in2}
+        /usr/bin/time -v -o {params.time} kraken --gzip-compressed --fastq-input --threads {threads} --db {params.db} --output {output.out} {input.in0}
         kraken-report -db {params.db} {output.out} >{output.report}
         """
 
 
 rule kraken2:
     input:
-        in1="results/bbduk/{sample}_1.bbduk.trim.fastq.gz",
-        in2="results/bbduk/{sample}_2.bbduk.trim.fastq.gz",
+        in0="results/fastplong/{sample}.fastplong.trim.fastq.gz",
     output:
         out="results/kraken2/{sample}_kraken2.out",
         report="results/kraken2/{sample}_kraken2.report",
@@ -152,7 +113,7 @@ rule kraken2:
         db="/home/projects/co_23260/data/databases/minikraken2_v2_8GB_201904_UPDATE",
     shell:
         """
-        /usr/bin/time -v -o {params.time} kraken2 --report {output.report} --gzip-compressed --threads {threads} --db {params.db} --output {output.out} --paired {input.in1} {input.in2}
+        /usr/bin/time -v -o {params.time} kraken2 --report {output.report} --gzip-compressed --threads {threads} --db {params.db} --output {output.out} {input.in0}
         """
 
 
@@ -177,9 +138,7 @@ rule bracken:
 
 rule kma_resfinder:
     input:
-        R1="results/bbduk/{sample}_1.bbduk.trim.fastq.gz",
-        R2="results/bbduk/{sample}_2.bbduk.trim.fastq.gz",
-        S="results/bbduk/{sample}_s.bbduk.trim.fastq.gz",
+        U="results/fastplong/{sample}.fastplong.trim.fastq.gz",
     output:
         "results/kma_resfinder/{sample}/{sample}.mapstat",
     resources:
@@ -192,15 +151,13 @@ rule kma_resfinder:
         kma="/home/people/berluk/bin/kma",
     shell:
         """
-        /usr/bin/time -v -o {params.time} {params.kma} -ipe {input.R1} {input.R2} -i {input.S} -t_db {params.db} -o {params.outdir} -ef -reassign -ill -t {params.threads}
+        /usr/bin/time -v -o {params.time} {params.kma} -i {input.U} -t_db {params.db} -o {params.outdir} -ef -reassign -ont -t {params.threads}
         """
 
 
 rule kma_silva:
     input:
-        R1="results/bbduk/{sample}_1.bbduk.trim.fastq.gz",
-        R2="results/bbduk/{sample}_2.bbduk.trim.fastq.gz",
-        S="results/bbduk/{sample}_s.bbduk.trim.fastq.gz",
+        U="results/fastplong/{sample}.fastplong.trim.fastq.gz",
     output:
         "results/kma_silva/{sample}/{sample}.mapstat",
     resources:
@@ -213,21 +170,18 @@ rule kma_silva:
         kma="/home/people/berluk/bin/kma",
     shell:
         """
-        /usr/bin/time -v -o {params.time} {params.kma} -ipe {input.R1} {input.R2} -i {input.S} -t_db {params.db} -o {params.outdir} -ef -reassign -ill -t {params.threads} -mem_mode
+        /usr/bin/time -v -o {params.time} {params.kma} -i {input.U} -t_db {params.db} -o {params.outdir} -ef -reassign -ont -t {params.threads} -mem_mode
         """
 
 
 rule assembly:
     input:
-        in1="results/bbduk/{sample}_1.bbduk.trim.fastq.gz",
-        in2="results/bbduk/{sample}_2.bbduk.trim.fastq.gz",
-        singletons="results/bbduk/{sample}_s.bbduk.trim.fastq.gz",
+        in0="results/fastplong/{sample}.fastplong.trim.fastq.gz",
     output:
-        "results/assembly/{sample}/scaffolds.fasta",
+        "results/assembly/{sample}/contigs.fasta.gz",
     envmodules:
         "tools",
-        "anaconda3/2025.06-1",
-        "spades/4.0.0",
+        "metamdbg/0.3",
     threads: 40
     resources:
         mem_gb=180,
@@ -236,13 +190,13 @@ rule assembly:
         time="results/assembly/{sample}/time.log",
     shell:
         """
-        /usr/bin/time -v -o {params.time} metaspades.py -t {threads} -1 {input.in1} -2 {input.in2} -s {input.singletons} -k 27,47,67,87,107,127 --memory {resources.mem_gb} -o {params.outdir}
+        /usr/bin/time -v -o {params.time} metaMDBG asm --out-dir {params.outdir} --in-hifi {input.in0} --threads {threads}
         """
 
 
 rule rename:
     input:
-        infile="results/assembly/{sample}/scaffolds.fasta",
+        infile="results/assembly/{sample}/contigs.fasta.gz",
     output:
         outfile="results/assembly/{sample}/{sample}_scaffolds_gt1000bp.fa",
     envmodules:
@@ -260,15 +214,13 @@ rule rename:
 
 rule bbmap:
     input:
-        infile="results/bbduk/{sample}_1.bbduk.trim.fastq.gz",
-        infile2="results/bbduk/{sample}_2.bbduk.trim.fastq.gz",
+        infile="results/fastplong/{sample}.fastplong.trim.fastq.gz",
         ref="results/assembly/{sample}/{sample}_scaffolds_gt1000bp.fa",
     output:
         sam="results/bbmap/{sample}_mapped.sam",
     envmodules:
         "tools",
-        "jdk/19",
-        "bbmap/38.90",
+        "minimap2/2.6",
     threads: 20
     resources:
         mem_gb=90,
@@ -276,7 +228,7 @@ rule bbmap:
         time="results/bbmap/{sample}_time.log",
     shell:
         """
-        /usr/bin/time -v -o {params.time} bbmap.sh in={input.infile} in2={input.infile2} minid=0.90 threads={threads} ref={input.ref} outm={output.sam} overwrite=t nodisk=t
+        /usr/bin/time -v -o {params.time} minimap2 -ax map-hifi -I 8G -t {threads} {input.ref} {input.infile} >{output.sam}
         """
 
 
