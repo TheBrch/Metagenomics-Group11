@@ -11,9 +11,12 @@
 #SBATCH --mem=180G
 #SBATCH --time=5-00:00:00
 ### Submit via job arrays
+source ~/miniforge3/etc/profile.d/conda.sh
+conda deactivate 2>/dev/null || true
+module purge
 module load tools
 module load snakemake/8.20.5
-source ~/miniforge3/etc/profile.d/conda.sh
+unset PYTHONPATH
 export PATH="$HOME/bin:$PATH"  
 cd $SLURM_SUBMIT_DIR
 snakemake --cores $SLURM_CPUS_PER_TASK --max-status-checks-per-second 0.01 --use-envmodules --use-conda --conda-frontend conda -k --ri -s Snakefile
