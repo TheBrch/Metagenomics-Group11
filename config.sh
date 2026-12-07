@@ -16,5 +16,5 @@ module load snakemake/8.20.5
 source ~/miniforge3/etc/profile.d/conda.sh
 export PATH="$HOME/bin:$PATH"  
 cd $SLURM_SUBMIT_DIR
-snakemake --cores $SLURM_CPUS_PER_TASK --max-status-checks-per-second 0.01 --use-envmodules --use-conda -k --ri -s Snakefile
+snakemake --cores $SLURM_CPUS_PER_TASK --max-status-checks-per-second 0.01 --use-envmodules --use-conda --conda-frontend conda -k --ri -s Snakefile
 #snakemake --dag |dot -Tpdf > DAG.pdf
