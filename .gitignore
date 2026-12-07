@@ -1,0 +1,4 @@
+.snakemake
+raw_reads/*.fastq
+results/*/
+snakemake.*log
