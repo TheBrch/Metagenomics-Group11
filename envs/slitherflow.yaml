@@ -1,0 +1,10 @@
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - pyyaml
+  - librsvg
+  - pip
+  - pip:
+      - git+https://github.com/mikemartinez99/slitherFlow.git@v1.3

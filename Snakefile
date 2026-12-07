@@ -26,6 +26,8 @@ rule all:
         ),
         # GTDB-tk
         "results/gtdbtk/classify.done",
+        # slitherFlow
+        "results/pipeline_map.png",
 
 
 # Replaces bbduk + fastp
@@ -375,4 +377,18 @@ rule gtdb_tk:
         """
         gtdbtk classify_wf --genome_dir {params.indir} --out_dir {params.outdir} --extension fa --cpus {threads}
         touch {output.flag}
+        """
+
+
+rule pipeline_map:
+    input:
+        workflow.snakefile,
+    output:
+        svg="results/pipeline_map.svg",
+        png="results/pipeline_map.png",
+    conda:
+        "envs/slitherflow.yaml"
+    shell:
+        """
+        slitherflow auto . -o {output.svg} --png --overwrite-spec -- -s {input}
         """
