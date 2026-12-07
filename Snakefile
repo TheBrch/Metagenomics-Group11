@@ -148,10 +148,9 @@ rule kma_resfinder:
         time="results/kma_resfinder/time.{sample}.log",
         db="/home/projects/co_23260/data/groups/group_11/databases/resfinder_db/ResFinder",
         threads=1,
-        kma="/home/people/berluk/bin/kma",
     shell:
         """
-        /usr/bin/time -v -o {params.time} {params.kma} -i {input.U} -t_db {params.db} -o {params.outdir} -ef -reassign -ont -t {params.threads}
+        /usr/bin/time -v -o {params.time} kma -i {input.U} -t_db {params.db} -o {params.outdir} -ef -reassign -ont -t {params.threads}
         """
 
 
@@ -167,7 +166,6 @@ rule kma_silva:
         time="results/kma_silva/time.{sample}.log",
         db="/home/projects/co_23260/data/databases/kma_silva_v138/Silva_20200116",
         threads=12,
-        kma="/home/people/berluk/bin/kma",
     shell:
         """
         /usr/bin/time -v -o {params.time} {params.kma} -i {input.U} -t_db {params.db} -o {params.outdir} -ef -reassign -ont -t {params.threads} -mem_mode
