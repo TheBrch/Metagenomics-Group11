@@ -132,7 +132,7 @@ rule bracken:
         db="/home/projects/co_23260/data/databases/minikraken2_v2_8GB_201904_UPDATE",
     shell:
         """
-        /usr/bin/time -v -o {params.time} bracken -d {params.db} -i {input.inp} -o {output.out} -w {output.report} -r 150 -l S -t 10 >{output.summary}
+        /usr/bin/time -v -o {params.time} bracken -d {params.db} -i {input.inp} -o {output.out} -w {output.report} -r 200 -l S -t 10 >{output.summary}
         """
 
 
