@@ -289,7 +289,9 @@ rule metabat2:
 
 rule checkm2:
     input:
-        indir=expand("results/metabat2/{sample}", sample=SAMPLES),
+        indir=expand(
+            "results/metabat2/{sample}/{sample}_scaffolds_gt1000bp.bin", sample=SAMPLES
+        ),
     output:
         outfile="results/checkm/quality_report.tsv",
     envmodules:
