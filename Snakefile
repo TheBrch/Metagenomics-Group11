@@ -389,7 +389,9 @@ rule pipeline_map:
         png="results/pipeline_map.png",
     conda:
         "envs/slitherflow.yaml"
+    params:
+        snakemake=__import__("shutil").which("snakemake") or "snakemake",
     shell:
         """
-        slitherflow auto . -o {output.svg} --png --overwrite-spec -- -s {input}
+        slitherflow auto . --snakemake {params.snakemake} -o {output.svg} --png --overwrite-spec -- -s {input}
         """
