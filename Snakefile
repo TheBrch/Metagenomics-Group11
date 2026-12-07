@@ -141,16 +141,16 @@ rule kma_resfinder:
         U="results/fastplong/{sample}.fastplong.trim.fastq.gz",
     output:
         "results/kma_resfinder/{sample}/{sample}.mapstat",
+    threads: 8
     resources:
         mem_gb=10,
     params:
         outdir="results/kma_resfinder/{sample}/{sample}",
         time="results/kma_resfinder/time.{sample}.log",
         db="/home/projects/co_23260/data/groups/group_11/databases/resfinder_db/ResFinder",
-        threads=1,
     shell:
         """
-        /usr/bin/time -v -o {params.time} kma -i {input.U} -t_db {params.db} -o {params.outdir} -ef -reassign -ont -t {params.threads}
+        /usr/bin/time -v -o {params.time} kma -i {input.U} -t_db {params.db} -o {params.outdir} -ef -reassign -ont -t {threads}
         """
 
 
@@ -166,6 +166,7 @@ rule kma_silva:
         outdir="results/kma_silva/{sample}/{sample}",
         time="results/kma_silva/time.{sample}.log",
         db="/home/projects/co_23260/data/databases/kma_silva_v138/Silva_20200116",
+        kma="/home/people/berluk/bin/kma",
     shell:
         """
         /usr/bin/time -v -o {params.time} {params.kma} -i {input.U} -t_db {params.db} -o {params.outdir} -ef -reassign -ont -t {threads} -mem_mode
@@ -179,9 +180,9 @@ rule assembly:
         "results/assembly/{sample}/contigs.fasta.gz",
     conda:
         "envs/metamdbg.yaml"
-    threads: 40
+    threads: 20
     resources:
-        mem_gb=180,
+        mem_gb=60,
     params:
         outdir="results/assembly/{sample}",
         time="results/assembly/{sample}/time.log",
