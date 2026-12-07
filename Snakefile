@@ -159,16 +159,16 @@ rule kma_silva:
         U="results/fastplong/{sample}.fastplong.trim.fastq.gz",
     output:
         "results/kma_silva/{sample}/{sample}.mapstat",
+    threads: 12
     resources:
         mem_gb=60,
     params:
         outdir="results/kma_silva/{sample}/{sample}",
         time="results/kma_silva/time.{sample}.log",
         db="/home/projects/co_23260/data/databases/kma_silva_v138/Silva_20200116",
-        threads=12,
     shell:
         """
-        /usr/bin/time -v -o {params.time} {params.kma} -i {input.U} -t_db {params.db} -o {params.outdir} -ef -reassign -ont -t {params.threads} -mem_mode
+        /usr/bin/time -v -o {params.time} {params.kma} -i {input.U} -t_db {params.db} -o {params.outdir} -ef -reassign -ont -t {threads} -mem_mode
         """
 
 
