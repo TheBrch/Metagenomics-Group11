@@ -179,9 +179,8 @@ rule assembly:
         in0="results/fastplong/{sample}.fastplong.trim.fastq.gz",
     output:
         "results/assembly/{sample}/contigs.fasta.gz",
-    envmodules:
-        "tools",
-        "metamdbg/0.3",
+    conda:
+        "envs/metamdbg.yaml"
     threads: 40
     resources:
         mem_gb=180,
@@ -220,7 +219,7 @@ rule bbmap:
         sam="results/bbmap/{sample}_mapped.sam",
     envmodules:
         "tools",
-        "minimap2/2.6",
+        "minimap2/2.31r1302",
     threads: 20
     resources:
         mem_gb=90,

@@ -13,6 +13,7 @@
 ### Submit via job arrays
 module load tools
 module load snakemake/8.20.5
+source ~/miniforge3/etc/profile.d/conda.sh
 cd $SLURM_SUBMIT_DIR
-snakemake --cores 8 --max-status-checks-per-second 0.01 --use-envmodules -s Snakefile
+snakemake --cores 8 --max-status-checks-per-second 0.01 --use-envmodules --use-conda -s Snakefile
 #snakemake --dag |dot -Tpdf > DAG.pdf
