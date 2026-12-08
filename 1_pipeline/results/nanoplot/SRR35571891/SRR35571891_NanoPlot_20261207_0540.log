@@ -1,0 +1,278 @@
+2026-12-07 05:40:41,409 NanoPlot 1.47.1 started with arguments Namespace(threads=10, verbose=False, store=False, raw=False, huge=False, outdir='results/nanoplot/SRR35571891', no_static=False, prefix='SRR35571891_', tsv_stats=False, only_report=False, info_in_report=False, maxlength=None, minlength=None, drop_outliers=False, downsample=None, loglength=True, percentqual=False, alength=False, minqual=None, runtime_until=None, readtype='1D', barcoded=False, no_supplementary=False, color='#4CB391', colormap='Greens', format=['png'], plots=['kde', 'dot'], legacy=None, listcolors=False, listcolormaps=False, no_N50=False, N50=True, title=None, font_scale=1, dpi=300, hide_stats=False, fastq=['raw_reads/SRR35571891.fastq'], fasta=None, fastq_rich=None, fastq_minimal=None, summary=None, bam=None, ubam=None, cram=None, pickle=None, feather=None, path='results/nanoplot/SRR35571891/SRR35571891_')
+2026-12-07 05:40:41,409 Python version is: 3.14.6 | packaged by conda-forge | (main, Aug 11 2026, 10:26:15) [GCC 14.4.0]
+2026-12-07 06:11:27,627 Nanoget: Gathered all metrics of 6821529 reads
+2026-12-07 06:11:33,945 Calculated statistics
+2026-12-07 06:11:33,949 Using sequenced read lengths for plotting.
+2026-12-07 06:11:33,986 Using log10 scaled read lengths.
+2026-12-07 06:11:34,217 NanoPlot:  Valid color #4CB391.
+2026-12-07 06:11:34,217 NanoPlot:  Valid colormap Greens.
+2026-12-07 06:11:34,393 NanoPlot:  Creating length plots for Read length.
+2026-12-07 06:11:34,401 NanoPlot: Using 6821529 reads with read length N50 of 10032bp and maximum of 44288bp.
+2026-12-07 06:11:34,718 Chromium init'ed with kwargs {}
+2026-12-07 06:11:34,722 Found chromium path: /home/people/berluk/.local/share/choreographer/deps/chrome-linux64/chrome
+2026-12-07 06:11:34,722 Temp directory created: /tmp/tmp3jsmbhwf.
+2026-12-07 06:11:34,722 Opening browser.
+2026-12-07 06:11:34,723 Temp directory created: /tmp/tmpf9twd1ju.
+2026-12-07 06:11:34,723 Temporary directory at: /tmp/tmpf9twd1ju
+2026-12-07 06:11:36,099 Conforming 1 to file:///tmp/tmp3jsmbhwf/index.html
+2026-12-07 06:11:37,398 Getting tab from queue (has 1)
+2026-12-07 06:11:37,398 Got 3574
+2026-12-07 06:11:37,543 Reloading tab 3574 before return.
+2026-12-07 06:11:37,736 Putting tab 3574 back (queue size: 0).
+2026-12-07 06:11:37,736 Waiting for all cleanups to finish.
+2026-12-07 06:11:37,736 Exiting Kaleido.
+2026-12-07 06:11:37,737 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:37,737 shutil.rmtree worked.
+2026-12-07 06:11:37,737 Closing browser.
+2026-12-07 06:11:37,740 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:37,740 shutil.rmtree worked.
+2026-12-07 06:11:37,740 Closing browser.
+2026-12-07 06:11:37,741 Cancelling tasks.
+2026-12-07 06:11:37,741 Exiting Kaleido/Choreo.
+2026-12-07 06:11:37,857 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:37,858 shutil.rmtree worked.
+2026-12-07 06:11:37,858 Cancelling tasks.
+2026-12-07 06:11:37,858 Exiting Kaleido/Choreo.
+2026-12-07 06:11:37,860 Could not set DPI metadata for results/nanoplot/SRR35571891/SRR35571891_WeightedHistogramReadlength.png: No module named 'PIL'
+2026-12-07 06:11:37,860 Saved results/nanoplot/SRR35571891/SRR35571891_WeightedHistogramReadlength.png as png (dpi=300)
+2026-12-07 06:11:38,084 Chromium init'ed with kwargs {}
+2026-12-07 06:11:38,085 Found chromium path: /home/people/berluk/.local/share/choreographer/deps/chrome-linux64/chrome
+2026-12-07 06:11:38,085 Temp directory created: /tmp/tmpv0srdvbv.
+2026-12-07 06:11:38,085 Opening browser.
+2026-12-07 06:11:38,086 Temp directory created: /tmp/tmpjms5tqad.
+2026-12-07 06:11:38,086 Temporary directory at: /tmp/tmpjms5tqad
+2026-12-07 06:11:38,513 Conforming 1 to file:///tmp/tmpv0srdvbv/index.html
+2026-12-07 06:11:39,901 Getting tab from queue (has 1)
+2026-12-07 06:11:39,901 Got 7903
+2026-12-07 06:11:40,047 Reloading tab 7903 before return.
+2026-12-07 06:11:40,253 Putting tab 7903 back (queue size: 0).
+2026-12-07 06:11:40,253 Waiting for all cleanups to finish.
+2026-12-07 06:11:40,254 Exiting Kaleido.
+2026-12-07 06:11:40,259 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:40,259 shutil.rmtree worked.
+2026-12-07 06:11:40,259 Closing browser.
+2026-12-07 06:11:40,260 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:40,260 shutil.rmtree worked.
+2026-12-07 06:11:40,260 Closing browser.
+2026-12-07 06:11:40,260 Cancelling tasks.
+2026-12-07 06:11:40,261 Exiting Kaleido/Choreo.
+2026-12-07 06:11:40,378 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:40,378 shutil.rmtree worked.
+2026-12-07 06:11:40,378 Cancelling tasks.
+2026-12-07 06:11:40,378 Exiting Kaleido/Choreo.
+2026-12-07 06:11:40,381 Could not set DPI metadata for results/nanoplot/SRR35571891/SRR35571891_WeightedLogTransformed_HistogramReadlength.png: No module named 'PIL'
+2026-12-07 06:11:40,381 Saved results/nanoplot/SRR35571891/SRR35571891_WeightedLogTransformed_HistogramReadlength.png as png (dpi=300)
+2026-12-07 06:11:40,525 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:40,525 shutil.rmtree worked.
+2026-12-07 06:11:40,528 Chromium init'ed with kwargs {}
+2026-12-07 06:11:40,528 Found chromium path: /home/people/berluk/.local/share/choreographer/deps/chrome-linux64/chrome
+2026-12-07 06:11:40,529 Temp directory created: /tmp/tmprktm4ecu.
+2026-12-07 06:11:40,529 Opening browser.
+2026-12-07 06:11:40,530 Temp directory created: /tmp/tmptu85ean8.
+2026-12-07 06:11:40,530 Temporary directory at: /tmp/tmptu85ean8
+2026-12-07 06:11:40,967 Conforming 1 to file:///tmp/tmprktm4ecu/index.html
+2026-12-07 06:11:42,300 Getting tab from queue (has 1)
+2026-12-07 06:11:42,300 Got 3A0B
+2026-12-07 06:11:42,444 Reloading tab 3A0B before return.
+2026-12-07 06:11:42,643 Putting tab 3A0B back (queue size: 0).
+2026-12-07 06:11:42,644 Waiting for all cleanups to finish.
+2026-12-07 06:11:42,644 Exiting Kaleido.
+2026-12-07 06:11:42,644 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:42,644 shutil.rmtree worked.
+2026-12-07 06:11:42,644 Closing browser.
+2026-12-07 06:11:42,648 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:42,648 shutil.rmtree worked.
+2026-12-07 06:11:42,648 Closing browser.
+2026-12-07 06:11:42,648 Cancelling tasks.
+2026-12-07 06:11:42,648 Exiting Kaleido/Choreo.
+2026-12-07 06:11:42,765 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:42,765 shutil.rmtree worked.
+2026-12-07 06:11:42,765 Cancelling tasks.
+2026-12-07 06:11:42,765 Exiting Kaleido/Choreo.
+2026-12-07 06:11:42,767 Could not set DPI metadata for results/nanoplot/SRR35571891/SRR35571891_Non_weightedHistogramReadlength.png: No module named 'PIL'
+2026-12-07 06:11:42,767 Saved results/nanoplot/SRR35571891/SRR35571891_Non_weightedHistogramReadlength.png as png (dpi=300)
+2026-12-07 06:11:42,933 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:42,934 shutil.rmtree worked.
+2026-12-07 06:11:42,935 Chromium init'ed with kwargs {}
+2026-12-07 06:11:42,935 Found chromium path: /home/people/berluk/.local/share/choreographer/deps/chrome-linux64/chrome
+2026-12-07 06:11:42,935 Temp directory created: /tmp/tmp3w10wm3b.
+2026-12-07 06:11:42,935 Opening browser.
+2026-12-07 06:11:42,936 Temp directory created: /tmp/tmp9msn9aoa.
+2026-12-07 06:11:42,936 Temporary directory at: /tmp/tmp9msn9aoa
+2026-12-07 06:11:43,348 Conforming 1 to file:///tmp/tmp3w10wm3b/index.html
+2026-12-07 06:11:44,735 Getting tab from queue (has 1)
+2026-12-07 06:11:44,735 Got 5960
+2026-12-07 06:11:44,869 Reloading tab 5960 before return.
+2026-12-07 06:11:45,059 Putting tab 5960 back (queue size: 0).
+2026-12-07 06:11:45,060 Waiting for all cleanups to finish.
+2026-12-07 06:11:45,060 Exiting Kaleido.
+2026-12-07 06:11:45,060 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:45,060 shutil.rmtree worked.
+2026-12-07 06:11:45,060 Closing browser.
+2026-12-07 06:11:45,064 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:45,064 shutil.rmtree worked.
+2026-12-07 06:11:45,064 Closing browser.
+2026-12-07 06:11:45,064 Cancelling tasks.
+2026-12-07 06:11:45,064 Exiting Kaleido/Choreo.
+2026-12-07 06:11:45,232 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:45,232 shutil.rmtree worked.
+2026-12-07 06:11:45,232 Cancelling tasks.
+2026-12-07 06:11:45,232 Exiting Kaleido/Choreo.
+2026-12-07 06:11:45,234 Could not set DPI metadata for results/nanoplot/SRR35571891/SRR35571891_Non_weightedLogTransformed_HistogramReadlength.png: No module named 'PIL'
+2026-12-07 06:11:45,234 Saved results/nanoplot/SRR35571891/SRR35571891_Non_weightedLogTransformed_HistogramReadlength.png as png (dpi=300)
+2026-12-07 06:11:45,234 NanoPlot: Creating yield by minimal length plot for Read length.
+2026-12-07 06:11:46,060 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:46,060 shutil.rmtree worked.
+2026-12-07 06:11:46,060 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:46,060 shutil.rmtree worked.
+2026-12-07 06:11:46,270 Chromium init'ed with kwargs {}
+2026-12-07 06:11:46,270 Found chromium path: /home/people/berluk/.local/share/choreographer/deps/chrome-linux64/chrome
+2026-12-07 06:11:46,270 Temp directory created: /tmp/tmpsgv0hk1q.
+2026-12-07 06:11:46,271 Opening browser.
+2026-12-07 06:11:46,271 Temp directory created: /tmp/tmp6zcj0f2k.
+2026-12-07 06:11:46,271 Temporary directory at: /tmp/tmp6zcj0f2k
+2026-12-07 06:11:46,678 Conforming 1 to file:///tmp/tmpsgv0hk1q/index.html
+2026-12-07 06:11:48,031 Getting tab from queue (has 1)
+2026-12-07 06:11:48,031 Got 8632
+2026-12-07 06:11:49,222 Reloading tab 8632 before return.
+2026-12-07 06:11:49,444 Putting tab 8632 back (queue size: 0).
+2026-12-07 06:11:49,444 Waiting for all cleanups to finish.
+2026-12-07 06:11:49,444 Exiting Kaleido.
+2026-12-07 06:11:49,444 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:49,445 shutil.rmtree worked.
+2026-12-07 06:11:49,445 Closing browser.
+2026-12-07 06:11:49,446 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:49,446 shutil.rmtree worked.
+2026-12-07 06:11:49,446 Closing browser.
+2026-12-07 06:11:49,446 Cancelling tasks.
+2026-12-07 06:11:49,446 Exiting Kaleido/Choreo.
+2026-12-07 06:11:49,563 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:49,563 shutil.rmtree worked.
+2026-12-07 06:11:49,564 Cancelling tasks.
+2026-12-07 06:11:49,564 Exiting Kaleido/Choreo.
+2026-12-07 06:11:49,565 Could not set DPI metadata for results/nanoplot/SRR35571891/SRR35571891_Yield_By_Length.png: No module named 'PIL'
+2026-12-07 06:11:49,566 Saved results/nanoplot/SRR35571891/SRR35571891_Yield_By_Length.png as png (dpi=300)
+2026-12-07 06:11:49,567 Created length plots
+2026-12-07 06:11:49,570 NanoPlot: Creating Read lengths vs Average read quality plots using 6821529 reads.
+2026-12-07 06:11:50,288 Chromium init'ed with kwargs {}
+2026-12-07 06:11:50,288 Found chromium path: /home/people/berluk/.local/share/choreographer/deps/chrome-linux64/chrome
+2026-12-07 06:11:50,289 Temp directory created: /tmp/tmpizp6xy2b.
+2026-12-07 06:11:50,289 Opening browser.
+2026-12-07 06:11:50,289 Temp directory created: /tmp/tmpd5tmh623.
+2026-12-07 06:11:50,289 Temporary directory at: /tmp/tmpd5tmh623
+2026-12-07 06:11:50,688 Conforming 1 to file:///tmp/tmpizp6xy2b/index.html
+2026-12-07 06:11:52,033 Getting tab from queue (has 1)
+2026-12-07 06:11:52,033 Got 45FA
+2026-12-07 06:11:53,422 Reloading tab 45FA before return.
+2026-12-07 06:11:53,637 Putting tab 45FA back (queue size: 0).
+2026-12-07 06:11:53,637 Waiting for all cleanups to finish.
+2026-12-07 06:11:53,637 Exiting Kaleido.
+2026-12-07 06:11:53,637 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:53,638 shutil.rmtree worked.
+2026-12-07 06:11:53,638 Closing browser.
+2026-12-07 06:11:53,639 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:53,639 shutil.rmtree worked.
+2026-12-07 06:11:53,639 Closing browser.
+2026-12-07 06:11:53,639 Cancelling tasks.
+2026-12-07 06:11:53,639 Exiting Kaleido/Choreo.
+2026-12-07 06:11:53,756 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:53,756 shutil.rmtree worked.
+2026-12-07 06:11:53,756 Cancelling tasks.
+2026-12-07 06:11:53,756 Exiting Kaleido/Choreo.
+2026-12-07 06:11:53,760 Could not set DPI metadata for results/nanoplot/SRR35571891/SRR35571891_LengthvsQualityScatterPlot_dot.png: No module named 'PIL'
+2026-12-07 06:11:53,760 Saved results/nanoplot/SRR35571891/SRR35571891_LengthvsQualityScatterPlot_dot.png as png (dpi=300)
+2026-12-07 06:11:53,782 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:53,782 shutil.rmtree worked.
+2026-12-07 06:11:53,950 Chromium init'ed with kwargs {}
+2026-12-07 06:11:53,950 Found chromium path: /home/people/berluk/.local/share/choreographer/deps/chrome-linux64/chrome
+2026-12-07 06:11:53,950 Temp directory created: /tmp/tmp_h0qcuve.
+2026-12-07 06:11:53,951 Opening browser.
+2026-12-07 06:11:53,951 Temp directory created: /tmp/tmpi_404uxo.
+2026-12-07 06:11:53,951 Temporary directory at: /tmp/tmpi_404uxo
+2026-12-07 06:11:54,363 Conforming 1 to file:///tmp/tmp_h0qcuve/index.html
+2026-12-07 06:11:55,719 Getting tab from queue (has 1)
+2026-12-07 06:11:55,719 Got 65EB
+2026-12-07 06:11:56,581 Reloading tab 65EB before return.
+2026-12-07 06:11:56,778 Putting tab 65EB back (queue size: 0).
+2026-12-07 06:11:56,779 Waiting for all cleanups to finish.
+2026-12-07 06:11:56,779 Exiting Kaleido.
+2026-12-07 06:11:56,779 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:56,779 shutil.rmtree worked.
+2026-12-07 06:11:56,779 Closing browser.
+2026-12-07 06:11:56,783 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:56,783 shutil.rmtree worked.
+2026-12-07 06:11:56,783 Closing browser.
+2026-12-07 06:11:56,783 Cancelling tasks.
+2026-12-07 06:11:56,783 Exiting Kaleido/Choreo.
+2026-12-07 06:11:56,950 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:56,951 shutil.rmtree worked.
+2026-12-07 06:11:56,951 Cancelling tasks.
+2026-12-07 06:11:56,951 Exiting Kaleido/Choreo.
+2026-12-07 06:11:56,953 Could not set DPI metadata for results/nanoplot/SRR35571891/SRR35571891_LengthvsQualityScatterPlot_kde.png: No module named 'PIL'
+2026-12-07 06:11:56,953 Saved results/nanoplot/SRR35571891/SRR35571891_LengthvsQualityScatterPlot_kde.png as png (dpi=300)
+2026-12-07 06:11:56,956 NanoPlot: Creating Read lengths vs Average read quality plots using 6821529 reads.
+2026-12-07 06:11:57,576 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:57,576 shutil.rmtree worked.
+2026-12-07 06:11:57,616 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:11:57,616 shutil.rmtree worked.
+2026-12-07 06:11:57,664 Chromium init'ed with kwargs {}
+2026-12-07 06:11:57,664 Found chromium path: /home/people/berluk/.local/share/choreographer/deps/chrome-linux64/chrome
+2026-12-07 06:11:57,664 Temp directory created: /tmp/tmppbx4trxb.
+2026-12-07 06:11:57,665 Opening browser.
+2026-12-07 06:11:57,665 Temp directory created: /tmp/tmpp6vj7n2l.
+2026-12-07 06:11:57,665 Temporary directory at: /tmp/tmpp6vj7n2l
+2026-12-07 06:11:58,070 Conforming 1 to file:///tmp/tmppbx4trxb/index.html
+2026-12-07 06:11:59,392 Getting tab from queue (has 1)
+2026-12-07 06:11:59,392 Got E62B
+2026-12-07 06:12:00,704 Reloading tab E62B before return.
+2026-12-07 06:12:00,915 Putting tab E62B back (queue size: 0).
+2026-12-07 06:12:00,915 Waiting for all cleanups to finish.
+2026-12-07 06:12:00,916 Exiting Kaleido.
+2026-12-07 06:12:00,916 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:12:00,916 shutil.rmtree worked.
+2026-12-07 06:12:00,916 Closing browser.
+2026-12-07 06:12:00,917 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:12:00,917 shutil.rmtree worked.
+2026-12-07 06:12:00,917 Closing browser.
+2026-12-07 06:12:00,917 Cancelling tasks.
+2026-12-07 06:12:00,917 Exiting Kaleido/Choreo.
+2026-12-07 06:12:01,035 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:12:01,035 shutil.rmtree worked.
+2026-12-07 06:12:01,035 Cancelling tasks.
+2026-12-07 06:12:01,035 Exiting Kaleido/Choreo.
+2026-12-07 06:12:01,037 Could not set DPI metadata for results/nanoplot/SRR35571891/SRR35571891_LengthvsQualityScatterPlot_loglength_dot.png: No module named 'PIL'
+2026-12-07 06:12:01,037 Saved results/nanoplot/SRR35571891/SRR35571891_LengthvsQualityScatterPlot_loglength_dot.png as png (dpi=300)
+2026-12-07 06:12:01,099 Chromium init'ed with kwargs {}
+2026-12-07 06:12:01,100 Found chromium path: /home/people/berluk/.local/share/choreographer/deps/chrome-linux64/chrome
+2026-12-07 06:12:01,100 Temp directory created: /tmp/tmpmw8c_g5j.
+2026-12-07 06:12:01,100 Opening browser.
+2026-12-07 06:12:01,101 Temp directory created: /tmp/tmpcdu84l7l.
+2026-12-07 06:12:01,101 Temporary directory at: /tmp/tmpcdu84l7l
+2026-12-07 06:12:01,507 Conforming 1 to file:///tmp/tmpmw8c_g5j/index.html
+2026-12-07 06:12:02,844 Getting tab from queue (has 1)
+2026-12-07 06:12:02,844 Got 45A6
+2026-12-07 06:12:03,719 Reloading tab 45A6 before return.
+2026-12-07 06:12:03,921 Putting tab 45A6 back (queue size: 0).
+2026-12-07 06:12:03,921 Waiting for all cleanups to finish.
+2026-12-07 06:12:03,922 Exiting Kaleido.
+2026-12-07 06:12:03,922 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:12:03,922 shutil.rmtree worked.
+2026-12-07 06:12:03,922 Closing browser.
+2026-12-07 06:12:03,926 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:12:03,926 shutil.rmtree worked.
+2026-12-07 06:12:03,926 Closing browser.
+2026-12-07 06:12:03,926 Cancelling tasks.
+2026-12-07 06:12:03,926 Exiting Kaleido/Choreo.
+2026-12-07 06:12:04,094 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:12:04,094 shutil.rmtree worked.
+2026-12-07 06:12:04,094 Cancelling tasks.
+2026-12-07 06:12:04,094 Exiting Kaleido/Choreo.
+2026-12-07 06:12:04,097 Could not set DPI metadata for results/nanoplot/SRR35571891/SRR35571891_LengthvsQualityScatterPlot_loglength_kde.png: No module named 'PIL'
+2026-12-07 06:12:04,097 Saved results/nanoplot/SRR35571891/SRR35571891_LengthvsQualityScatterPlot_loglength_kde.png as png (dpi=300)
+2026-12-07 06:12:04,097 Created LengthvsQual plot
+2026-12-07 06:12:04,097 Writing html report.
+2026-12-07 06:12:04,123 Finished!
+2026-12-07 06:12:04,251 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:12:04,252 shutil.rmtree worked.
+2026-12-07 06:12:04,252 TemporaryDirectory.cleanup() worked.
+2026-12-07 06:12:04,252 shutil.rmtree worked.
