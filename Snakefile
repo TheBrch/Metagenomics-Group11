@@ -26,8 +26,6 @@ rule all:
         ),
         # GTDB-tk
         "results/gtdbtk/classify.done",
-        # slitherFlow
-        "results/pipeline_map.png",
 
 
 # Replaces bbduk + fastp
