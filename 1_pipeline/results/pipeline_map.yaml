@@ -1,0 +1,71 @@
+# Starter slitherFlow spec generated from `snakemake --rulegraph`.
+# Rename stations, add tools/outputs, regroup lines and tune rows, then render with:
+#   slitherflow render this.yaml -o map.svg --png --pdf
+
+title: "WASTEWATER"
+subtitle: "v1.0  ·  Snakemake"
+palette: okabe-ito             # line colours: okabe-ito, tol-bright, tol-vibrant, tol-muted, ibm, tab10, or a list of colours
+input: {label: "Input", sublabel: "", file: "IN"}   # file: text on the input icon, e.g. "FASTQ", "CSV", "NC"
+
+trunk:                      # steps every run goes through
+  stations:
+    - {name: "Fastplong", tool: "", rule: fastplong, feeds: [{line: line5, station: "Bbmap"}]}
+  lines: [line4, line1, line3, line2, line5]   # top -> bottom on the trunk
+
+lines:
+  line1:
+    name: "Kraken"
+    row: -1            # negative = above the trunk
+    to: "none"
+    stations:
+      - {name: "Kraken", tool: "", rule: kraken}
+  line2:
+    name: "Kraken2"
+    row: 1
+    to: "none"
+    stations:
+      - {name: "Kraken2", tool: "", rule: kraken2}
+      - {name: "Bracken", tool: "", rule: bracken}
+  line3:
+    name: "Kma resfinder"
+    row: 0
+    to: "none"
+    stations:
+      - {name: "Kma resfinder", tool: "", rule: kma_resfinder}
+  line4:
+    name: "Kma silva"
+    row: -2            # negative = above the trunk
+    to: "none"
+    stations:
+      - {name: "Kma silva", tool: "", rule: kma_silva}
+  line5:
+    name: "Assembly"
+    row: 2
+    to: "none"
+    stations:
+      - {name: "Assembly", tool: "", rule: assembly}
+      - {name: "Rename", tool: "", rule: rename, feeds: [{line: line5, station: "Metabat2"}]}
+      - {name: "Bbmap", tool: "", rule: bbmap}
+      - {name: "Samtools", tool: "", rule: samtools}
+      - {name: "Jgi summarize", tool: "", rule: jgi_summarize}
+      - {name: "Metabat2", tool: "", rule: metabat2}
+      - {name: "Checkm2", tool: "", rule: checkm2}
+      - {name: "Make drep fofn", tool: "", rule: make_drep_fofn}
+      - {name: "Drep", tool: "", rule: dRep}
+      - {name: "Gtdb tk", tool: "", rule: gtdb_tk}
+  side6:
+    name: "Nanoplot"
+    from: "input"
+    row: 2.6
+    # optional: true       # uncomment to draw it dashed, if these steps only run for some configs
+    to: "none"
+    stations:
+      - {name: "Nanoplot", tool: "", rule: nanoplot}
+  branch7:                    # branch of line5 (same colour and legend entry)
+    from: {line: line5, station: "Checkm2"}
+    row: 2.6
+    to: {line: line5, station: "Drep"}
+    stations:
+      - {name: "Drep quality table", tool: "", rule: drep_quality_table}
+
+footnote: ""
