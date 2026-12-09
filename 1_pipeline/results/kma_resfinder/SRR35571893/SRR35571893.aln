@@ -1,0 +1,2697 @@
+# aac(6')-IIa_1_M29695
+template: 	ATGTCCGCGAGCACCCCCCCCATAACTCTTCGCCTCATGACCGAGCGCGACCTGCCGATG
+          	|||||_||||_||_||_|_|_|||||_||_||||||||||||||||_||||||_||||||
+query:    	atgtctgcgaacaacctctctataaccctccgcctcatgaccgagcacgacctaccgatg
+
+template: 	CTCCATGACTGGCTCAACCGGCCGCACATCGTTGAGTGGTGGGGTGGCGACGAAGAGCGA
+          	||_||_|||||||||||||||||||||||_||||||||||||||||||_|_||__|||||
+query:    	cttcacgactggctcaaccggccgcacatagttgagtggtggggtggcaaggagaagcga
+
+template: 	CCGACTCTTGATGAAGTGCTGGAACACTACCTGCCCAGAGCGATGGCGGAAGAGTCCGTA
+          	||||||||_|||||_||_|||||_|||||_|__||__||||||||||_|||||_||||||
+query:    	ccgactctcgatgatgtactggagcactatcaaccg-gagcgatggcagaagattccgta
+
+template: 	ACACCGTACATCGCAATGCTGGGCGAGGAACCGATCGGCTATGCTCAGTCGTACGTCGCG
+          	|_||||||||||||_||||||||||||||_||||||||||||||_||||||||_||||||
+query:    	ataccgtacatcgcgatgctgggcgaggagccgatcggctatgcccagtcgtatgtcgcg
+
+template: 	CTCGGAAGCGGTGATGGCTGGTGGGAAGATGAAACTGATCCAGGAGTGCGAGGAATAGAC
+          	|||||||||||||||||_||||||||||||||||||||||_||||||||||||||||||_
+query:    	ctcggaagcggtgatggatggtgggaagatgaaactgatctaggagtgcgaggaatagat
+
+template: 	CAGTCTCTGGCTGACCCGACACAGTTGAACAAAGGCCTAGGAACAAGGCTTGTCCGCGCT
+          	|||||||||||__|_|||||_||||||||||||||_|||||_||||_||||||||||||_
+query:    	cagtctctggccaatccgacgcagttgaacaaaggtctagggacaaagcttgtccgcgcg
+
+template: 	CTCGTTGAACTACTGTTCTCGGACCCCACCGTGACGAAGATTCAGACCGACCCGACTCCG
+          	|||||_||||||_|||||||||||||__|_||||__||_|||||||||||_||||__|||
+query:    	ctcgtcgaactattgttctcggacccgccggtga--aa-attcagaccgatccgagcccg
+
+template: 	AACAACCATCGAGCCATACGCTGCTATGAGAAGGCAGGATTCGTGCGGGAGAAGATCATC
+          	|||||||||||||||||||||||_|||||||||_||||||||||||_|||||||_|||||
+query:    	aacaaccatcgagccatacgctgttatgagaag-caggattcgtgcaggagaaggtcatc
+
+template: 	ACCACGCCTGACGGGCCGGCGGTTTACATGGTTCAAACACGACAAGCCTTCGAGAGAAAG
+          	||||||||||||||_||||||_||||||||||||||||||||||||||||||||_|____
+query:    	accacgcctgacggaccggcgatttacatggttcaaacacgacaagccttcgagggccga
+
+template: 	CGCGGTGTTGCCTAA
+          	|||||||||||||||
+query:    	cgcggtgttgcctaa
+
+# aadA11_1_AY144590
+template: 	ATGAGTAACGCAGTACCCGCCGAGATTTCGGTACAGCTATCACTGGCTCTCAACGCCATC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgagtaacgcagtacccgccgagatttcggtacagctatcactggctctcaacgccatc
+
+template: 	GAGCGTCATCTGGAATCAACGTTGCTGGCCGTGCATTTGTACGGCTCTGCACTGGACGGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gagcgtcatctggaatcaacgttgctggccgtgcatttgtacggctctgcactggacggt
+
+template: 	GGCCTGAAGCCATACAGTGATATTGATTTGCTGGTTACTGTGGCTGCACAGCTCGATGAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggcctgaagccatacagtgatattgatttgctggttactgtggctgcacagctcgatgag
+
+template: 	ACTGTCCGACAAGCCCTGGTCGTAGATCTCTTGGAAATTTCTGCCTCCCCTGGCCAAAGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	actgtccgacaagccctggtcgtagatctcttggaaatttctgcctcccctggccaaagt
+
+template: 	GAGGCTCTCCGCGCCTTGGAAGTTACCATCGTCGTGCATGGTGATGTTGTCCCTTGGCGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gaggctctccgcgccttggaagttaccatcgtcgtgcatggtgatgttgtcccttggcgt
+
+template: 	TATCCGGCCAGACGGGAACTGCAATTCGGGGAGTGGCAGCGTAAGGACATTCTTGCGGGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tatccggccagacgggaactgcaattcggggagtggcagcgtaaggacattcttgcgggc
+
+template: 	ATCTTCGAGCCCGCCACAACCGATGTTGATCTGGCTATTCTGCTAACTAAAGTAAGGCAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atcttcgagcccgccacaaccgatgttgatctggctattctgctaactaaagtaaggcag
+
+template: 	CATAGCCTTGCATTGGCAGGTTCGGCCGCAGAGGATTTCTTTAACCCAGTTCCGGAAGGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	catagccttgcattggcaggttcggccgcagaggatttctttaacccagttccggaaggc
+
+template: 	GATCTATTCAAGGCATTGAGCGACACTCTGAAACTATGGAATTCGCAGCCGGATTGGGAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gatctattcaaggcattgagcgacactctgaaactatggaattcgcagccggattgggaa
+
+template: 	GGCGATGAGCGGAATGTAGTGCTTACCTTGTCTCGCATTTGGTACAGCGCAGCAACCGGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggcgatgagcggaatgtagtgcttaccttgtctcgcatttggtacagcgcagcaaccggc
+
+template: 	AAGATCGCACCGAAGGATATCGTTGCCAACTGGGCAATTGAGCGTCTGCCAGATCAACAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aagatcgcaccgaaggatatcgttgccaactgggcaattgagcgtctgccagatcaacat
+
+template: 	AAGCCCGTACTGCTTGAAGCCCGGCAGGCTTATCTTGGACAAGGAGAAGATTGCTTGGCC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aagcccgtactgcttgaagcccggcaggcttatcttggacaaggagaagattgcttggcc
+
+template: 	TCACGCGCGGATCAGTTGGCGGCGTTCGTTCACTTCGTGAAACATGAAGCCACTAAATTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tcacgcgcggatcagttggcggcgttcgttcacttcgtgaaacatgaagccactaaattg
+
+template: 	CTTGGTGCCATGCCAGTGATGTCTAACAATTCATTCAAGCCGAACCCGCTTCGCGGGTCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cttggtgccatgccagtgatgtctaacaattcattcaagccgaacccgcttcgcgggtcg
+
+template: 	GCTTAA
+          	||||||
+query:    	gcttaa
+
+# ant(6)-Ib_1_FN594949
+template: 	ATGAAAATGAGAACAGAGAAACAAATATATGATACTATACTTAATTTTGCTAAAGCAGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgaaaatgagaacagagaaacaaatatatgatactatacttaattttgctaaagcagat
+
+template: 	GATAGAATTAGGGTGGTTACTTTAGAAGGTTCAAGAACAAATATTAATATTATACCAGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gatagaattagggtggttactttagaaggttcaagaacaaatattaatattataccagat
+
+template: 	GATTTTCAAGATTATGATATTACTTTTTTTGTCACAGACATGCAGAGTTTTATTAATAGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gattttcaagattatgatattactttttttgtcacagacatgcagagttttattaatagt
+
+template: 	GATGAGTGGCTTAATGTTTTTGGAGAGAGACTTATTATGCAAAAACCCGAGGATATGGAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gatgagtggcttaatgtttttggagagagacttattatgcaaaaacccgaggatatggaa
+
+template: 	TTGTTTCCAAAAGAAGAAAAAGGGTATTCATATCTTATGTTATTTTGGGACGGAGTTAAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ttgtttccaaaagaagaaaaagggtattcatatcttatgttattttgggacggagttaaa
+
+template: 	ATAGATTTGACATTATTGCCATTAGAAGTTTTAGATGAATATTTTACTTGGGATAAATTA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atagatttgacattattgccattagaagttttagatgaatattttacttgggataaatta
+
+template: 	GTAAAATTATTATTAGATAAGGATAATCGTGTTACTAATATACCAGTACCTACAGATGAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gtaaaattattattagataaggataatcgtgttactaatataccagtacctacagatgaa
+
+template: 	GATTATTATATAGAACATCCGACAGCACGTTCTTTTGATGATTGCTGTAATGAATTTTGG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gattattatatagaacatccgacagcacgttcttttgatgattgctgtaatgaattttgg
+
+template: 	AATACTGTAACATATGTAGTGAAAGGATTATGTCGAAAGGAAATTTTATTTGCAATCGAC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aatactgtaacatatgtagtgaaaggattatgtcgaaaggaaattttatttgcaatcgac
+
+template: 	CATTTAAATAATATTGTGCGTATGGAATTACTGCGAATGATTTCATGGAAGGTTGGAATA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	catttaaataatattgtgcgtatggaattactgcgaatgatttcatggaaggttggaata
+
+template: 	GAGCAAGGTTATAGTTTTAGTCTAGGAAAAAACTATAAATTTTTAGAACGATATATTTCA
+          	||||||||||||||||||||||||||||||||__|||____||||____|_||_|_|_|_
+query:    	gagcaaggttatagttttagtctaggaaaaaat-atagtcctttaatggggta-actgc-
+
+template: 	CCTGAATTATGGAAGAAAATTCTTGCTACATATAATATGGGGTCATATAC---AGAAATG
+          	||__|_|_|||___|____||_|||__||_|__||_|_|||_|__||__|___|||_||_
+query:    	cc--a-taatgc--gtcc-tt-ttgtcacctgaaa-acgggct-ttacgcctgagagatt
+
+template: 	TGGAAATCTTTAGAA-TTA-TGTATGGGAATTTTTAGAATGGTATCAAAAGAAGTGGCAC
+          	_||_|_|||_|_|___|||_||___||||_|_|||_||||__|||_||||||||||_|||
+query:    	cgggattctgtcggccttagtg---gggagtatttcgaatactattaaaagaagtgacac
+
+template: 	AATGTTTAAATTATTTATATCCAGATTATGATAAAAATATTAGTAATTATGTTATAAGAC
+          	|_|_||||__||__|||||_|||||_||||||||_|_|||_||_|||||||__|||_|||
+query:    	a-t-tttatcttccttata-ccagactatgataagactataagcaattatgccataggac
+
+template: 	AAAAAGAAAAATATCAAAGATAA
+          	_||__|____|||||||||||||
+query:    	gaacgggctcatatcaaagataa
+
+# aph(3')-III_1_M26832
+template: 	ATGGCTAAAATGAGAATATCACCGGAATTGAAAAAACTGATCGAAAAATACCGCTGCGTA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atggctaaaatgagaatatcaccggaattgaaaaaactgatcgaaaaataccgctgcgta
+
+template: 	AAAGATACGGAAGGAATGTCTCCTGCTAAGGTATATAAGCTGGTGGGAGAAAATGAAAAC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aaagatacggaaggaatgtctcctgctaaggtatataagctggtgggagaaaatgaaaac
+
+template: 	CTATATTTAAAAATGACGGACAGCCGGTATAAAGGGACCACCTATGATGTGGAACGGGAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctatatttaaaaatgacggacagccggtataaagggaccacctatgatgtggaacgggaa
+
+template: 	AAGGACATGATGCTATGGCTGGAAGGAAAGCTGCCTGTTCCAAAGGTCCTGCACTTTGAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aaggacatgatgctatggctggaaggaaagctgcctgttccaaaggtcctgcactttgaa
+
+template: 	CGGCATGATGGCTGGAGCAATCTGCTCATGAGTGAGGCCGATGGCGTCCTTTGCTCGGAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cggcatgatggctggagcaatctgctcatgagtgaggccgatggcgtcctttgctcggaa
+
+template: 	GAGTATGAAGATGAACAAAGCCCTGAAAAGATTATCGAGCTGTATGCGGAGTGCATCAGG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gagtatgaagatgaacaaagccctgaaaagattatcgagctgtatgcggagtgcatcagg
+
+template: 	CTCTTTCACTCCATCGACATATCGGATTGTCCCTATACGAATAGCTTAGACAGCCGCTTA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctctttcactccatcgacatatcggattgtccctatacgaatagcttagacagccgctta
+
+template: 	GCCGAATTGGATTACTTACTGAATAACGATCTGGCCGATGTGGATTGCGAAAACTGGGAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gccgaattggattacttactgaataacgatctggccgatgtggattgcgaaaactgggaa
+
+template: 	GAAGACACTCCATTTAAAGATCCGCGCGAGCTGTATGATTTTTTAAAGACGGAAAAGCCC
+          	|||||||||_||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gaagacactacatttaaagatccgcgcgagctgtatgattttttaaagacggaaaagccc
+
+template: 	GAAGAGGAACTTGTCTTTTCCCACGGCGACCTGGGAGACAGCAACATCTTTGTGAAAGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gaagaggaacttgtcttttcccacggcgacctgggagacagcaacatctttgtgaaagat
+
+template: 	GGCAAAGTAAGTGGCTTTATTGATCTTGGGAGAAGCGGCAGGGCGGACAAGTGGTATGAC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggcaaagtaagtggctttattgatcttgggagaagcggcagggcggacaagtggtatgac
+
+template: 	ATTGCCTTCTGCGTCCGGTCGATCAGGGAGGATATCGGGGAAGAACAGTATGTCGAGCTA
+          	|||||||||||||||_||||||||||||||||||||||||||||||||||||||||||||
+query:    	attgccttctgcgtc-ggtcgatcagggaggatatcggggaagaacagtatgtcgagcta
+
+template: 	TTTTTTGACTTACTGGGGATCAAGCCTGATTGGGAGAAAATAAAATATTATATTTTACTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ttttttgacttactggggatcaagcctgattgggagaaaataaaatattatattttactg
+
+template: 	GATGAATTGTTTTAG
+          	|||||||||||||||
+query:    	gatgaattgttttag
+
+# blaOXA-347_1_ACWG01000053
+template: 	ATGAAAAATATTTTATTTGTAGTTTTTATTTCAATGATATTTTTATTTGTTTGCTGTAAC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgaaaaatattttatttgtagtttttatttcaatgatatttttatttgtttgctgtaac
+
+template: 	ACAACAACGAATAAAAACATAATTGAAACAGAAATTTCTGATTTTGACAAAATTTTAGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	acaacaacgaataaaaacataattgaaacagaaatttctgattttgacaaaattttagat
+
+template: 	AGTTTTCAAGTAAATGGTTCAATTCTAATTTATGATAACGACAAGAATACTTTTTACTCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	agttttcaagtaaatggttcaattctaatttatgataacgacaagaatactttttactca
+
+template: 	AATGACTTTGATTGGGCTAAAAACGGAAAATTACCTGCATCAACATTCAAAATTCCAAAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aatgactttgattgggctaaaaacggaaaattacctgcatcaacattcaaaattccaaat
+
+template: 	TCTATAATTGCTGTTGAATTAGGCATTATTGAAAATGATACAACTATTTTAAAATGGAAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tctataattgctgttgaattaggcattattgaaaatgatacaactattttaaaatggaat
+
+template: 	GGCGAGCAGAGAAAAATGGATATTTGGGAAAAAGATTTATCATTTAAAGATGCTTTTAGA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggcgagcagagaaaaatggatatttgggaaaaagatttatcatttaaagatgcttttaga
+
+template: 	ATTTCCTGTGTTCCTTGCTATCAGGAAATTGCAAGGAAAATCGGAACAATTAAAATGAAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atttcctgtgttccttgctatcaggaaattgcaaggaaaatcggaacaattaaaatgaaa
+
+template: 	GAATATTTAGAAAAATTTGAGTATAAAAATATGATTTTTGACAGTTTAACGATTGACAAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gaatatttagaaaaatttgagtataaaaatatgatttttgacagtttaacgattgacaat
+
+template: 	TTTTGGCTTGAAGGAAATTCAAAAATATCTCAAAAACAACAAATCGACTTTTTAAGGAAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ttttggcttgaaggaaattcaaaaatatctcaaaaacaacaaatcgactttttaaggaaa
+
+template: 	TTCTATTTTTCAAAATTTCCAATTTCTGATAGGACAATAAAGATTGTCAAAAATATTATG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ttctatttttcaaaatttccaatttctgataggacaataaagattgtcaaaaatattatg
+
+template: 	GAAATTGAGCGAACTGAAAATTACATTTTAAGCGGTAAGACTGGATTAAGTTCGATAGAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gaaattgagcgaactgaaaattacattttaagcggtaagactggattaagttcgatagaa
+
+template: 	GAAAAATATAATGGTTGGTTTGTTGGTTATGTTGAAACAAAATCTAATGTTTATTTTTTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gaaaaatataatggttggtttgttggttatgttgaaacaaaatctaatgtttattttttt
+
+template: 	GCAACAAATGTAATTCCGACAGACGGATTGAATGTTGATGATTTTATTTCATCGAGAATT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcaacaaatgtaattccgacagacggattgaatgttgatgattttatttcatcgagaatt
+
+template: 	AATGTAACAAAAAATGCGTTAAAGCAAATGAATATAATGAAATGA
+          	|||||||||||||||||||||||||||||||||||||||||||||
+query:    	aatgtaacaaaaaatgcgttaaagcaaatgaatataatgaaatga
+
+# blaOXA-10_1_J03427
+template: 	ATGAAAACATTTGCCGCATATGTAATTATCGCGTGTCTTTCGAGTACGGCATTAGCTGGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgaaaacatttgccgcatatgtaattatcgcgtgtctttcgagtacggcattagctggt
+
+template: 	TCAATTACAGAAAATACGTCTTGGAACAAAGAGTTCTCTGCCGAAGCCGTCAATGGTGTC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tcaattacagaaaatacgtcttggaacaaagagttctctgccgaagccgtcaatggtgtc
+
+template: 	TTCGTGCTTTGTAAAAGTAGCAGTAAATCCTGCGCTACCAATGACTTAGCTCGTGCATCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ttcgtgctttgtaaaagtagcagtaaatcctgcgctaccaatgacttagctcgtgcatca
+
+template: 	AAGGAATATCTTCCAGCATCAACATTTAAGATCCCCAACGCAATTATCGGCCTAGAAACT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aaggaatatcttccagcatcaacatttaagatccccaacgcaattatcggcctagaaact
+
+template: 	GGTGTCATAAAGAATGAGCATCAGGTTTTCAAATGGGACGGAAAGCCAAGAGCCATGAAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggtgtcataaagaatgagcatcaggttttcaaatgggacggaaagccaagagccatgaag
+
+template: 	CAATGGGAAAGAGACTTGACCTTAAGAGGGGCAATACAAGTTTCAGCTGTTCCCGTATTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	caatgggaaagagacttgaccttaagaggggcaatacaagtttcagctgttcccgtattt
+
+template: 	CAACAAATCGCCAGAGAAGTTGGCGAAGTAAGAATGCAGAAATACCTTAAAAAATTTTCC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	caacaaatcgccagagaagttggcgaagtaagaatgcagaaataccttaaaaaattttcc
+
+template: 	TATGGCAACCAGAATATCAGTGGTGGCATTGACAAATTCTGGTTGGAAGGCCAGCTTAGA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tatggcaaccagaatatcagtggtggcattgacaaattctggttggaaggccagcttaga
+
+template: 	ATTTCCGCAGTTAATCAAGTGGAGTTTCTAGAGTCTCTATATTTAAATAAATTGTCAGCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atttccgcagttaatcaagtggagtttctagagtctctatatttaaataaattgtcagca
+
+template: 	TCTAAAGAAAACCAGCTAATAGTAAAAGAGGCTTTGGTAACGGAGGCGGCACCTGAATAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tctaaagaaaaccagctaatagtaaaagaggctttggtaacggaggcggcacctgaatat
+
+template: 	CTAGTGCATTCAAAAACTGGTTTTTCTGGTGTGGGAACTGAGTCAAATCCTGGTGTCGCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctagtgcattcaaaaactggtttttctggtgtgggaactgagtcaaatcctggtgtcgca
+
+template: 	TGGTGGGTTGGGTGGGTTGAGAAGGAGACAGAGGTTTACTTTTTCGCCTTTAACATGGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tggtgggttgggtgggttgagaaggagacagaggtttactttttcgcctttaacatggat
+
+template: 	ATAGACAACGAAAGTAAGTTGCCGCTAAGAAAATCCATTCCCACCAAAATCATGGAAAGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atagacaacgaaagtaagttgccgctaagaaaatccattcccaccaaaatcatggaaagt
+
+template: 	GAGGGCATCATTGGTGGCTAA
+          	|||||||||||||||||||||
+query:    	gagggcatcattggtggctaa
+
+# blaOXA-101_1_AM412777
+template: 	ATGAAAACATTTGCCGCATATGTAATTACTGCGTGTCTTTCAAGTACGGCATTAGCTAGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgaaaacatttgccgcatatgtaattactgcgtgtctttcaagtacggcattagctagt
+
+template: 	TCAATTACAGAAAATACGTTTTGGAACAAAGAGTTCTCTGCCGAAGCCGTCAATGGTGTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tcaattacagaaaatacgttttggaacaaagagttctctgccgaagccgtcaatggtgtt
+
+template: 	TTCGTGCTTTGTAAAAGTAGCAGTAAATCCTGCGCTACCAATAACTTAGCTCGTGCATCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ttcgtgctttgtaaaagtagcagtaaatcctgcgctaccaataacttagctcgtgcatca
+
+template: 	AAGGAATATCTTCCAGCATCAACATTTAAGATCCCCAACGCAATTATCGGCCTAGAAACT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aaggaatatcttccagcatcaacatttaagatccccaacgcaattatcggcctagaaact
+
+template: 	GGTGTCATAAAGAATGAGCATCAGGTTTTCAAATGGGACGGAAAGCCAAGAGCCATGAAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggtgtcataaagaatgagcatcaggttttcaaatgggacggaaagccaagagccatgaaa
+
+template: 	CAATGGGAAAGAGACTTGAGCTTAAGAGGGGCAATACAAGTTTCAGCGGTTCCCGTATTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	caatgggaaagagacttgagcttaagaggggcaatacaagtttcagcggttcccgtattt
+
+template: 	CAACAAATCGCCAGAGAAGTTGGCGAAGTAAGAATGCAGAAATATCTTAAAAAATTTTCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	caacaaatcgccagagaagttggcgaagtaagaatgcagaaatatcttaaaaaattttca
+
+template: 	TATGGTAACCAGAATATCAGTGGTGGCATTGACAAATTCTGGTTGGAGGGTCAGCTTAGA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tatggtaaccagaatatcagtggtggcattgacaaattctggttggagggtcagcttaga
+
+template: 	ATTTCCGCAGTTAATCAAGTGGAGTTTCTAGAGTCTCTATTTTTAAATAAATTGTCAGCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atttccgcagttaatcaagtggagtttctagagtctctatttttaaataaattgtcagca
+
+template: 	TCAAAAGAAAATCAGCTAATAGTAAAAGAGGCTTTGGTAACGGAGGCTGCGCCTGAATAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tcaaaagaaaatcagctaatagtaaaagaggctttggtaacggaggctgcgcctgaatat
+
+template: 	CTTGTGCATTCAAAAACTGGTTTTTCTGGTGTGGGAACTGAGTCAAATCCTGGTGTCGCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cttgtgcattcaaaaactggtttttctggtgtgggaactgagtcaaatcctggtgtcgca
+
+template: 	TGGTGGGTTGGTTGGGTTGAGAAGGGAACAGAGGTTTACTTTTTCGCCTTTAACATGGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tggtgggttggttgggttgagaagggaacagaggtttactttttcgcctttaacatggat
+
+template: 	ATAGACAACGAAAATAAGTTGCCGCTAAGAAAATCCATTCCCACCAAAATCATGGCAAGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atagacaacgaaaataagttgccgctaagaaaatccattcccaccaaaatcatggcaagt
+
+template: 	GAGGGCATCATTGGTGGCTAA
+          	|||||||||||||||||||||
+query:    	gagggcatcattggtggctaa
+
+# blaOXA-119_1_DQ767903
+template: 	ATGGCAATCCGATTCCTCACCATACTGCTATCTACTTTTTTTCTTACCTCATTCGTGCAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atggcaatccgattcctcaccatactgctatctactttttttcttacctcattcgtgcat
+
+template: 	GCGCAAGAACACGTGCTAGAGCGTTCTGACTGGAAGAAGTTCTTCAGCGACCTCCGGGCC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcgcaagaacacgtgctagagcgttctgactggaagaagttcttcagcgacctccgggcc
+
+template: 	GAAGGTGCAATCGTTATTTCAGACGAACGTCAAGCGGAGCATGCTTTATTGGTTTTTGGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gaaggtgcaatcgttatttcagacgaacgtcaagcggagcatgctttattggtttttggt
+
+template: 	CAAGAGCGAGCAGCAAAGCGTTACTCGCCTGCTTCAACCTTCAAGCTTCCACACACACTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	caagagcgagcagcaaagcgttactcgcctgcttcaaccttcaagcttccacacacactt
+
+template: 	TTTGCACTCGATGCAGACGCCGTTCGTGATGAGTTCCAGGTTTTTCGATGGGACGGCGTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tttgcactcgatgcagacgccgttcgtgatgagttccaggtttttcgatgggacggcgtt
+
+template: 	AAACGGAGCTTTGCGGGCCATAATCAAGACCAAGACTTGCGATCAGCGATGCGAAATTCT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aaacggagctttgcgggccataatcaagaccaagacttgcgatcagcgatgcgaaattct
+
+template: 	GCGGTCTGGGTTTATGAGCTATTTGCAAAAGAGATCGGAGAGGACAAAGCAAGACGCTAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcggtctgggtttatgagctatttgcaaaagagatcggagaggacaaagcaagacgctat
+
+template: 	TTAAAGCAAATTGATTATGGCAACGCCGACCCTTCGACAATCAAGGGCGATTACTGGATA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ttaaagcaaattgattatggcaacgccgacccttcgacaatcaagggcgattactggata
+
+template: 	GATGGCAATCTTGAAATCTCAGCGCACGAACAGATTTCGTTTCTCAGAAAACTCTATCGA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gatggcaatcttgaaatctcagcgcacgaacagatttcgtttctcagaaaactctatcga
+
+template: 	AATCAGCTGCCATTTCAGGTGGAACATCAGCGCTTGGTCAAAGATCTCATGATTACGGAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aatcagctgccatttcaggtggaacatcagcgcttggtcaaagatctcatgattacggaa
+
+template: 	GCCGGGCGCAACTGGATACTACGCGCAAAGACCGGCTGGGAAGGCAGGTTTGGCTGGTGG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gccgggcgcaactggatactacgcgcaaagaccggctgggaaggcaggtttggctggtgg
+
+template: 	GTAGGGTGGGTGGAGTGGCCAACCGGTCCCGTATTCTTCGCACTGAATATTGATACGCCA
+          	|||||||||||||||||||||||||||||||||||||||||_||||||||||||||||||
+query:    	gtagggtgggtggagtggccaaccggtcccgtattcttcgcgctgaatattgatacgcca
+
+template: 	AACAGAACGGATGATCTTTTCAAAAGAGAGGCAATCGCGCGGGCAATCCTTCGCTCTATC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aacagaacggatgatcttttcaaaagagaggcaatcgcgcgggcaatccttcgctctatc
+
+template: 	GACGCATTGCCGCCCAACTAA
+          	|||||||||||||||||||||
+query:    	gacgcattgccgcccaactaa
+
+# blaOXA-129_1_FJWZ01000025
+template: 	ATGAAAACCATAGCCGCATATTTAGTTCTAGTATTTTTTGCAGGCACTGCACTTTCAGAG
+          	||||||||||||||||||||||||||||||||||||||_|||||||||||||||||||||
+query:    	atgaaaaccatagccgcatatttagttctagtatttttcgcaggcactgcactttcagag
+
+template: 	TCTATTTCTGAAAATTTAGCTTGGAATAAAGAATTTTCCAGTGAATCAGTGCATGGTGTT
+          	|||||||||||||||__||||||||||||||||||||||||||||||_||||||||||||
+query:    	tctatttctgaaaatgcagcttggaataaagaattttccagtgaatctgtgcatggtgtt
+
+template: 	TTTGTACTTTGTAAAAGCAGTAGTAATTCCTGTACAACAAATAATGCAACACGTGCATCT
+          	|||||||||||||||||_|||||||||||||||||_|||||||||||__|_|||||||||
+query:    	tttgtactttgtaaaagtagtagtaattcctgtactacaaataatgcggcgcgtgcatct
+
+template: 	ACGGCCTATATTCCAGCATCAACATTCAAAATTCCCAATGCTCTCATAGGCCTTGAAACC
+          	|||||_||||||||_|||||||||||||||||||||||_||||||||_||||||||||||
+query:    	acggcatatattccggcatcaacattcaaaattcccaacgctctcatcggccttgaaacc
+
+template: 	GGCGCCATAAAAGATGCGCGGCAGGTTTTCAAATGGGACGGCAAGCCCAGAGCCATGAAG
+          	||_||_||||||_|||__||||||||||||||||||||||||||||||||||||||||||
+query:    	ggtgctataaaaaatgaacggcaggttttcaaatgggacggcaagcccagagccatgaag
+
+template: 	CAATGGGAAAAAGACTTAACGCTAAGGGGCGCTATACAAGTTTCTGCTGTTCCGGTATTT
+          	||||||||||_||||||||||||||||_||||||||||||||||||||||_|||||||||
+query:    	caatgggaaagagacttaacgctaaggagcgctatacaagtttctgctgtcccggtattt
+
+template: 	CAACAAATTGCCAGAGACATTGGCAAAAAAAGAATGCAAAAATACCTTAACCTTTTTTCA
+          	|||||||||||||||||__|||||_|||__|_|||||||||||||||||||||_||||||
+query:    	caacaaattgccagagatgttggcgaaattaaaatgcaaaaataccttaacctgttttca
+
+template: 	TATGGCAACGCCAATATAGGCGGAGGCATTGACAAATTTTGGCTAGAAGGTCAGCTTAGA
+          	|||||||||||||||||||||||_||||||||||||||||||||||||||||||||||||
+query:    	tatggcaacgccaatataggcggcggcattgacaaattttggctagaaggtcagcttaga
+
+template: 	ATCTCAGCAGTCAATCAAGTTAAATTTTTAGAGTCGCTTTACCTAAATAATTTGCCAGCA
+          	||||||||||||||||||||||||||||||||||||||||_|||_|||||||||||||||
+query:    	atctcagcagtcaatcaagttaaatttttagagtcgctttgcctgaataatttgccagca
+
+template: 	TCTAAAGCAAACCAACTTATAGTAAAAGAGGCAATAGTTACAGAAGCAACTCCAGAATAT
+          	|||||||_|||||||||||||||||||||||||||||||||_||||||||||||||||||
+query:    	tctaaagaaaaccaacttatagtaaaagaggcaatagttactgaagcaactccagaatat
+
+template: 	ATAGTGCATTCAAAAACCGGGTATTCCGGTGTGGGCACAGAATCAAATCCTGGTGTCGCT
+          	|||||||||||||||||_||||||||||||||_||||||||||||||_||||||||||||
+query:    	atagtgcattcaaaaactgggtattccggtgttggcacagaatcaaaacctggtgtcgct
+
+template: 	TGGTGGGTTGGTTGGGTAGAAAAAGGAACTGAGGTTTACTTTTTTGCATTTAACATGGAC
+          	|||||||||||||||||||||||||||||||||||||||||_||||||||||||||||||
+query:    	tggtgggttggttgggtagaaaaaggaactgaggtttacttctttgcatttaacatggac
+
+template: 	ATAGACAATGAGAGTAAGTTGCCGTCAAGAAAATCCATTCCAACGAAAATCATGGCAAGT
+          	||||||||||||||||||||_|||||||||||||||||||||||||||||||||||||||
+query:    	atagacaatgagagtaagttaccgtcaagaaaatccattccaacgaaaatcatggcaagt
+
+template: 	GAAGGTATCATCATTGGTGGCTAA
+          	||||||||||||||||||||||||
+query:    	gaaggtatcatcattggtggctaa
+
+# blaOXA-198_1_HQ634775
+template: 	ATGCATAAACACATGAGTAAGCTCTTCATCGCTTTTTTAGCCTTTCTGCTGTCGGTGCCA
+          	|_|||||||||||||||||||_||||_||||||||||||||||||||_||||||||||||
+query:    	aggcataaacacatgagtaagttctttatcgcttttttagcctttctactgtcggtgcca
+
+template: 	GCAGCCGCTGAAGACCAGACACTTGCCGAGCTCTTTGCCCAACAAGGCATTGACGGGACT
+          	||||_|||||||||||||_||||||||__|||||||||||||||||__||||||||||||
+query:    	gcagtcgctgaagaccaggcacttgccaggctctttgcccaacaagatattgacgggact
+
+template: 	ATAGTGATTTCGTCGCTACACAACGGAAAGACATTTATCCACAACGATCCCCGCGCAAAA
+          	||_||||||||||||||||||||||||||||||||_||||||||||||||||||||||||
+query:    	atcgtgatttcgtcgctacacaacggaaagacattcatccacaacgatccccgcgcaaaa
+
+template: 	CAGAGATTCTCGACAGCATCCACGTTCAAGATACTGAACACGCTGATCTCGCTCGAAGAA
+          	||||||||||||||||||||||||||||||||||||||_|||||||||||||||||||||
+query:    	cagagattctcgacagcatccacgttcaagatactgaatacgctgatctcgctcgaagaa
+
+template: 	AAAGCCATCTCTGGAAAAGACGATGTGCTGAAATGGGACGGGCATATTTACGATTTTCCA
+          	|||||_||||||||||||||||||||_||||_||||||||||||||||||||||||||||
+query:    	aaagctatctctggaaaagacgatgtactgacatgggacgggcatatttacgattttcca
+
+template: 	GATTGGAATCGTGACCAGACGCTAGAAAGTGCGTTCAAGGTTTCCTGTGTCTGGTGTTAT
+          	||||||||||||||||||||_||_||||||||||||||||||||||||||||||||||_|
+query:    	gattggaatcgtgaccagacactggaaagtgcgttcaaggtttcctgtgtctggtgtttt
+
+template: 	CAGGCGCTTGCACGCCAGGTCGGCGCGGAGAAGTATCGAAATTATTTACGCAAGTCAGTT
+          	||||_|||||||||||_||||||||||||||||||||||_||||||||_|||||||||||
+query:    	caggagcttgcacgccgggtcggcgcggagaagtatcgacattatttaggcaagtcagtt
+
+template: 	TACGGAGAATTACGCGAGCCTTTTGAGGAAACAACATTCTGGCTTGATGGTTCACTTCAA
+          	|||||||||||||||||||||||||||||||||||||||||||||||||||||_||||||
+query:    	tacggagaattacgcgagccttttgaggaaacaacattctggcttgatggttcgcttcaa
+
+template: 	ATCAGCGCAATTGAACAAGTGAATTTCCTCAAGAAAGTTCATCTGCGCACTCTCCCATTC
+          	|||||||||||||||||||||||||||||||||_||||||||||||||||||||||_|||
+query:    	atcagcgcaattgaacaagtgaatttcctcaagcaagttcatctgcgcactctccctttc
+
+template: 	AGTGCATCGTCCTACGAAACGCTACGACAAATCATGCTTATCGAGCAAACGCCGGCTTTT
+          	|||||||||||||||||||||||||||||||||||||||_||||||||||||||||||||
+query:    	agtgcatcgtcctacgaaacgctacgacaaatcatgcttgtcgagcaaacgccggctttt
+
+template: 	ACGCTGCGGGCCAAGACAGGCTGGGCAACAAGAGTAAAGCCGCAAGTTGGCTGGTATGTG
+          	||||||_|||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	acgctgtgggccaagacaggctgggcaacaagagtaaagccgcaagttggctggtatgtg
+
+template: 	GGCCATGTCGAAACTCCAACGGATGTATGGTTCTTTGCCACGAATATTGAAGTCCGTGAC
+          	||||||||_||||||||||_|||||||||||||||||||||||||||||||||||||||_
+query:    	ggccatgttgaaactccaaaggatgtatggttctttgccacgaatattgaagtccgtgat
+
+template: 	GAAAAAGACTTGCCCTTACGTCAGAAGCTAACGCGAAAAGCATTACAAGCAAAGGGGATC
+          	|||||_||||||||||||||||||||_|||||||||||||||||||||||_|||||||||
+query:    	gaaaaggacttgcccttacgtcagaaactaacgcgaaaagcattacaagccaaggggatc
+
+template: 	ATCGAATAA
+          	|||||||||
+query:    	atcgaataa
+
+# blaVEB-1_1_HM370393
+template: 	ATGAAAATCGTAAAAAGGATATTATTAGTATTGTTAAGTTTATTTTTTACAGTTGTGTAT
+          	____________________________________________________________
+query:    	------------------------------------------------------------
+
+template: 	TCAAATGCTCAAACTGACAACTTAACTTTGAAAATTGAGAATGTTTTAAAGGCAAAAAAT
+          	____________________________________________________________
+query:    	------------------------------------------------------------
+
+template: 	GCCAGAATAGGAGTAGCAATATTCAACAGCAATGAGAAGGATACTTTGAAGATTAATAAC
+          	____________________________________________________________
+query:    	------------------------------------------------------------
+
+template: 	GACTTCCATTTCCCGATGCAAAGCGTTATGAAATTTCCGATTGCTTTAGCCGTTTTGTCT
+          	_________|||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	---------ttcccgatgcaaagcgttatgaaatttccgattgctttagccgttttgtct
+
+template: 	GAGATAGATAAAGGGAATCTTTCTTTTGAACAAAAAATAGAGATTACCCCTCAAGACCTT
+          	||||||||||||||_|||||||||||||||||||||||||||||||||||||||||||||
+query:    	gagatagataaagg-aatctttcttttgaacaaaaaatagagattacccctcaagacctt
+
+template: 	TTGCCTAAAACGTGGAGTCCGATTAAAGAGGAATTCCCTAATGGAACAACTTTGACGATT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ttgcctaaaacgtggagtccgattaaagaggaattccctaatggaacaactttgacgatt
+
+template: 	GAACAAATACTAAATTATACAGTATCAGAGAGCGACAATATTGGTTGTGATATTTTGCTA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gaacaaatactaaattatacagtatcagagagcgacaatattggttgtgatattttgcta
+
+template: 	AAATTAATCGGAGGAACTGATTCTGTTCAAAAATTCTTGAATGCTAATCATTTCACTGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aaattaatcggaggaactgattctgttcaaaaattcttgaatgctaatcatttcactgat
+
+template: 	ATTTCAATCAAAGCAAACGAAGAACAAATGCACAAGGATTGGAATACCCAATATCAAAAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atttcaatcaaagcaaacgaagaacaaatgcacaaggattggaatacccaatatcaaaat
+
+template: 	TGGGCAACCCCAACAGCGATGAACAAACTGTTAATAGATACTTATAATAATAAGAACCAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tgggcaaccccaacagcgatgaacaaactgttaatagatacttataataataagaaccaa
+
+template: 	TTACTTTCTAAAAAAA-GTTATGATTTTATTTGGAAAATTATGAGAGAAACAACAACAGG
+          	||||||||||||||||_|||||||||||||||||||||||||||||||||||||||||||
+query:    	ttactttctaaaaaaaagttatgattttatttggaaaattatgagagaaacaacaacagg
+
+template: 	AAGTAACCGATTAAAAGGACAATTACCAAAGAATACAATTGTTGCTCATAAAACAGGGAC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aagtaaccgattaaaaggacaattaccaaagaatacaattgttgctcataaaacagggac
+
+template: 	TTCCGGAATAAATAATGGAATTGCAGCAGCCACTAATGATGTTGGGGTAATTACTTTACC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ttccggaataaataatggaattgcagcagccactaatgatgttggggtaattactttacc
+
+template: 	GAATGGACAATTAATTTTTATAAGCGTATTTGTTGCAGAGTCCAAAGAAACTTCGGAAAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gaatggacaattaatttttataagcgtatttgttgcagagtccaaagaaacttcggaaat
+
+template: 	TAATGAAAAGATTATTTCAGACATTGCAAAAATAACGTGGAATTACTATTTGAATAAATA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	taatgaaaagattatttcagacattgcaaaaataacgtggaattactatttgaataaata
+
+template: 	A
+          	|
+query:    	a
+
+# blaLCR-1_1_X56809
+template: 	ATGCTAAAGAGCACCCTTCTGGCCTTTGGTCTCTTTATTGCGCTCTCAGCGCGTGCAGAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgctaaagagcacccttctggcctttggtctctttattgcgctctcagcgcgtgcagag
+
+template: 	AACCAGGCAATCGCCAAGCTTTTCCTGAGGGCAGGGGTCGATGGGACCATCGTCATCGAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aaccaggcaatcgccaagcttttcctgagggcaggggtcgatgggaccatcgtcatcgag
+
+template: 	TCTCTAACCACCGGACAGCGCTTGGTTCACAACGATCCTCGTGCGCAACAACGATACCCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tctctaaccaccggacagcgcttggttcacaacgatcctcgtgcgcaacaacgatacccg
+
+template: 	GCAGCTTCCACGTTCAAGGTACTCAATACCTTGATTGCTCTCGAAGAGGGCGCCATTTCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcagcttccacgttcaaggtactcaataccttgattgctctcgaagagggcgccatttca
+
+template: 	GGTGAGAACCAGATCTTTCACTGGAACGGTACCCAGTATTCGATTGCGAATTGGAACCAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggtgagaaccagatctttcactggaacggtacccagtattcgattgcgaattggaaccag
+
+template: 	GACCAGACTCTAGACAGTGCGTTTAAAGTGAGTTGTGTCTGGTGCTACCAGCAGATTGCC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gaccagactctagacagtgcgtttaaagtgagttgtgtctggtgctaccagcagattgcc
+
+template: 	CTTCGAGTGGGGGCACTCAAGTACCCAGCCTATATTCAACAGACAAACTATGGTCATTTA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cttcgagtgggggcactcaagtacccagcctatattcaacagacaaactatggtcattta
+
+template: 	CTGGAACCCTTCAATGGAACGGAGTTTTGGCTGGATGGCTCTTTGACGATCAGCGCGGAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctggaacccttcaatggaacggagttttggctggatggctctttgacgatcagcgcggaa
+
+template: 	GAACAGGTTGCCTTTCTCCGACAGGTTGTTGAGCGAAAACTACCGTTCAAGGCGAGCAGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gaacaggttgcctttctccgacaggttgttgagcgaaaactaccgttcaaggcgagcagc
+
+template: 	TATGATTCCCTGAAGAAAGTCATGTTCGCCGATGAGAATGCCCAGTATCGCCTTTATGCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tatgattccctgaagaaagtcatgttcgccgatgagaatgcccagtatcgcctttatgca
+
+template: 	AAAACAGGTTGGGCGACCCGCATGACTCCCTCGGTGGGTTGGTATGTTGGCTATGTTGAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aaaacaggttgggcgacccgcatgactccctcggtgggttggtatgttggctatgttgaa
+
+template: 	GCAAAGGACGATGTTTGGCTGTTTGCCCTGAATCTTGCTACCCGCGACGCGAATGACCTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcaaaggacgatgtttggctgtttgccctgaatcttgctacccgcgacgcgaatgacctg
+
+template: 	CCCCTACGAACGCAGATAGCCAAAGACGCGCTGAAGGCGATAGGTGCGTTTCCTACGAAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cccctacgaacgcagatagccaaagacgcgctgaaggcgataggtgcgtttcctacgaag
+
+template: 	TAA
+          	|||
+query:    	taa
+
+# blaIMP-18_1_AY780674
+template: 	ATGAAAAAATTATTTGTTTTATGTGTATTCTTCCTTTGCAACATTGCTGCTGCAGATGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgaaaaaattatttgttttatgtgtattcttcctttgcaacattgctgctgcagatgat
+
+template: 	TCTTTGCCTGATTTAAAAATTGAGAAGCTTGAAAAAGGCGTTTATGTTCATACTTCGTTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tctttgcctgatttaaaaattgagaagcttgaaaaaggcgtttatgttcatacttcgttt
+
+template: 	GAAGAAGTTAAAGGTTGGGGTGTAGTCACAAAACACGGTTTAGTGGTTCTTGTAAAGAAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gaagaagttaaaggttggggtgtagtcacaaaacacggtttagtggttcttgtaaagaat
+
+template: 	GATGCTTATCTGATAGATACTCCAATTACCGCTAAAGATACTGAAAAATTAGTTAATTGG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gatgcttatctgatagatactccaattaccgctaaagatactgaaaaattagttaattgg
+
+template: 	TTTATTGAGCACGGCTATAGAATCAAAGGCAGTATTTCCACACATTTCCATGGCGACAGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tttattgagcacggctatagaatcaaaggcagtatttccacacatttccatggcgacagt
+
+template: 	ACGGCTGGAATAGAGTGGCTTAATTCTCAATCTATCTCCACGTATGCCTCTGAATTAACA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	acggctggaatagagtggcttaattctcaatctatctccacgtatgcctctgaattaaca
+
+template: 	AATGAACTTCTAAAAAAAGACAATAAGGTGCAAGCTACAAATTCTTTTAGTGGAGTTAGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aatgaacttctaaaaaaagacaataaggtgcaagctacaaattcttttagtggagttagt
+
+template: 	TATTCACTTATCAAAAACAAAATTGAAGTTTTCTATCCAGGTCCAGGACACACTCAAGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tattcacttatcaaaaacaaaattgaagttttctatccaggtccaggacacactcaagat
+
+template: 	AACGTAGTGGTTTGGTTACCTGAAAAGAAAATTTTATTCGGTGGTTGCTTTGTTAAACCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aacgtagtggtttggttacctgaaaagaaaattttattcggtggttgctttgttaaaccg
+
+template: 	GACGGTCTTGGAAATTTAGGGGATGCAAATTTAGAAGCTTGGCCAAAGTCCGCTAAAATA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gacggtcttggaaatttaggggatgcaaatttagaagcttggccaaagtccgctaaaata
+
+template: 	TTAATGTCTAAATATGGTAAAGCAAAACTGGTTGTTTCAAGTCATAGTGAAATTGGAAAC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ttaatgtctaaatatggtaaagcaaaactggttgtttcaagtcatagtgaaattggaaac
+
+template: 	GCATCACTCTTGCAGCGCACATGGGAGCAGGCTGTTAAAGGGTTAAATGAAAGTAAAAAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcatcactcttgcagcgcacatgggagcaggctgttaaagggttaaatgaaagtaaaaaa
+
+template: 	CCGTTACAGCCAAGTAGCTAA
+          	|||||||||||||||||||||
+query:    	ccgttacagccaagtagctaa
+
+# blaOXA-20_2_AF024602
+template: 	TTGATAATCCGATTTCTAGCACTGCTTTTCTCAGCTGTTGTACTTGTCTCTCTTGGTCAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ttgataatccgatttctagcactgcttttctcagctgttgtacttgtctctcttggtcat
+
+template: 	GCACAAGAAAAAACGCATGAGAGCTCTAATTGGGGGAAATACTTTAGTGATTTCAACGCT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcacaagaaaaaacgcatgagagctctaattgggggaaatactttagtgatttcaacgct
+
+template: 	AAAGGTACAATAGTTGTAGTAGATGAACGCACAAACGGTAATTCCACATCGGTTTATAAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aaaggtacaatagttgtagtagatgaacgcacaaacggtaattccacatcggtttataat
+
+template: 	GAATCCCGGGCTCAGCAGCGCTATTCGCCTGCGTCCACATTCAAGATTCCGCATACCCTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gaatcccgggctcagcagcgctattcgcctgcgtccacattcaagattccgcataccctt
+
+template: 	TTTGCGCTGGATGCAGGGGCGGTTCGCGATGAGTTTCATGTTTTTCGATGGGACGGCGCT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tttgcgctggatgcaggggcggttcgcgatgagtttcatgtttttcgatgggacggcgct
+
+template: 	AAAAGAAGCTTTGCAGGTCACAATCAAGACCAAAACCTACGATCGGCAATGCGCAATTCT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aaaagaagctttgcaggtcacaatcaagaccaaaacctacgatcggcaatgcgcaattct
+
+template: 	ACCGTTTGGGTCTATCAACTATTCGCAAAAGAAATAGGCGAAAACAAAGCACGAAGCTAC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	accgtttgggtctatcaactattcgcaaaagaaataggcgaaaacaaagcacgaagctac
+
+template: 	CTAGAAAAATTAAACTACGGCAATGCAGACCCCTCGACCAAGAGCGGTGACTACTGGATA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctagaaaaattaaactacggcaatgcagacccctcgaccaagagcggtgactactggata
+
+template: 	GATGGAAATCTTGCAATTTCAGCAAATGAACAAATTTCCATCCTAAAGAAGCTTTATCGA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gatggaaatcttgcaatttcagcaaatgaacaaatttccatcctaaagaagctttatcga
+
+template: 	AATGAGCTTCCTTTTAGGGTAGAGCACCAACGCTTGGTTAAAGACTTGATGATTGTCGAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aatgagcttccttttagggtagagcaccaacgcttggttaaagacttgatgattgtcgaa
+
+template: 	GCCAAACGCGATTGGATACTACGTGCCAAAACAGGCTGGGATGGTCAAATGGGTTGGTGG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gccaaacgcgattggatactacgtgccaaaacaggctgggatggtcaaatgggttggtgg
+
+template: 	GTCGGTTGGGTAGAGTGGCCTACAGGCCCAGTATTTTTTGCGTTAAATATCGACACGCCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gtcggttgggtagagtggcctacaggcccagtattttttgcgttaaatatcgacacgcca
+
+template: 	AACAGGATGGAAGACCTTCATAAACGAGAGGCAATTGCGCGTGCTATTCTTCAATCCGTC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aacaggatggaagaccttcataaacgagaggcaattgcgcgtgctattcttcaatccgtc
+
+template: 	AATGCTTTGCCACCCAACTAG
+          	|||||||||||||||||||||
+query:    	aatgctttgccacccaactag
+
+# ere(D)_1_KP265721
+template: 	ATGAAAAATATAAAACCCTTAACTTTTCCGTTTAATTCGGAAAATAATACATCCATAAAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgaaaaatataaaacccttaacttttccgtttaattcggaaaataatacatccataaaa
+
+template: 	CAAAGTCTTTTTCGATTTCGAGAATATTTTGATTCTTCTACAATTGTTGGTTTAGGCGAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	caaagtctttttcgatttcgagaatattttgattcttctacaattgttggtttaggcgaa
+
+template: 	AACTCACATTTCATAAAAGAGTTTTTTACATTCAGGCATCAAGTTATTGAGTTTTTAGTA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aactcacatttcataaaagagttttttacattcaggcatcaagttattgagtttttagta
+
+template: 	ACTGAATGTGATTTTGACACCTTGGCATTTGAGTTTGGTTTTTCTGAAGGATTAGAAGTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	actgaatgtgattttgacaccttggcatttgagtttggtttttctgaaggattagaagtt
+
+template: 	GATAAGTGGATAAAATCACAAATTCCATTCGACGATTTGGATAAGTTACTGTCACACTTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gataagtggataaaatcacaaattccattcgacgatttggataagttactgtcacacttt
+
+template: 	TATTATCCAAATGAGTTTAAAGATACTTTGCTATGGCTTCGTCGGTATAATCAAGACAAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tattatccaaatgagtttaaagatactttgctatggcttcgtcggtataatcaagacaat
+
+template: 	AATAATCAAATTACCTTTTTAGGTGTGGATATTCCTAAAAATGGAGGTTCTTATTTTCCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aataatcaaattacctttttaggtgtggatattcctaaaaatggaggttcttattttcca
+
+template: 	AACTTTCGTATTGTATCTGATTATTTGCAAAGACTTTCAATCGTTTCTTCTGATGTCTTA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aactttcgtattgtatctgattatttgcaaagactttcaatcgtttcttctgatgtctta
+
+template: 	CAGAAGATTTTAAATCTTGCTGAGAAATTTGATTTCTATTCGACTTCTCAGCTTGCGTTA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cagaagattttaaatcttgctgagaaatttgatttctattcgacttctcagcttgcgtta
+
+template: 	AATTTATCGCTTTTTGATGAAGCTGAACATAATGAATTAAAAGCATTGCTATTAAAAGTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aatttatcgctttttgatgaagctgaacataatgaattaaaagcattgctattaaaagtt
+
+template: 	TACATTCGTTTGGTCACTCTTCAACCAAAACTGGAAAGTTTAGAGTTTCAATCGATACTT
+          	||||||||||||_|_|||||||||||||||_|_|||||||||||_||||||||||||_||
+query:    	tacattcgtttgattactcttcaaccaaaattagaaagtttagaatttcaatcgatagtt
+
+template: 	CATCAAGTTAAAGGCTTGATTTATATGAATTATAATGCTGATGCTATGGAAAGCTTCATT
+          	|||||||||||||||||||||||||||||||||||||||||||||||||||||_||||||
+query:    	catcaagttaaaggcttgatttatatgaattataatgctgatgctatggaaagtttcatt
+
+template: 	ACTGAAAAGGGAATTGAGGGAGATATGGGAGCAAAAGACCAGTATATGGCAGAAAGTATT
+          	|||||||_|||||||||_||||||||||||||||||||||||||||||||||||||_|||
+query:    	actgaaaggggaattgaaggagatatgggagcaaaagaccagtatatggcagaaagcatt
+
+template: 	GATTGGTTTTTGAAAAATTCACTTGGTAAAAAGATTATTTTAGTTGCCCACAATGCTCAC
+          	|||||||||||||||||||||||||||||||||||||||||_||||||||||||||||||
+query:    	gattggtttttgaaaaattcacttggtaaaaagattattttggttgcccacaatgctcac
+
+template: 	ATTCAAAAAACTCCGGTCGATTTTGACGGATTTATTAGTTGTTATCCAATGGGGCAAAGA
+          	|||||||||||||||||_||||||||_|||||||||||||||||||||||||||||||||
+query:    	attcaaaaaactccggtagattttgatggatttattagttgttatccaatggggcaaaga
+
+template: 	CTTTCGATGACTTTTGGAGAAAAATACAAAGCATTTGCAATAACTAATCTACGTGGAGAA
+          	||||||||||||||||||||||||||_|||||||||||||||||||||||||||||||||
+query:    	ctttcgatgacttttggagaaaaatataaagcatttgcaataactaatctacgtggagaa
+
+template: 	ACTGCCGCATTGTATCCTGATAATGATTATCAATTTGGTTTTAGGGTTGATAAATTTCCA
+          	|||||_||||||||||||||||||||||||||||||||_|||||||||||||||||||||
+query:    	actgcggcattgtatcctgataatgattatcaatttggctttagggttgataaatttcca
+
+template: 	CTTGATTCTCCAGAGTCGGATTCTGTTGAATTTTTTATGCAGGAATTATCAGGAAAAGAA
+          	|||||||_|||||||||||||||||||||||||_|||||||_|||||___||||||||||
+query:    	cttgattttccagagtcggattctgttgaatttattatgcaagaatttggaggaaaagaa
+
+template: 	TGCTGTTTAATAATCAATAAAAGTAAGGAATTAAAAAATTGTAGTAAGATTCGTTTTGAT
+          	|||||||||_||||_||_|_|||||_|||||||||||||||||_|||||||||_||||||
+query:    	tgctgtttactaatgaacagaagtacggaattaaaaaattgtaataagattcgatttgat
+
+template: 	TCTATATATCTAAAAACTGAAATAGTAGATTCTTTTGATGGGATTTTCCTAATAGAAAAA
+          	||_||_|__||||||||||||||||_|||__|||||||_||_|||||_||||||||||||
+query:    	tcgatgtgcctaaaaactgaaatagaagaagcttttgacggaatttttctaatagaaaaa
+
+template: 	TCAACTGTTTCAGAAATAGTGGATTGA
+          	|||||||||||||||_|||||||||||
+query:    	tcaactgtttcagaagtagtggattga
+
+# erm(F)_3_M17808
+template: 	ATGACAAAAAAGAAATTGCCCGTTCGTTTTACGGGTCAGCACTTTACTATTGATAAAGTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgacaaaaaagaaattgcccgttcgttttacgggtcagcactttactattgataaagtg
+
+template: 	CTAATAAAAGATGCAATAAGACAAGCAAATATAAGTAATCAGGATACGGTTTTAGATATT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctaataaaagatgcaataagacaagcaaatataagtaatcaggatacggttttagatatt
+
+template: 	GGGGCAGGCAAGGGGTTTCTTACTGTTCATTTATTAAAAATCGCCAACAATGTTGTTGCT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggggcaggcaaggggtttcttactgttcatttattaaaaatcgccaacaatgttgttgct
+
+template: 	ATTGAAAACGACACAGCTTTGGTTGAACATTTACGAAAATTATTTTCTGATGCCCGAAAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	attgaaaacgacacagctttggttgaacatttacgaaaattattttctgatgcccgaaat
+
+template: 	GTTCAAGTTGTCGGTTGTGATTTTAGGAATTTTGCAGTTCCGAAATTTCCTTTCAAAGTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gttcaagttgtcggttgtgattttaggaattttgcagttccgaaatttcctttcaaagtg
+
+template: 	GTGTCAAATATTCCTTATGGCATTACTTCCGATATTTTCAAAATCCTGATGTTTGAGAGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gtgtcaaatattccttatggcattacttccgatattttcaaaatcctgatgtttgagagt
+
+template: 	CTTGGAAATTTTCTGGGAGGTTCCATTGTCCTTCAATTAGAACCTACACAAAAGTTATTT
+          	|||||||||||||||||||||||||||||||||||_||||||||||||||||||||||||
+query:    	cttggaaattttctgggaggttccattgtccttcagttagaacctacacaaaagttattt
+
+template: 	TCGAGGAAGCTTTACAATCCATATACCGTTTTCTATCATACTTTTTTTGATTTGAAACTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tcgaggaagctttacaatccatataccgttttctatcatactttttttgatttgaaactt
+
+template: 	GTCTATGAGGTAGGTCCTGAAAGTTTCTTGCCACCGCCAACTGTCAAATCAGCCCTGTTA
+          	|||||||||||||||||||||||||||||_||||||||||||||||||||||||||||||
+query:    	gtctatgaggtaggtcctgaaagtttctttccaccgccaactgtcaaatcagccctgtta
+
+template: 	AACATTAAAAGAAAACACTTATTTTTTGATTTTAAGTTTAAAGCCAAATACTTAGCATTT
+          	|||||||||||||||||_||||||||||||||||||||||||||||||||||||||||||
+query:    	aacattaaaagaaaacagttattttttgattttaagtttaaagccaaatacttagcattt
+
+template: 	ATTTCCTGTCTGTTAGAGAAACCTGATTTATCTGTAAAAACAGCTTTAAAGTCGATTTTC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atttcctgtctgttagagaaacctgatttatctgtaaaaacagctttaaagtcgattttc
+
+template: 	AGGAAAAGTCAGGTCAGGTCAATTTCGGAAAAATTCGGTTTAAACCTTAATGCTCAAATT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aggaaaagtcaggtcaggtcaatttcggaaaaattcggtttaaaccttaatgctcaaatt
+
+template: 	GTTTGTTTGTCTCCAAGTCAATGGTTAAACTGTTTTTTGGAAATGCTGGAAGTTGTCCCT
+          	||||||||||||||||||||||||_|||||||||||||||||||||||||||||||||||
+query:    	gtttgtttgtctccaagtcaatgggtaaactgttttttggaaatgctggaagttgtccct
+
+template: 	GAAAAATTTCATCCTTCGTAG
+          	|||||||||||||||||||||
+query:    	gaaaaatttcatccttcgtag
+
+# msr(D)_3_AF227520
+template: 	ATGGAATTAATATTAAAAGCAAAAGACATTAGTGTGGAATTCAAAGGACACGATGTTTTA
+          	________________________||||||_||||||||||||_|||_|__||||||||_
+query:    	------------------------gacattcgtgtggaattcacagggcgagatgttttg
+
+template: 	GATATAAATGAATTAGAAGTATATGATTATGACCGTATTGGTTTAGTAGGAGCAAATGGT
+          	||||||_|||||_|||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gatatagatgaaatagaagtatatgattatgaccgtattggtttagtaggagcaaatggt
+
+template: 	GCAGGAAAAAGCACTTTATTCAAGGTACTTTTAGGAGAATTAATTCCCCCAGGATGTAAA
+          	||||||||||||||||||||||||||_||||||||_|||||||_|||_||||||||||||
+query:    	gcaggaaaaagcactttattcaaggtgcttttaggggaattaactcctccaggatgtaaa
+
+template: 	ATGAATCATCTGGGTGAACTTGCCTATATTCCCCAGTTGGACGAAGTAACTCTGCAGGAG
+          	|||||||_|||||||||||||_|||_|||_||_||||||||_|||||||_|_|||_||||
+query:    	atgaatcgtctgggtgaactttcctttatccctcagttggatgaagtaagtttgcgggag
+
+template: 	GAAAAAGATTTTGCGCTTGTAGGCAAGCTAGGTGTTGAGCAATTAAATATACAGACCATG
+          	||||||||||||||_||_|||||||||||_||||||||||||||||||||_|||||||||
+query:    	gaaaaagattttgcactagtaggcaagctcggtgttgagcaattaaatattcagaccatg
+
+template: 	AGCGGTGGTGAAGAAACAAGGCTTAAAATAGCACAGGCCTTATCGGCACAGGTTCATGGT
+          	||||||||_|||||||||||||||||||||||||||||||||||_|||||_||_||||||
+query:    	agcggtggggaagaaacaaggcttaaaatagcacaggccttatcagcacaagtacatggt
+
+template: 	ATTTTAGCGGATGAACCTACGAGCCATTTAGACCGTGAAGGAATTGATTTTCTAATAGGA
+          	||||||||_|||||||||||_||_|||_||||||||||||||||||||||||||||_|||
+query:    	attttagccgatgaacctaccagtcatctagaccgtgaaggaattgattttctaattgga
+
+template: 	CAGCTAAAATATTTTACAGGTGCACTGTTAGTTATTAGCCATGACCGCTATTTTCTTGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cagctaaaatattttacaggtgcactgttagttattagccatgaccgctattttcttgat
+
+template: 	GAAATAGTAGATAAAATATGGGAACTGAAAGATGGCAAAATCACTGAGTATTGGGGAAAC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gaaatagtagataaaatatgggaactgaaagatggcaaaatcactgagtattggggaaac
+
+template: 	TATTCTGATTATCTTCGTCAGAAAGAGGAAGAACGTAAGAGACAAGCTGCAGAATACGAA
+          	|||||||||||||||||||||||||||||||||||_|||||_|||||||||_||||||||
+query:    	tattctgattatcttcgtcagaaagaggaagaacgcaagagccaagctgcacaatacgaa
+
+template: 	CAATTTATTGCGGAACGTGCTCGATTGGAAAGGGCTGCGGAGGAAAAGCGAAAACAGGCT
+          	||||||||||||||||||||_|||_||||||||||||||||||||||||||||_|||||_
+query:    	caatttattgcggaacgtgcccgactggaaagggctgcggaggaaaagcgaaagcaggcc
+
+template: 	CGTAAAATAGAACAGAAGGCAAAAGGTTCTTCAAAGAAAAAAAGTACTGAAGGCGGAGGG
+          	||||||_|||||_|_||||||||||||_||||||_|||||||||||||||_|||||||||
+query:    	cgtaaattagaaaaaaaggcaaaaggtgcttcaaggaaaaaaagtactgagggcggaggg
+
+template: 	CGTTTAGCTCATCAAAAATCAATAGGAAGTAAGGAAAAAAAGATGCATAATGCCGCTAAA
+          	|||||||||||||||||||||||_||||||||||||||||||||||||||||_||||||_
+query:    	cgtttagctcatcaaaaatcaatgggaagtaaggaaaaaaagatgcataatgtcgctaag
+
+template: 	TCCCTAGAGAACAGGATTGCGGCATTAGGAAAAGTAGAAGCTCCGGAAGGCATTCGCAGA
+          	||||||||__|_|||||||||||_||||||||_||||||||||||||||_||||||||||
+query:    	tccctagaacataggattgcggccttaggaaatgtagaagctccggaagacattcgcaga
+
+template: 	ATTCGTTTCAGGCAAAGTAAAGCATTGGAGCTCCATAATCCATACCCTATAGTCGGTGCG
+          	|||||||||||||||||||||||||||||||||||||||||||||||||||||||||_||
+query:    	attcgtttcaggcaaagtaaagcattggagctccataatccataccctatagtcggtacg
+
+template: 	GAAATTAATAAAGTATTTGGGGATAAGGCACTGTTTGAAAATGCATCTTTTCAAATTCCG
+          	_||||_||||||_|||||||||||||||||||||||||||||||||||||||||||||__
+query:    	aaaatcaataaaatatttggggataaggcactgtttgaaaatgcatcttttcaaattct-
+
+template: 	CTAGGAGCAAAAGTGGCATTAACGGGTGGTAATGGAACCGGAAAAACAACTTTAATCCAA
+          	||||||||||||||_||__||||_||_|||||||||||_|||||||||||_|||||||||
+query:    	ctaggagcaaaagtagcgctaactggaggtaatggaacaggaaaaacaaccttaatccaa
+
+template: 	ATGATCTTAAACCATGAAGAAGGAATTTCTATTTCACCTAAGGCAAAAATAGGTTACTTT
+          	|||||||||||_||||||||_||||||_|||||||||_||||||_||||||||_||||||
+query:    	atgatcttaaatcatgaagatggaattactatttcacgtaaggccaaaataggatacttt
+
+template: 	GCACAGAATGGTTACAAGTACAACAGTAATCAGAATGTTATGGAGTTTATGCAGAAGGAT
+          	|||||_|||||||||||||||||||||||_||_||_||__||||_|||||||||_|||||
+query:    	gcacaaaatggttacaagtacaacagtaaacaaaaagtcttggaatttatgcaggaggat
+
+template: 	TGTGATTACAATATATCAGAAATTCGTTCTGTGCTAGCATCTATGGGGTTCAAACAGAAC
+          	||||||||||||_|_||_||||||||||||||__|||||||_||_||__|_|||||_|||
+query:    	tgtgattacaatgtttcggaaattcgttctgtattagcatcaataggaattaaacaaaac
+
+template: 	GATATTGGAAAAAGCTTATCTGTTTTAAGCGGTGGAGAAATTATAAAATTGTTGCTTGCT
+          	||_||_||||||||_|||_||||||||||||||||_||||||||_|||||_|||_|_|||
+query:    	gacataggaaaaagtttagctgttttaagcggtggtgaaattatgaaattattgttagct
+
+template: 	AAAATGCTCATGGGTAGATATAACATCCTAATAATGGATGAACCCAGTAACTTCCTTGAC
+          	||||||||_||||||||||||||||||_||_||||||||||||||||_||||||||||||
+query:    	aaaatgcttatgggtagatataacatcttactaatggatgaacccagcaacttccttgac
+
+template: 	ATACCAAGTTTAGAGGCTTTGGAAATACTAATGAAGGAGTACACCGGAACTATCGTGTTT
+          	||||||||_||||||||||||||||||_|||||||||||||__|_||||||||_||||||
+query:    	ataccaagcttagaggctttggaaatattaatgaaggagtatgctggaactatagtgttt
+
+template: 	ATCACCCACGATAAACGATTACTCGAAAATGTAGCTGATGTAGTTTATGAAATTAGAGAT
+          	||||||||_||_|||||__|||||||_|||||_||||||||_||||||||||||||_|||
+query:    	atcacccatgacaaacggctactcgataatgtggctgatgtggtttatgaaattagtgat
+
+template: 	AAGAAAATTAAGCTGAAACATTAA
+          	||||||||_||_||||||||||||
+query:    	aagaaaataaatctgaaacattaa
+
+# msr(E)_1_FR751518
+template: 	ATGAGTTTAATTATTAAAGCGAGAAACATACGCTTGGATTATGCTGGGCGTGATGTTTTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgagtttaattattaaagcgagaaacatacgcttggattatgctgggcgtgatgttttg
+
+template: 	GATATTGATGAATTGGAAATTCACTCTTATGACCGTATTGGTCTTGTGGGTGATAACGGA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gatattgatgaattggaaattcactcttatgaccgtattggtcttgtgggtgataacgga
+
+template: 	GCAGGAAAGAGTAGTTTACTCAAAGTACTTAATGGCGAAATTGTTTTAGCCGAAGCGACA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcaggaaagagtagtttactcaaagtacttaatggcgaaattgttttagccgaagcgaca
+
+template: 	TTACAGCGTTTTGGTGATTTTGCACATATCAGCCAACTGGGCGGAATCGAAATAGAAACG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ttacagcgttttggtgattttgcacatatcagccaactgggcggaatcgaaatagaaacg
+
+template: 	GTCGAAGACCGGGCAATGTTATCTCGCCTTGGTGTTTCCAATGTACAAAACGACACAATG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gtcgaagaccgggcaatgttatctcgccttggtgtttccaatgtacaaaacgacacaatg
+
+template: 	AGTGGCGGAGAGGAAACTCGTGCAAAAATTGCTGCCGCATTTTCCCAACAAGTACATGGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	agtggcggagaggaaactcgtgcaaaaattgctgccgcattttcccaacaagtacatggc
+
+template: 	ATTCTAGCGGATGAACCAACCAGCCACCTTGATCTCAATGGAATAGATCTACTTATTGGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	attctagcggatgaaccaaccagccaccttgatctcaatggaatagatctacttattggt
+
+template: 	CAACTTAAAGCATTTGATGGAGCATTACTTGTTATCAGTCATGACCGATATTTTCTTGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	caacttaaagcatttgatggagcattacttgttatcagtcatgaccgatattttcttgat
+
+template: 	ATGGTTGTAGACAAGATATGGGAGTTAAAAGACGGTAAAATTACGGAATATTGGGGTGGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atggttgtagacaagatatgggagttaaaagacggtaaaattacggaatattggggtggt
+
+template: 	TACTCGGATTACTTGCGTCAAAAAGAAGAAGAGCGACAACACCAAGCCGTAGAATATGAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tactcggattacttgcgtcaaaaagaagaagagcgacaacaccaagccgtagaatatgag
+
+template: 	CTGATGATGAAGGAACGGGAGCGATTAGAATCTGCTGTGCAAGAAAAACGCCAGCAAGCT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctgatgatgaaggaacgggagcgattagaatctgctgtgcaagaaaaacgccagcaagct
+
+template: 	AATCGATTAGACAATAAGAAAAAAGGAGAAAAATCCAAAAACTCTACCGAAAGTGCTGGA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aatcgattagacaataagaaaaaaggagaaaaatccaaaaactctaccgaaagtgctgga
+
+template: 	CGACTTGGGCATGCAAAAATGACTGGCACCAAGCAAAGAAAACTGTATCAGGCAGCTAAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cgacttgggcatgcaaaaatgactggcaccaagcaaagaaaactgtatcaggcagctaag
+
+template: 	AGTATGGAAAAGCGTTTGGCTGCATTAGAAGATATTCAAGCACCAGAGCATTTGCGTTCT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	agtatggaaaagcgtttggctgcattagaagatattcaagcaccagagcatttgcgttct
+
+template: 	ATTCGTTTTCGTCAAAGTTCAGCCCTAGAACTGCACAATAAGTTCCCGATTACGGCAGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	attcgttttcgtcaaagttcagccctagaactgcacaataagttcccgattacggcagat
+
+template: 	GGTCTGAGCTTAAAATTTGGTAGCCGTACTATCTTTGATGACGCTAACTTTATAATACCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggtctgagcttaaaatttggtagccgtactatctttgatgacgctaactttataataccg
+
+template: 	CTTGGCGCTAAAGTCGCTATAACTGGATCGAATGGAACAGGGAAAACGTCCTTGTTAAAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cttggcgctaaagtcgctataactggatcgaatggaacagggaaaacgtccttgttaaaa
+
+template: 	ATGATATCAGAACGTGCTGATGGATTAACCATATCTCCAAAAGCTGAAATTGGCTACTTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgatatcagaacgtgctgatggattaaccatatctccaaaagctgaaattggctacttt
+
+template: 	ACACAAACAGGA-TATAAATTTAACACGCATAAATCTGTGCTCTCCTTTATGCAGGAAGA
+          	||||||||||||_|||||||||||||||||||||||||||||||||||||||||||||||
+query:    	acacaaacaggaatataaatttaacacgcataaatctgtgctctcctttatgcaggaaga
+
+template: 	GTGCGAGTACACAGTTGCGGAAATTCGTGCAGTATTGGCTTCAATGGGGATCGGAGCGAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gtgcgagtacacagttgcggaaattcgtgcagtattggcttcaatggggatcggagcgaa
+
+template: 	TGATATTCAAAAAAACTTATCCGACTTATCGGGAGGTGAAATCATCAAACTGCTTTTATC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tgatattcaaaaaaacttatccgacttatcgggaggtgaaatcatcaaactgcttttatc
+
+template: 	CAAAATGCTTTTAGGAAAATATAATATTTTGCTTATGGATGAACCAGGAAACTATCTTGA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	caaaatgcttttaggaaaatataatattttgcttatggatgaaccaggaaactatcttga
+
+template: 	CCTAAAAAGTATTGCCGCATTAGAAACAATGATGAAGTCCTATGCAGGAACTATTATCTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cctaaaaagtattgccgcattagaaacaatgatgaagtcctatgcaggaactattatctt
+
+template: 	CGTATCTCATGACAAGCAATTGGTCGATAATATTGCTGACATTATCTACGAGATCAAAGA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cgtatctcatgacaagcaattggtcgataatattgctgacattatctacgagatcaaaga
+
+template: 	CCACAAAATCATCAAGACTTTTGAGAGAGATTGTTAA
+          	|||||||||||||||||||||||||||||||||||||
+query:    	ccacaaaatcatcaagacttttgagagagattgttaa
+
+# ere(A)_2_AF099140
+template: 	ATGACATGGAGAACGACCAGAACACTTTTACAGCCTCAAAAGCTGGAGTTCAATGAGTTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgacatggagaacgaccagaacacttttacagcctcaaaagctggagttcaatgagttt
+
+template: 	GAGATTCTTAATCCCGTAGTTGAGGGCGCCCGAATTGTCGGCATTGGCGAGGGTGCTCAC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gagattcttaatcccgtagttgagggcgcccgaattgtcggcattggcgagggtgctcac
+
+template: 	TTTGTCGCGGAGTTCTCACTGGCTAGAGCTAGTCTTATTCGCTATTTTGTCGAGAGGCAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tttgtcgcggagttctcactggctagagctagtcttattcgctattttgtcgagaggcat
+
+template: 	GATTTTAATGCGATTGGTTTGGAATGTGGGGCGATTCAGGCATCCCGGCTATCTGAATGG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gattttaatgcgattggtttggaatgtggggcgattcaggcatcccggctatctgaatgg
+
+template: 	CTCAACTCAACAGCCGGTGCTCATGAACTTGAGCGATTTTCGGATACCCTGACCTTTTCT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctcaactcaacagccggtgctcatgaacttgagcgattttcggataccctgaccttttct
+
+template: 	TTGTATGGCTCAGTGCTGATTTGGGTTAAATCATATCTACGCGAATCAGGAAGAAAACTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ttgtatggctcagtgctgatttgggttaaatcatatctacgcgaatcaggaagaaaactg
+
+template: 	CAGTTAGTCGGAATCGATTTACCCAACACCTTGAATCCAAGGGACGACCTAGCGCAATTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cagttagtcggaatcgatttacccaacaccttgaatccaagggacgacctagcgcaattg
+
+template: 	GCCGAAATTATCCAGGTCATCGACCACCTCATGAAACCCCACGTTGATGCGCTGACTCAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gccgaaattatccaggtcatcgaccacctcatgaaaccccacgttgatgcgctgactcag
+
+template: 	TTGTTGACGTCCATTGATGGCCAGTCGGCGGTTATTTCATCGGCAAAATGGGGGGAGTTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ttgttgacgtccattgatggccagtcggcggttatttcatcggcaaaatggggggagttg
+
+template: 	GAAACGGCTCAGCAGGAGAAAGCTATCTCAGGGGTAACCAGATTGAAGCTCCGTTTGGCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gaaacggctcagcaggagaaagctatctcaggggtaaccagattgaagctccgtttggcg
+
+template: 	TCGCTTGCCCCTGTCCTGAAAAATCACGTCAACAGCGATTTTTTCCGAAAAGCCTCTGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tcgcttgcccctgtcctgaaaaatcacgtcaacagcgattttttccgaaaagcctctgat
+
+template: 	CGAATAGAGTCGATAGAGTATACGTTGGAAACCTTGCGTGTAATGAAAGCTTTCTTCGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cgaatagagtcgatagagtatacgttggaaaccttgcgtgtaatgaaagctttcttcgat
+
+template: 	GGTACCTCTCTTGAGGGAGATACTTCCGTACGTGACTCGTATATGGCGGGCGTGGTGGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggtacctctcttgagggagatacttccgtacgtgactcgtatatggcgggcgtggtggat
+
+template: 	GGAATGGTTCGAGCGAATCCGGATGTAAGGATAATTCTGCTGGCGCACAACAATCATTTA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggaatggttcgagcgaatccggatgtaaggataattctgctggcgcacaacaatcattta
+
+template: 	CAAAAAACTCCAGTTTCCTTTTCAGGCGAGCTTACGGCTGTTCCCATGGGACAGCATCTC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	caaaaaactccagtttccttttcaggcgagcttacggctgttcccatgggacagcatctc
+
+template: 	GCAGAGAGGGAGGAGGGGGATTACCGTGCGATTGCATTCACCCATCTTGGACTCACCGTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcagagagggaggagggggattaccgtgcgattgcattcacccatcttggactcaccgtg
+
+template: 	CCGGAAATGCATTTCCCATCGCCCGACAGTCCTCTTGGATTCTCTGTTGTGACCACGCCT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ccggaaatgcatttcccatcgcccgacagtcctcttggattctctgttgtgaccacgcct
+
+template: 	GCCGATGCAATCCGTGAGGATAGTGTGGAACAGTATGTCATCGATGCCTGTGGTAAGGAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gccgatgcaatccgtgaggatagtgtggaacagtatgtcatcgatgcctgtggtaaggag
+
+template: 	GATTCATGCCTGACATTGACAGATGACCCCATGGAAGCAAAGCGAATGCGGTCCCAAAGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gattcatgcctgacattgacagatgaccccatggaagcaaagcgaatgcggtcccaaagc
+
+template: 	GCCTCTGTAGAAACGAATTTGAGCGAGGCATTTGATGCCATCGTCTGCGTTCCCAGCGCC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcctctgtagaaacgaatttgagcgaggcatttgatgccatcgtctgcgttcccagcgcc
+
+template: 	GGCAAGGACAGCCTGGTTGCCCTATAG
+          	|||||||||||||||||||||||||||
+query:    	ggcaaggacagcctggttgccctatag
+
+# ere(B)_2_X03988
+template: 	ATGAGGTTCGAAGAATGGGTCAAAGATAAGCATATTCCTTTCAAACTGAATCACCCTGAT
+          	|||||||||||||||||||||||||||||_||||||||||||||||||||||||||||||
+query:    	atgaggttcgaagaatgggtcaaagataaacatattcctttcaaactgaatcaccctgat
+
+template: 	GATAATTACGATGATTTTAAGCCATTAAGAAAAA-TAATTGGAGATACCCGAGTTGTAGC
+          	||||||||||||||||||||||||||||||||||_|||||_|||||||||||||||||||
+query:    	gataattacgatgattttaagccattaagaaaaaataattagagatacccgagttgtagc
+
+template: 	ATTAGGTGAAAATTCTCATTTCATAAAAGAATTCTTTTTGTTACGACATACGCTTTTGCG
+          	|||||||||||||||_||_|||||||||||||||||||||||||||||||__||||||||
+query:    	attaggtgaaaattcgcacttcataaaagaattctttttgttacgacataaccttttgcg
+
+template: 	TTTTTTT-ATCGAAGATCTAGGTTTTACTACGTTTGCTTTTGAATTTGGTTTTGCTGAGG
+          	|||||||_|||||||||||_||||||||_|||||||||||||||||||||||||||||||
+query:    	tttttttcatcgaagatcttggttttacaacgtttgcttttgaatttggttttgctgagg
+
+template: 	GTCAAATCATCAATAACTGGATACATGGACAAGGAACTGACGATGAAATAGGCAGATTCT
+          	||_|_|||||||||_|||||||||||||_|||||||||||||||||||||||||||||||
+query:    	gtaatatcatcaatgactggatacatggtcaaggaactgacgatgaaataggcagattct
+
+template: 	TAAAACACTTCTATTATCCAGAAGAGCTCAAAACCACATTTCTATGGCTAAGGGAGTACA
+          	|||_||||||||||||||||_|||||||||||||||||||||||||||||||_|||||||
+query:    	taacacacttctattatccaaaagagctcaaaaccacatttctatggctaagagagtaca
+
+template: 	ATAAAGCAGCAAAAGA-AAAAATCACATTTCTTGGCATTGATATACCCAGAAATGGAGGT
+          	||||||||||||||_|_||||||||||||||||||||||||_||||||||||||||||||
+query:    	ataaagcagcaaaaaacaaaaatcacatttcttggcattgacatacccagaaatggaggt
+
+template: 	TCATACTTACCAAATATGGAGATAGTGCATGACTTTTTTAGAACAGCGGATAAAGAAGCA
+          	||||||||_||||||||_||||||||||||||||||||||||||||||||||||||||||
+query:    	tcatactttccaaatatagagatagtgcatgacttttttagaacagcggataaagaagca
+
+template: 	CTACACATTATCGATGATGCATTTAATATTGCAAAAAAGATTGATTACTTCTCCACATCA
+          	||||||||||||_||||||||_|_|||||||||||||||||_||||||||||||||||||
+query:    	ctacacattatcaatgatgcactgaatattgcaaaaaagatagattacttctccacatca
+
+template: 	CAGGCAGCCTTAAATTTACATGAGCTAACAGATTCTGAGAAATGCCGTTTAACTAGCCAA
+          	||||||||||||||_||_||||||_|||||||||||||||||||||_|||||||_|_|||
+query:    	caggcagccttaaaattgcatgagttaacagattctgagaaatgccatttaacttgtcaa
+
+template: 	TTAGCTCGAGTAAAAGTTCGCCTTGAAGCTATGGCTCCAATTCACATTGAAAAATATGGG
+          	_||||_||||_||||||_||||||||||||||||||||_||||||||||||||||||||_
+query:    	atagcccgagcaaaagtacgccttgaagctatggctccgattcacattgaaaaatatgga
+
+template: 	ATTGATAAATATGAGACAATTCTGCATTATGCCAACGGTATGATATACTTGGACTATAAC
+          	||_||_||_||||||||_||||||||||||__|||_||_|||||||||_||||_||||||
+query:    	atggaaaagtatgagactattctgcattatatcaatggaatgatatacctggattataac
+
+template: 	ATTCAAGCTATGTCGGGCTTTATTTCAGGAGGCGGAATGCAGGGCGATATGGGTGCAAAA
+          	||||||||_|||_||||_||||||||||||___|||||||||||||||||||||||||||
+query:    	attcaagcaatggcgggttttatttcaggatctggaatgcagggcgatatgggtgcaaaa
+
+template: 	GACAAATACATGGCAGATTCTGTGCTGTGGCATTTAAAAAACCCACAAAGTGAGCAGAAA
+          	||||||||||||||||||||||||||_|||||_|||||_|||||||||||||||||||||
+query:    	gacaaatacatggcagattctgtgctttggcaattaaataacccacaaagtgagcagaaa
+
+template: 	GTGATAGTAGTAGCACATAATGCACATATTCAAAAAACACCCATTCTGTATGATGGATTT
+          	|||||||||_|_||||||||||||||||||||||||||||||||||||||||||||_|||
+query:    	gtgatagtaattgcacataatgcacatattcaaaaaacacccattctgtatgatggtttt
+
+template: 	CTAAGTTGCCTACCAATGGGCCAAAGACTTAAAAATGCCATTGGTGATGATTATATGTCT
+          	|||||||||||||||||||||||||||||_|||_|_|||||||||_||||_|||||||||
+query:    	ctaagttgcctaccaatgggccaaagactaaaagacgccattggtaatgactatatgtct
+
+template: 	TTAGGTATTACTTCTTATAGTGGGCATACTGCAGCCCTCTATCCGGAAGTTGATACAAAA
+          	|||||||||||||||||||||||_|||||||||||||||||||||||||_||||||||||
+query:    	ttaggtattacttcttatagtggacatactgcagccctctatccggaagctgatacaaaa
+
+template: 	TATGGTTTTCGAGTTGATAACTTCCAACTGCAGGAACCAAATGAAGGTTCTGTCGAGAAA
+          	|||||||||||||||||||||||_|||_||||||||||_||||||||||||||_|||||_
+query:    	tatggttttcgagttgataactttcaattgcaggaacccaatgaaggttctgtagagaag
+
+template: 	GCTATTTCTGGTTGTGGAGTTACTAATTCTTTTGTCTTTTTTAGAAATATTCCTGAAGAT
+          	|||_||||||_|||||||||||||||_|||||||||__|||||||||||||||||_||||
+query:    	gctttttctgattgtggagttactaactcttttgtcccttttagaaatattcctggagat
+
+template: 	TTACAATCCATCCCGAACATGATTCGATTTGATTCTATTTACATGAAAGCAGAACTCGAG
+          	_|||||||||||||_||||||||||||||||||||_|||||||||_||_|||||||_|||
+query:    	gtacaatccatccctaacatgattcgatttgattccatttacatggaaacagaacttgag
+
+template: 	AAAGCTTTCGATGGAATATTTCAAATTGAAAAGTCATCTGTATCTGAGGTCGTTTATGAA
+          	|||||_||||||||||||||||||||||||||||||||||||||||||||||||||||__
+query:    	aaagcattcgatggaatatttcaaattgaaaagtcatctgtatctgaggtcgtttatgtt
+
+template: 	TAA
+          	|||
+query:    	taa
+
+# lnu(D)_1_EF452177
+template: 	ATGGTAAATAAAGCAGATGCTATTGAGATAATTTTATATGCCGAAGAAAATGAGATTGAC
+          	|||||||||_||__||||||_||||||||||||||_||||||||||||||||||||||_|
+query:    	atggtaaatgaaaaagatgccattgagataattttttatgccgaagaaaatgagattgcc
+
+template: 	ATTTGGCTAGATGGTGGTTGGGGGGTTGATGCTCTATTAGGAGAAGAAACAAGGTCCCAC
+          	||||||_|||||||_||_|||||_|||||||||||_|||||_||_|||||||||__||||
+query:    	atttggttagatggcggctggggagttgatgctctcttaggtgaggaaacaagggtccac
+
+template: 	AACGATATTGATTTATTTGTAGAAGAAAAAAACGGCAAAACGTTTATTGAAATATTGAAA
+          	||||||||||||||_|||||_|||_|||__||__||||||__|||_||||||||_|_|||
+query:    	aacgatattgatttgtttgtggaaaaaagcaatagcaaaaaatttcttgaaataataaaa
+
+template: 	GAAAAAGGCTTTACCGAAGTTATTGAAGCTTATACCACTACAGATCACACGGTTTGGAAG
+          	||||||||||||_|_||||||||_|||||_||||||||||||||||||||||||||||||
+query:    	gaaaaaggcttttctgaagttatcgaagcatataccactacagatcacacggtttggaag
+
+template: 	GACGATAAAGACAGGATAATCGATCTTCATGTATTTGAATTCAACGAACAAGGAGACCTT
+          	||||_|||||__||||||||||||||||||_|||||||||||_|_|||||_|||_|||||
+query:    	gacgctaaaggtaggataatcgatcttcatatatttgaattcgatgaacagggatacctt
+
+template: 	GTTTTTGAAGGAGAATCGTATCCATCAAACGTGTTTAGTGGAATTGGGAAAATAGGTAAC
+          	|||||||||||||||_|_|||||__||_|_|||||||||||_||_|||||||||||__|_
+query:    	gtttttgaaggagaagcttatcctccagaagtgtttagtggtatcgggaaaataggagat
+
+template: 	AAAGTTGTAAAATGTATAGATGCTGAAAATCAGGTTTTATTTCACCTGGGATATGAGCAT
+          	|||||_|||||_||||||||||||_|_|||||_||||||||||||||||||||||||_||
+query:    	aaagtggtaaagtgtatagatgctaagaatcaagttttatttcacctgggatatgagtat
+
+template: 	GATGAAAATGATGTTCATGACGTAAGGTTATTATGCGAGAGATATAATATTCCTGTTCCT
+          	||||||||||||||||||||_|||||__|_||_||||||||_|_||||||||||_|||||
+query:    	gatgaaaatgatgttcatgatgtaagact-ttgtgcgagaggtttaatattcctattcct
+
+template: 	AGTGAATACAAGTAA
+          	|_||||||_||_|||
+query:    	aatgaatataaataa
+
+# mph(A)_1_D16251
+template: 	TCATTCCGCTGCGGCGAGCTGCGCCTTCGCCGCAGCGAGGTACTCTTCGTTACCCGAGTC
+          	|||||||_|||||||||||||||||||||||||||||||||_|||||||||||||||_||
+query:    	TCATTCCTCTGCGGCGAGCTGCGCCTTCGCCGCAGCGAGGTGCTCTTCGTTACCCGATTC
+
+template: 	GAGGGCGAAGAGTGCGTAGGTGACCGCCCCGAACGCAAGGCGCTCCGCGATGTGGTGGGC
+          	||||||||||||_|||||||||||||_|||||_|||||||||||||||||||||||||||
+query:    	GAGGGCGAAGAGCGCGTAGGTGACCGACCCGAGCGCAAGGCGCTCCGCGATGTGGTGGGC
+
+template: 	GAGCCGCGGCCACACCCGGCCACCGGCCGCTTCATACGTGAGGAGGAGCTTCGCGAGCCC
+          	||_||||||||||||||||||_||_||||||||_||||||||||||||||||||||||||
+query:    	GATCCGCGGCCACACCCGGCCTCCAGCCGCTTCGTACGTGAGGAGGAGCTTCGCGAGCCC
+
+template: 	CTCTTCACCAAAGACCATAAGGTGCGCGGCCATGTCGATGGCAGGGTCATCAACGCGGGC
+          	|_|_||_|||||||||||_|||||||_||||||||||||||||||||||||_||||||||
+query:    	CGCCTCGCCAAAGACCATGAGGTGCGAGGCCATGTCGATGGCAGGGTCATCCACGCGGGC
+
+template: 	CTCGCTCCAGTCGATCATCCCGCTGACGCGCTCCGTGTTGTCGATGAGCACATGGCCCAC
+          	||||||||||||||||||||||||||||||||||||||||||||_|||||||||||||||
+query:    	CTCGCTCCAGTCGATCATCCCGCTGACGCGCTCCGTGTTGTCGACGAGCACATGGCCCAC
+
+template: 	GTAGAGATCGCCATGCACCACCACGGAGAAATCTGGCCACGACGAATCGTCGTCGAGCCA
+          	||||||||||||||||||_||||||_||||_|||||||||||||||||||||||||||||
+query:    	GTAGAGATCGCCATGCACGACCACGCAGAAGTCTGGCCACGACGAATCGTCGTCGAGCCA
+
+template: 	GCGCTGCCACCGGTGGAGGCGCTTGTCGTTCACCACGAACTCGCGTCGGACGCGGTCAAC
+          	|||||||||_||||||||||||||||||||||||||||||||||||||||||||_|||||
+query:    	GCGCTGCCATCGGTGGAGGCGCTTGTCGTTCACCACGAACTCGCGTCGGACGCGCTCAAC
+
+template: 	GTCGTCGGCCACCTTCTGACGGGCCTGCGTCGGTGTACGGATGAGCATCCCCGCATCCAC
+          	|||||||||||||||||||||||||||||_|||_||_||||||||||||||||||||_||
+query:    	GTCGTCGGCCACCTTCTGACGGGCCTGCGGCGGCGTGCGGATGAGCATCCCCGCATCTAC
+
+template: 	GGCGGCGGAAATGGGGACGGCATGCAGGGCGGCGAGCGCGGTCGCGAAGCTCTCCGCGAA
+          	|||||||||_|_|||||||||_|||||||||||||||||_||||||||||||||||||||
+query:    	GGCGGCGGAGACGGGGACGGCGTGCAGGGCGGCGAGCGCCGTCGCGAAGCTCTCCGCGAA
+
+template: 	GACCTCCGAGTCCTGCGGCACGACCCAGTCGGGCGTGGACGAACCAGGCTGGATGACCAT
+          	|_||||||||||||||||||||||||||||||||||||||||_|||||_||||_|||_||
+query:    	GGCCTCCGAGTCCTGCGGCACGACCCAGTCGGGCGTGGACGAGCCAGGTTGGAGGACGAT
+
+template: 	CGCAGTCGAGTCTTCGAGCATGGGATAGGCAACGAGCTCGGCGTTGGCCACGCGCCAGTC
+          	||||||||||||_|||||||||||||||||||||||||||||||||||||||||||||||
+query:    	CGCAGTCGAGTCCTCGAGCATGGGATAGGCAACGAGCTCGGCGTTGGCCACGCGCCAGTC
+
+template: 	CGGCACCGCGAACGGCAGGCGATTCTTGAGCATTGCCAGCACCCGCGCCTCTGGTTCGAC
+          	|||||||||||||||||_|||_||_||||||||_||||||||||||||||||||_|||||
+query:    	CGGCACCGCGAACGGCAAGCGCTTTTTGAGCATCGCCAGCACCCGCGCCTCTGGCTCGAC
+
+template: 	CTTCGCGCTTACCTCGGCTCGGCGCGGGATGCGCAGCACCCACCGACGTCCATCGTCGAC
+          	|||||||||_||||||||_|||||||||||||||||||||||||||||||||||||||||
+query:    	CTTCGCGCTCACCTCGGCCCGGCGCGGGATGCGCAGCACCCACCGACGTCCATCGTCGAC
+
+template: 	GGTGGCGATCACGATCCTATAGTCGAGCCCAAGCTCATTGACAGTCAGCGGGCCATGGAG
+          	||||||_|||||||_||_|||||||||||||||||||||_||_|||||_||||||||_||
+query:    	GGTGGCAATCACGACCCGATAGTCGAGCCCAAGCTCATTCACGGTCAGTGGGCCATGAAG
+
+template: 	CTTGAGCCCATGTCGGGCTGCAAGTGCGTACAGTTGGGAGGTATCGGCGGTCGTGACTAC
+          	||||||||||||||||||_||_||_||||_||||||||||||||||_||||___|_||_|
+query:    	CTTGAGCCCATGTCGGGCGGCGAGCGCGTGCAGTTGGGAGGTATCGACGGTTACGGCTGC
+
+template: 	GGTCAT
+          	||||||
+query:    	GGTCAT
+
+# mph(E)_1_DQ839391
+template: 	ATGACAATTCAAGATATTCAATCACTTGCTGAAGCACACGGCTTGTTGCTTACGGACAAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgacaattcaagatattcaatcacttgctgaagcacacggcttgttgcttacggacaaa
+
+template: 	ATGAATTTCAATGAAATGGGCATTGATTTTAAGGTCGTTTTTGCTCTTGATACAAAGGGG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgaatttcaatgaaatgggcattgattttaaggtcgtttttgctcttgatacaaagggg
+
+template: 	CAACAATGGTTGCTGCGTATTCCTCGTCGTGATGGCATGAGGGAACAAATCAAGAAAGAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	caacaatggttgctgcgtattcctcgtcgtgatggcatgagggaacaaatcaagaaagaa
+
+template: 	AAA-CGCATTTTAGAATTGGTAA-AAAAACATCTTTCTGTAGAGGTTCCTGATTGGAGAA
+          	|||_|||||||||||||||||||_||||||||||||||||||||||||||||||||||||
+query:    	aaaacgcattttagaattggtaaaaaaaacatctttctgtagaggttcctgattggagaa
+
+template: 	TTTCATCTACAGAATTAGTGGCTTATCCCATACTTAAAGATAATCCTGTTTTAAATTTGG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tttcatctacagaattagtggcttatcccatacttaaagataatcctgttttaaatttgg
+
+template: 	ATGCTGAAACCTATGAAATAATTTGGAATATGGACAAAGATAGCCCGAAATACATAACAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgctgaaacctatgaaataatttggaatatggacaaagatagcccgaaatacataacat
+
+template: 	CTTTGGCAAAAACCTTATTTGAAATCCATAGTATTCCTGAAAAAGAAGTTCGGGAAAATG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctttggcaaaaaccttatttgaaatccatagtattcctgaaaaagaagttcgggaaaatg
+
+template: 	ATTTGAAAATTATGAAACCTTCAGATTTAAGACCTGAAATAGCAAACAATTTGCAGTTAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atttgaaaattatgaaaccttcagatttaagacctgaaatagcaaacaatttgcagttag
+
+template: 	TAAAATCTGAAATTGGTATAAGTGAGCAATTGGAAACCCGCTACAGAAAATGGTTGGATA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	taaaatctgaaattggtataagtgagcaattggaaacccgctacagaaaatggttggata
+
+template: 	ATGATGTTCTATGGGCAGATTTCACCCAATTTATACATGGCGATTTATATGCTGGGCATG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgatgttctatgggcagatttcacccaatttatacatggcgatttatatgctgggcatg
+
+template: 	TACTAGCTTCAAAGGATGGAGCTGTTTCAGGCGTTATTGATTGGTCAACAGCCCATATAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tactagcttcaaaggatggagctgtttcaggcgttattgattggtcaacagcccatatag
+
+template: 	ATGACCCAGCGATTGATTTTGCTGGGCATGTAACTTTGTTTGGAGAAGAAAGCCTCAAAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgacccagcgattgattttgctgggcatgtaactttgtttggagaagaaagcctcaaaa
+
+template: 	CTCTAATCATCGAGTATGAAAAACTAGGGGGTAAAGTTTGGAATAAACTATATGAACAGA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctctaatcatcgagtatgaaaaactagggggtaaagtttggaataaactatatgaacaga
+
+template: 	CTTTAGAAAGAGCAGCGGCCTCTCCTTTGATGTATGGTTTATTTGCCTTAGAAACTCAAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctttagaaagagcagcggcctctcctttgatgtatggtttatttgccttagaaactcaaa
+
+template: 	ATGAAAGCCTTATCGTTGGAGCAAAAGCTCAGTTGGGAGTTATATAA
+          	|||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgaaagccttatcgttggagcaaaagctcagttgggagttatataa
+
+# mef(C)_1_AB571865
+template: 	ATGGAAAACCGTAAATGGTTTAAGACCTATATGTTTATATGGGCTGGACAGTTTGCTTCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atggaaaaccgtaaatggtttaagacctatatgtttatatgggctggacagtttgcttca
+
+template: 	ATGCTTACAAGTTATGCTGTTCAGTTTGCTATTGTTATATGGCTTAGTCTGGAGTACAAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgcttacaagttatgctgttcagtttgctattgttatatggcttagtctggagtacaag
+
+template: 	TCAGCCGAAGTTTTAGCCTACGCAGGAATAGCAGCTATGTTGCCTCAAGCATTGATAGGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tcagccgaagttttagcctacgcaggaatagcagctatgttgcctcaagcattgataggc
+
+template: 	TTAATAGCAGGTGTATATGTTGACCGTCTCAATCGTAAATATGTAATGATTTTTTCGGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ttaatagcaggtgtatatgttgaccgtctcaatcgtaaatatgtaatgattttttcggat
+
+template: 	GCTTTTATAGCTCTCTGTGCCCTTTTGTTACTCGTCATTTTACAAAATGAAAATGTTAAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcttttatagctctctgtgcccttttgttactcgtcattttacaaaatgaaaatgttaat
+
+template: 	CTTATATGGATATACATTTTATTGGGTTTACGCTCTGTTGGTAATGCTTTTCACGCTCCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cttatatggatatacattttattgggtttacgctctgttggtaatgcttttcacgctccg
+
+template: 	GCACTACAGGCAATTGCTCCGCTGATTGTACCCCAAAATGAATTGATAAAGGTAGCAGGA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcactacaggcaattgctccgctgattgtaccccaaaatgaattgataaaggtagcagga
+
+template: 	ATTAATCAGGTGTTACATTCGGTTTGCAGGATTGGTGGTCCTGCCATTGGCACATTAGCC
+          	|||||||||||||||||||||||||||||_||||||||||||||||||||||||||||||
+query:    	attaatcaggtgttacattcggtttgcagtattggtggtcctgccattggcacattagcc
+
+template: 	ATTGCTTATCTTCCTATTTCAAAAGTATTGTACTTGGATTTGATTGGAGCATTGCTGGCT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	attgcttatcttcctatttcaaaagtattgtacttggatttgattggagcattgctggct
+
+template: 	ATTCTTTCACTCGTGATGGTGAAAATTCCCAATGTGGTTGCGAAGTCAAAATCGTCTGCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	attctttcactcgtgatggtgaaaattcccaatgtggttgcgaagtcaaaatcgtctgca
+
+template: 	CATTCTATTGCTACAGAATTTTCGGAAGGGTTTCAGACTGTTTCAAAAAACAAAGGTTTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cattctattgctacagaattttcggaagggtttcagactgtttcaaaaaacaaaggtttg
+
+template: 	CGTTATCTTTTTCTTTATGCAATGGCGATAACCTTTGTTATAATGCCAGCTGCCATTATG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cgttatctttttctttatgcaatggcgataacctttgttataatgccagctgccattatg
+
+template: 	TTTCCGTTGCTCACAACAGGGCATTTTGCAGGAGGAAAATGGGAGATAGGAATTGTAGAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tttccgttgctcacaacagggcattttgcaggaggaaaatgggagataggaattgtagaa
+
+template: 	GTGGTTTGGGGCGGAGGTATGCTTATTGGCGGTGTCATCCTGAGTATTTTCAAATTGAAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gtggtttggggcggaggtatgcttattggcggtgtcatcctgagtattttcaaattgaaa
+
+template: 	GGCTCAAAAGTAGTCGCAGTCAATGTTATGTATGTATTATTGGGACTTACATTTATTTTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggctcaaaagtagtcgcagtcaatgttatgtatgtattattgggacttacatttattttg
+
+template: 	AGTGGTGTATTACCTGCAAGTTGGTTTGTAGGATTTGTGATGGTAACAGCCATTGGCGGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	agtggtgtattacctgcaagttggtttgtaggatttgtgatggtaacagccattggcggt
+
+template: 	ATCAGCCTGTCTGTTTTCAATGGCTGTTTTACAGCAATTGTACAAACAGAGGTAAGTCCT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atcagcctgtctgttttcaatggctgttttacagcaattgtacaaacagaggtaagtcct
+
+template: 	GAAAAATTAGGACGTGTATTTTCACTTTATTATAGTTTGGCAGTTTTGCCAAGTGTAATC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gaaaaattaggacgtgtattttcactttattatagtttggcagttttgccaagtgtaatc
+
+template: 	GGTTTATTATTCACAGGCCTGATTGCAGAAGTTATTGGTGTAAACATTACGTTTATCATA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggtttattattcacaggcctgattgcagaagttattggtgtaaacattacgtttatcata
+
+template: 	AGCGGTTGTTTGGCAATCCTTGTGGGTATTCTTTCGTTTAGCACTCGCAACTTAATGCAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	agcggttgtttggcaatccttgtgggtattctttcgtttagcactcgcaacttaatgcaa
+
+template: 	TTAGGTAAAATCAAAAATATTTAA
+          	||||||||||||||||||||||||
+query:    	ttaggtaaaatcaaaaatatttaa
+
+# mph(G)_1_AB571865
+template: 	ATGAAAAATAGAGATATTCAAAAATTAGCGGAAAGAAATGGGTTAATTCTTTCGGATGAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgaaaaatagagatattcaaaaattagcggaaagaaatgggttaattctttcggatgaa
+
+template: 	ATGAGTTTTAATGAAATGGGAATTGATTTTAAGGTTGGTTTCGCTACAGATAGGGATGGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgagttttaatgaaatgggaattgattttaaggttggtttcgctacagatagggatggc
+
+template: 	ACAAAGTGGTTGTTGCGTATTCCAAGAAGAACAACCTTAGGCGAACAGATTGCGAATGAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	acaaagtggttgttgcgtattccaagaagaacaaccttaggcgaacagattgcgaatgag
+
+template: 	AAACGCATTCTTCAATTGGTGTCGAAATACCTTTCGGTTCAAGTTCCTGATTGGCGTATA
+          	||||||||||||||||||||||||||||||||||||||_|||||||||||||||||||||
+query:    	aaacgcattcttcaattggtgtcgaaatacctttcggtacaagttcctgattggcgtata
+
+template: 	GCTAATGAAAAACTGGTAGCCTATCCTTTGCTCGATGGAAAACCTGCACTTACTTATGAT
+          	|||||||||_||||||||||||||||||||||_|||||||||||||||||||||||||||
+query:    	gctaatgaagaactggtagcctatcctttgcttgatggaaaacctgcacttacttatgat
+
+template: 	GCGGAGACTTATGAAGTAACCTGGAATATGTCTAAAGAAAACGACCTTTATATACCATCA
+          	||_|||||||||||||||||||||||||||||||||||||_|||_||||||||_|||||_
+query:    	gctgagacttatgaagtaacctggaatatgtctaaagaaagcgaactttatattccatcg
+
+template: 	TTAGCGAAAGCACTTATAGAACTTCATTCAATTCCTACGGAAGAAGTACTTCGTAATA-A
+          	|||||||||||||||||||||||||||||_|||||_|||_||||_||_|||_|||||__|
+query:    	ttagcgaaagcacttatagaacttcattccattccaacgcaagaggttcttagtaatgga
+
+template: 	TCTAAAAATTTTGACACCTGAACAGGTTAGAAATGAGATTTCTGAAAGATTGATTTTGGT
+          	|||||||_|||||||_||_|||||||_|||||||||||||||||||||||||_|||||||
+query:    	tctaaaagttttgacgccagaacaggctagaaatgagatttctgaaagattgcttttggt
+
+template: 	GAAATCTGAATTAGGGATAAATGCCGAATTAGAACTTCGGTACCAAAAATGGCTGGATAA
+          	|||||||||||||||_||||_|_|||||||||||__|||_||||||||||||_|||||||
+query:    	gaaatctgaattaggtataagtaccgaattagaaaatcgataccaaaaatgggtggataa
+
+template: 	TGATGCCTTATGGCCGAATTTTACAAAATTCATTCACGGTGATTTGTATGCAGGTCATAC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tgatgccttatggccgaattttacaaaattcattcacggtgatttgtatgcaggtcatac
+
+template: 	ACTTACTCATCATAATGGAGAAGTTTGTGGAATTATTGATTGGTCAACTGCACAAGTCAG
+          	||||||||||||||||||||||_|_|||||||||||||||||||||||_|||||||||||
+query:    	acttactcatcataatggagaattgtgtggaattattgattggtcaacggcacaagtcag
+
+template: 	CGATATAGCACAAGATTTTTCAGGTCACGTTACTGTTTTCGGTGAAGAAAGTCTGAAAAA
+          	|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||_
+query:    	cgatatagcacaagatttttcaggtcacgttactgttttcggtgaagaaagtctgaaaac
+
+template: 	TTTAATTGCGGCATACGAAAAACAAGGTGGAGAAGTATGGGATAAACTGTTTGAACAAGC
+          	|||||||_||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tttaatttcggcatacgaaaaacaaggtggagaagtatgggataaactgtttgaacaagc
+
+template: 	AGTTGAACGAGCTGCTGCCGCACCTCTAGCTTATGGATATTTTGCTTTAGAAACACAAGA
+          	|||||||||||||||||||||||||_||||||||||||||||||||||||||||_|||||
+query:    	agttgaacgagctgctgccgcacctttagcttatggatattttgctttagaaacgcaaga
+
+template: 	TGAAATTCATCTTAGTTCTGCAAAATTACAGTTAGGTGTTGAGTAG
+          	||||||||||||||||_|||||||||||||||||||_|||||||||
+query:    	tgaaattcatcttagtgctgcaaaattacagttaggcgttgagtag
+
+# ARR-6_2_FM897214
+template: 	ATGTCGAGTGACTGGACTCCCATCTCACATGAGAATTGCCAGCAGGTGCGTGGGCCGTTC
+          	|||||||_|||_||||_|||||||||_|||||_||||_||__|||||__|_|||||_|||
+query:    	atgtcgaatgattggattcccatctcgcatgaaaattaccgacaggtatgcgggccattc
+
+template: 	TATCACGGCACCAAAGCCCATCTATCGATTGGCGACTTGATAACAACTGGGCATCTCTCC
+          	|||||_||_||||||||__||||||||_||||||||||||||||_|||||_||||__|||
+query:    	tatcatggtaccaaagctaatctatcggttggcgacttgataaccactggacatccgtcc
+
+template: 	CACTTTGAAGATGGACGCGCTCTTAAACACGTCTACTTTTCAGCTTTGATGGAGCCTGCC
+          	|||||||||_||||_|||_|_|||||_|||||||||||||||||||||||||||||||||
+query:    	cactttgaaaatggccgcacccttaagcacgtctacttttcagctttgatggagcctgcc
+
+template: 	ATTTGGGGGGCGGAACTTGCAATGTCGTTGTCACGCCTAGATGGCCGTGGCTACATATAC
+          	||||||||_|||||_|||||||||||||||||||||||||||||_|||||||||||||||
+query:    	atttggggagcggagcttgcaatgtcgttgtcacgcctagatggtcgtggctacatatac
+
+template: 	ATCGTCGAACCAACTGGACCGTTTGAGGACGACCCGAATCTTACGAACAAAAGATTTCCT
+          	|||_||||_|||||_||_|||||_||_|||||||||||||||||||||||||||||_|||
+query:    	atcatcgagccaaccgggccgttcgaagacgacccgaatcttacgaacaaaagattccct
+
+template: 	GGAAATCCAACAAAGTCCTATCGCACGTGCGATCCGCTACGAATTGTCGGGTCAGTCGAA
+          	||||||||||||||_|||||||||||||||||_|||_||_|||||_|||||_||||||||
+query:    	ggaaatccaacaaaatcctatcgcacgtgcgacccgttaagaattatcggggcagtcgaa
+
+template: 	GACTGGCAAGGGCATCCCGCTGATGTGCTGCAACAGATGTTGGAGTCTTTAGAGGACCTA
+          	|||||||||||||||||_|__|||__||||||_||||||_||||_|||||_|||_|||||
+query:    	gactggcaagggcatcctgtcgatacgctgcagcagatgctggaatctttggagaaccta
+
+template: 	AAGCGCCGTGGTCTTGCCATCATCGAGGATTAG
+          	|||||||||||_||_||||||||_||_||_|||
+query:    	aagcgccgtggcctcgccatcattgaagactag
+
+# sul1_2_U12338
+template: 	ATGGTGACGGTGTTCGGCATTCTGAATCTCACCGAGGACTCCTTCTTCGATGAGAGCCGG
+          	|_||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	AgGGTGACGGTGTTCGGCATTCTGAATCTCACCGAGGACTCCTTCTTCGATGAGAGCCGG
+
+template: 	CGGCTAGACCCCGCCGGCGCTGTCACCGCGGCGATCGAAATGCTGCGAGTCGGATCAGAC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	CGGCTAGACCCCGCCGGCGCTGTCACCGCGGCGATCGAAATGCTGCGAGTCGGATCAGAC
+
+template: 	GTCGTGGATGTCGGACCGGCCGCCAGCCATCCGGACGCGAGGCCTGTATCGCCGGCCGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	GTCGTGGATGTCGGACCGGCCGCCAGCCATCCGGACGCGAGGCCTGTATCGCCGGCCGAT
+
+template: 	GAGATCAGACGTATTGCGCCGCTCTTAGACGCCCTGTCCGATCAGATGCACCGTGTTTCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	GAGATCAGACGTATTGCGCCGCTCTTAGACGCCCTGTCCGATCAGATGCACCGTGTTTCA
+
+template: 	ATCGACAGCTTCCAACCGGAAACCCAGCGCTATGCGCTCAAGCGCGGCGTGGGCTACCTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ATCGACAGCTTCCAACCGGAAACCCAGCGCTATGCGCTCAAGCGCGGCGTGGGCTACCTG
+
+template: 	AACGATATCCAAGGATTTCCTGACCCTGCGCTCTATCCCGATATTGCTGAGGCGGACTGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	AACGATATCCAAGGATTTCCTGACCCTGCGCTCTATCCCGATATTGCTGAGGCGGACTGC
+
+template: 	AGGCTGGTGGTTATGCACTCAGCGCAGCGGGATGGCATCGCCACCCGCACCGGTCACCTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	AGGCTGGTGGTTATGCACTCAGCGCAGCGGGATGGCATCGCCACCCGCACCGGTCACCTT
+
+template: 	CGACCCGAAGACGCGCTCGACGAGATTGTGCGGTTCTTCGAGGCGCGGGTTTCCGCCTTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	CGACCCGAAGACGCGCTCGACGAGATTGTGCGGTTCTTCGAGGCGCGGGTTTCCGCCTTG
+
+template: 	CGACGGAGCGGGGTCGCTGCCGACCGGCTCATCCTCGATCCGGGGATGGGATTTTTCTTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	CGACGGAGCGGGGTCGCTGCCGACCGGCTCATCCTCGATCCGGGGATGGGATTTTTCTTG
+
+template: 	AGCCCCGCACCGGAAACATCGCTGCACGTGCTGTCGAACCTTCAAAAGCTGAAGTCGGCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	AGCCCCGCACCGGAAACATCGCTGCACGTGCTGTCGAACCTTCAAAAGCTGAAGTCGGCG
+
+template: 	TTGGGGCTTCCGCTATTGGTCTCGGTGTCGCGGAAATCCTTCTTGGGCGCCACCGTTGGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	TTGGGGCTTCCGCTATTGGTCTCGGTGTCGCGGAAATCCTTCTTGGGCGCCACCGTTGGC
+
+template: 	CTTCCTGTAAAGGATCTGGGTCCAGCGAGCCTTGCGGCGGAACTTCACGCGATCGGCAAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	CTTCCTGTAAAGGATCTGGGTCCAGCGAGCCTTGCGGCGGAACTTCACGCGATCGGCAAT
+
+template: 	GGCGCTGACTACGTCCGCACCCACGCGCCTGGAGATCTGCGAAGCGCAATCACCTTCTCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	GGCGCTGACTACGTCCGCACCCACGCGCCTGGAGATCTGCGAAGCGCAATCACCTTCTCG
+
+template: 	GAAACCCTCGCGAAATTTCGCAGTCGCGACGCCAGAGACCGAGGGTTAGATCATGCCTAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	GAAACCCTCGCGAAATTTCGCAGTCGCGACGCCAGAGACCGAGGGTTAGATCATGCCTAG
+
+# sul2_2_AY034138
+template: 	ATGAATAAATCGCTCATCATTTTCGGCATCGTCAACATAACCTCGGACAGTTTCTCCGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgaataaatcgctcatcattttcggcatcgtcaacataacctcggacagtttctccgat
+
+template: 	GGAGGCCGGTATCTGGCGCCAGACGCAGCCATTGCGCAGGCGCGTAAGCTGATGGCCGAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggaggccggtatctggcgccagacgcagccattgcgcaggcgcgtaagctgatggccgag
+
+template: 	GGGGCAGATGTGATCGACCTCGGTCCGGCATCCAGCAATCCCGACGCCGCGCCTGTTTCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggggcagatgtgatcgacctcggtccggcatccagcaatcccgacgccgcgcctgtttcg
+
+template: 	TCCGACACAGAAATCGCGCGTATCGCGCCGGTGCTGGACGCGCTCAAGGCAGATGGCATT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tccgacacagaaatcgcgcgtatcgcgccggtgctggacgcgctcaaggcagatggcatt
+
+template: 	CCCGTCTCGCTCGACAGTTATCAACCCGCGACGCAAGCCTATGCCTTGTCGCGTGGTGTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cccgtctcgctcgacagttatcaacccgcgacgcaagcctatgccttgtcgcgtggtgtg
+
+template: 	GCCTATCTCAATGATATTCGCGGTTTTCCAGACGCTGCGTTCTATCCGCAATTGGCGAAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcctatctcaatgatattcgcggttttccagacgctgcgttctatccgcaattggcgaaa
+
+template: 	TCATCTGCCAAACTCGTCGTTATGCATTCGGTGCAAGACGGGCAGGCAGATCGGCGCGAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tcatctgccaaactcgtcgttatgcattcggtgcaagacgggcaggcagatcggcgcgag
+
+template: 	GCACCCGCTGGCGACATCATGGATCACATTGCGGCGTTCTTTGACGCGCGCATCGCGGCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcacccgctggcgacatcatggatcacattgcggcgttctttgacgcgcgcatcgcggcg
+
+template: 	CTGACGGGTGCCGGTATCAAACGCAACCGCCTTGTCCTTGATCCCGGCATGGGGTTTTTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctgacgggtgccggtatcaaacgcaaccgccttgtccttgatcccggcatggggtttttt
+
+template: 	CTGGGGGCTGCTCCCGAAACCTCGCTCTCGGTGCTGGCGCGGTTCGATGAATTGCGGCTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctgggggctgctcccgaaacctcgctctcggtgctggcgcggttcgatgaattgcggctg
+
+template: 	CGCTTCGATTTGCCGGTGCTTCTGTCTGTTTCGCGCAAATCCTTTCTGCGCGCGCTCACA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cgcttcgatttgccggtgcttctgtctgtttcgcgcaaatcctttctgcgcgcgctcaca
+
+template: 	GGCCGTGGTCCGGGGGATGTCGGGGCCGCGACACTCGCTGCAGAGCTTGCCGCCGCCGCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggccgtggtccgggggatgtcggggccgcgacactcgctgcagagcttgccgccgccgca
+
+template: 	GGTGGAGCTGACTTCATCCGCACACACGAGCCGCGCCCCTTGCGCGACGGGCTGGCGGTA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggtggagctgacttcatccgcacacacgagccgcgccccttgcgcgacgggctggcggta
+
+template: 	TTGGCGGCGCTGAAAGAAACCGCAAGAATTCGTTAA
+          	||||||||||||||||||||||||||||||||||||
+query:    	ttggcggcgctgaaagaaaccgcaagaattcgttaa
+
+# tet(A)_3_AY196695
+template: 	GTGAAACCCAACATACCCCTGATCGTAATTCTGAGCACTGTCGCGCTCGACGCTGTCGGC
+          	|||||||||||||_||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gtgaaacccaacagacccctgatcgtaattctgagcactgtcgcgctcgacgctgtcggc
+
+template: 	ATCGGCCTGATTATGCCGGTGCTGCCGGGCCTCCTGCGCGATCTGGTTCACTCGAACGAC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atcggcctgattatgccggtgctgccgggcctcctgcgcgatctggttcactcgaacgac
+
+template: 	GTCACCGCCCACTATGGCATTCTGCTGGCGCTGTATGCGTTGGTGCAATTTGCCTGCGCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gtcaccgcccactatggcattctgctggcgctgtatgcgttggtgcaatttgcctgcgca
+
+template: 	CCTGTGCTGGGCGCGCTGTCGGATCGTTTCGGGCGGCGGCCAATCTTGCTCGTCTCGCTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cctgtgctgggcgcgctgtcggatcgtttcgggcggcggccaatcttgctcgtctcgctg
+
+template: 	GCCGGCGCCACTGTCGACTACGCCATCATGGCGACAGCGCCTTTCCTTTGGGTTCTCTAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gccggcgccactgtcgactacgccatcatggcgacagcgcctttcctttgggttctctat
+
+template: 	ATCGGGCGGATCGTGGCCGGCATCACCGGGGCGACTGGGGCGGTAGCCGGCGCTTATATT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atcgggcggatcgtggccggcatcaccggggcgactggggcggtagccggcgcttatatt
+
+template: 	GCCGATATCACTGATGGCGATGAGCGCGCGCGGCACTTCGGCTTCATGAGCGCCTGTTTC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gccgatatcactgatggcgatgagcgcgcgcggcacttcggcttcatgagcgcctgtttc
+
+template: 	GGGTTCGGGATGGTCGCGGGACCTGTGCTCGGTGGGCTGATGGGCGGTTTCTCCCCCCAC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gggttcgggatggtcgcgggacctgtgctcggtgggctgatgggcggtttctccccccac
+
+template: 	GCTCCGTTCTTCGCCGCGGCAGCCTTGAACGGCCTCAATTTCCTGACGGGCTGTTTCCTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gctccgttcttcgccgcggcagccttgaacggcctcaatttcctgacgggctgtttcctt
+
+template: 	TTGCCGGAGTCGCACAAAGGCGAACGCCGGCCGTTACGCCGGGAGGCTCTCAACCCGCTC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ttgccggagtcgcacaaaggcgaacgccggccgttacgccgggaggctctcaacccgctc
+
+template: 	GCTTCGTTCCGGTGGGCCCGGGGCATGACCGTCGTCGCCGCCCTGATGGCGGTCTTCTTC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcttcgttccggtgggcccggggcatgaccgtcgtcgccgccctgatggcggtcttcttc
+
+template: 	ATCATGCAACTTGTCGGACAGGTGCCGGCCGCGCTTTGGGTCATTTTCGGCGAGGATCGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atcatgcaacttgtcggacaggtgccggccgcgctttgggtcattttcggcgaggatcgc
+
+template: 	TTTCACTGGGACGCGACCACGATCGGCATTTCGCTTGCCGCATTTGGCATTCTGCATTCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tttcactgggacgcgaccacgatcggcatttcgcttgccgcatttggcattctgcattca
+
+template: 	CTCGCCCAGGCAATGATCACCGGCCCTGTAGCCGCCCGGCTCGGCGAAAGGCGGGCACTC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctcgcccaggcaatgatcaccggccctgtagccgcccggctcggcgaaaggcgggcactc
+
+template: 	ATGCTCGGAATGATTGCCGACGGCACAGGCTACATCCTGCTTGCCTTCGCGACACGGGGA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgctcggaatgattgccgacggcacaggctacatcctgcttgccttcgcgacacgggga
+
+template: 	TGGATGGCGTTCCCGATCATGGTCCTGCTTGCTTCGGGTGGCATCGGAATGCCGGCGCTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tggatggcgttcccgatcatggtcctgcttgcttcgggtggcatcggaatgccggcgctg
+
+template: 	CAAGCAATGTTGTCCAGGCAGGTGGATGAGGAACGTCAGGGGCAGCTGCAAGGCTCACTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	caagcaatgttgtccaggcaggtggatgaggaacgtcaggggcagctgcaaggctcactg
+
+template: 	GCGGCGCTCACCAGCCTGACCTCGATCGTCGGACCCCTCCTCTTCACGGCGATCTATGCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcggcgctcaccagcctgacctcgatcgtcggacccctcctcttcacggcgatctatgcg
+
+template: 	GCTTCTATAACAACGTGGAACGGGTGGGCATGGATTGCAGGCGCTGCCCTCTACTTGCTC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcttctataacaacgtggaacgggtgggcatggattgcaggcgctgccctctacttgctc
+
+template: 	TGCCTGCCGGCGCTGCGTCGCGGGCTTTGGAGCGGCGCAGGGCAACGAGCCGATCGCTGA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tgcctgccggcgctgcgtcgcgggctttggagcggcgcagggcaacgagccgatcgctga
+
+# tet(G)_1_AF133139
+template: 	GTGCGCAGCTCTGCCATCATTGCCCTGCTGATCGTCGGTCTCGACGCCATAGGACTCGGC
+          	||||||||||||||||||||_|||||||||||||||_|||||||||||||_|||||||||
+query:    	gtgcgcagctctgccatcatcgccctgctgatcgtcagtctcgacgccatgggactcggc
+
+template: 	CTCATAATGCCGGTCCTTCCGACGCTTCTGCGCGAGCTTGTGCCGGCAGAGCAGGTCGCT
+          	|||||_|||||||||||||||||||||||||||||||||||||||||_||||||||||||
+query:    	ctcatcatgccggtccttccgacgcttctgcgcgagcttgtgccggcggagcaggtcgct
+
+template: 	GGTCACTATGGTGCTTTGCTGTCGCTCTATGCGTTGATGCAGGTCGTCTGCGCCCCTCTA
+          	|||||||||||||||||||||||_|||||||||||||||||||||||||_|||_||__|_
+query:    	ggtcactatggtgctttgctgtcactctatgcgttgatgcaggtcgtcttcgcgcccgtg
+
+template: 	CTTGGGCAATTTTCAGATGGTTACGGTCGGCGTCCGGTGCTTCTGGCTTCTCTTGCGGGG
+          	|||||_|||||||||||||_||||||||||||||||||||||||||||||||||||||||
+query:    	cttggacaattttcagatgcttacggtcggcgtccggtgcttctggcttctcttgcgggg
+
+template: 	GCCGCAGTCGATTACACGATTATGGCATCAGCGCCGGTCTTATGGGTGCTGTATATTGGC
+          	|||||||||||||||||||||||||||||||||||||||||||||||_||_|||||_|||
+query:    	gccgcagtcgattacacgattatggcatcagcgccggtcttatgggttctctatatcggc
+
+template: 	CGGCTCATTTCTGGCATCACGGGAGCAACCGGAGCTGTAGCTGCCTCAACCATTGCCGAT
+          	||_|||_||||||||_|||||||||||||||||||_||||||||||||||||||||||||
+query:    	cgactcgtttctggcgtcacgggagcaaccggagccgtagctgcctcaaccattgccgat
+
+template: 	TCGACAGGGGAAGGGTCTCGCGCACGCTGGTTCGGCTACATGGGAGCCTGTTATGGGACA
+          	|||||_||||||||_|||||||||||||||||||||||||||||_|||||||||||__||
+query:    	tcgacgggggaaggttctcgcgcacgctggttcggctacatgggggcctgttatggagca
+
+template: 	GGCATGATTGCCGGGCCAGCACTTGGTGGCATGCTCGGTGGTATTTCTGCTCATGCTCCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||_|||||||||
+query:    	ggcatgattgccgggccagcacttggtggcatgctcggtggtatttctgcccatgctccg
+
+template: 	TTTATCGCCGCTGCCCTTCTAAACGGCTTCGCGTTCCTGCTTGCCTGCATTTTTCTCAAG
+          	||||||||||||||||||||_|||||||||||||||||||||||||||||||||||||||
+query:    	tttatcgccgctgcccttctcaacggcttcgcgttcctgcttgcctgcatttttctcaag
+
+template: 	GAGACTAATCGCAGCCATGGCGAGACCGGAAAACTGGTCCGCATCGAACCATTCGTTCTG
+          	||||||_|||_|||||||||||_|||||||||_|_|||_||||||_||||||||||||||
+query:    	gagactcatcacagccatggcgggaccggaaagccggttcgcatcaaaccattcgttctg
+
+template: 	TTCCGGCTGGATGATGCATTGCGTGGACTAACCGCGCTTTTCGCAGTTTTCTTCACTATT
+          	|||||||||||||||||||||||_||_|||_|_||||||||||||||||||||||_||||
+query:    	ttccggctggatgatgcattgcgcgggctagctgcgcttttcgcagttttcttcattatt
+
+template: 	CAACTGATCGGCCAAGTGCCTGCGGCCCTATGGGTCATATATGGCGAGGACCGTTTTCAG
+          	||||||||||||||||||||||||||||||||||||||_|||||||||||||||||||||
+query:    	caactgatcggccaagtgcctgcggccctatgggtcatctatggcgaggaccgttttcag
+
+template: 	TGGGACACCACGACCGTTGGTTTGTCGCTCGCGGCGTTTGGAGCAACACATGCGATCTTC
+          	||||||||||||||_||||||||||||||_||||||||||||||||||||_|||||||||
+query:    	tgggacaccacgactgttggtttgtcgcttgcggcgtttggagcaacacacgcgatcttc
+
+template: 	CAAGCGTTTGTTACCGGCCCTCTTTCAAGCCGGCTTGGAGAGCGGCGCACATTACTGTTT
+          	||||||||||||||||||||_|||||||||||||||||||||||||||||__||||_|||
+query:    	caagcgtttgttaccggcccgctttcaagccggcttggagagcggcgcacgctactcttt
+
+template: 	GGCATGGCTGCGGATGCGACTGGCTTCATTCTTCTAGCTTTTGCCACGCAGGGATGGATG
+          	|||||||||||||||||||||||||||||||||||_||||||||||||||||||||||||
+query:    	ggcatggctgcggatgcgactggcttcattcttctggcttttgccacgcagggatggatg
+
+template: 	GTGTTCCCGATTCTGCTGCTGCTTGCCGCCGGGGGCGTTGGCATGCCGGCCTTGCAGGCA
+          	||||||||||||_||_||||||||||||||||_||_||||||||||||||||||||||||
+query:    	gtgttcccgattttgttgctgcttgccgccggaggtgttggcatgccggccttgcaggca
+
+template: 	ATGCTCTCAAACAATGTCAGCAGTAACAAGCAAGGAGCTCTACAGGGAACGCTTACAAGC
+          	|||||_|||||_|||||||||||||||||||||||||||_||||||||||||||||||||
+query:    	atgctttcaaataatgtcagcagtaacaagcaaggagctttacagggaacgcttacaagc
+
+template: 	CTCACCAATCTAAGCTCTATCGCGGGACCGCTTGGCTTCACGGCACTCTATTCTGCCACC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctcaccaatctaagctctatcgcgggaccgcttggcttcacggcactctattctgccacc
+
+template: 	ATAGGAGCATGGACCGGTTGGGTTTGGATTGTCGGCGCGATCCTCTATTTAATATGTCTG
+          	_||||||||||||_||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gtaggagcatggaacggttgggtttggattgtcggcgcgatcctctatttaatatgtctg
+
+template: 	CCAATACTACGCAGACCTTTCGCAACTTCATTGTGA
+          	||||||||||||||||||||||||||||||||||||
+query:    	ccaatactacgcagacctttcgcaacttcattgtga
+
+# tet(G)_2_AF133140
+template: 	GTGCGCAGCTCTGCCATCATTGCCCTGCTGATCGTGGGTCTTGACGCCATGGGTCTCGGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gtgcgcagctctgccatcattgccctgctgatcgtgggtcttgacgccatgggtctcggc
+
+template: 	CTCATCATGCCCGTCCTTCCGACGCTTCTGCGTGAGCTTGTGCCAGCAGAGCAGGTCGCT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctcatcatgcccgtccttccgacgcttctgcgtgagcttgtgccagcagagcaggtcgct
+
+template: 	GGACACTATGGTGCCTTGCTGTCGCTCTATGCATTGATGCAGGTCGTCTTCGCGCCCATG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggacactatggtgccttgctgtcgctctatgcattgatgcaggtcgtcttcgcgcccatg
+
+template: 	CTTGGACAGCTTTCGGATTCTTACGGTCGGCGTCCGGTACTTCTGGCTTCTCTTGCAGGA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cttggacagctttcggattcttacggtcggcgtccggtacttctggcttctcttgcagga
+
+template: 	GCCGCAGTCGATTACACGATTATGGCATCAGCGCCGGTCTTATGGGTGCTCTATATCGGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gccgcagtcgattacacgattatggcatcagcgccggtcttatgggtgctctatatcggc
+
+template: 	CGACTCGTGTCCGGCGTCACGGGCGCAACCGGAGCTGTAGCAGCCTCAACCATTGCCGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cgactcgtgtccggcgtcacgggcgcaaccggagctgtagcagcctcaaccattgccgat
+
+template: 	TCGACGGGGGAAGGTTCTCGCGCACGCTGGTTCGGCTACATGGGGGCCTGTTATGGGGCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tcgacgggggaaggttctcgcgcacgctggttcggctacatgggggcctgttatggggcg
+
+template: 	GGCATGATTGCCGGGCCAGCACTTGGTGGCATGCTCGGTGGTATCTCTGCTCATGCCCCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggcatgattgccgggccagcacttggtggcatgctcggtggtatctctgctcatgccccg
+
+template: 	TTTATCGCCGCCGCCCTTCTCAACGGGTTCGCGTTCCTGCTTGCCTGCATTTTCCTCAAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tttatcgccgccgcccttctcaacgggttcgcgttcctgcttgcctgcattttcctcaag
+
+template: 	GAGACTCATCACAGCCATGGCGGGACCGGAAAGCCGGTTCGCATCAAACCATTCGTTCTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gagactcatcacagccatggcgggaccggaaagccggttcgcatcaaaccattcgttctg
+
+template: 	TTACGGCTGGATGATGCATTGCGCGGGCTAGGTGCGCTTTTCGCAGTTTTCTTCATTATT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ttacggctggatgatgcattgcgcgggctaggtgcgcttttcgcagttttcttcattatt
+
+template: 	CAACTGATCGGCCAAGTGCCTGCAGCCCTATGGGTCATATATGGCGAGGACCGTTTTCAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	caactgatcggccaagtgcctgcagccctatgggtcatatatggcgaggaccgttttcag
+
+template: 	TGGAACACCGCGACCGTTGGTTTGTCGCTCGCGGCGTTTGGGGCAACACATGCGATCTTC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tggaacaccgcgaccgttggtttgtcgctcgcggcgtttggggcaacacatgcgatcttc
+
+template: 	CAAGCGTTTGTTACCGGCCCGCTTTCAAGCCGGCTTGGAGAGCGGCGCACGCTGCTGTTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	caagcgtttgttaccggcccgctttcaagccggcttggagagcggcgcacgctgctgttt
+
+template: 	GGCATGGCTGCGGATGCGACTGGCTTCGTTCTTCTGGCTTTTGCCACGCAGGGATGGATG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggcatggctgcggatgcgactggcttcgttcttctggcttttgccacgcagggatggatg
+
+template: 	GTGTTCCCGATTCTGTTGCTGCTTGCCGCCGGGGGTGTTGGCATGCCGGCCTTGCAGGCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gtgttcccgattctgttgctgcttgccgccgggggtgttggcatgccggccttgcaggca
+
+template: 	ATGCTCTCAAACAATGTCAGCAGTAACAAGCAAGGGGCTTTGCAAGGAACGCTAACGAGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgctctcaaacaatgtcagcagtaacaagcaaggggctttgcaaggaacgctaacgagc
+
+template: 	CTCACCAATCTAAGCTCTATCGCAGGACCGCTTGGCTTCACAGCACTCTATTCTGCCACC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctcaccaatctaagctctatcgcaggaccgcttggcttcacagcactctattctgccacc
+
+template: 	GCCGGGGCATGGAACGGTTGGGTTTGGATTGTCGGCGCGATCCTCTATTTAATATGTCTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gccggggcatggaacggttgggtttggattgtcggcgcgatcctctatttaatatgtctg
+
+template: 	CCAATACTACGCAGACCATTCGCAACTTCATTGTGA
+          	||||||||||||||||||||||||||||||||||||
+query:    	ccaatactacgcagaccattcgcaacttcattgtga
+
+# tet(C)_3_AF055345
+template: 	ATGAAATCTAACAATGCGCTCATCGTCATCCTCGGCACCGTCACCCTGGATGCTGTAGGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgaaatctaacaatgcgctcatcgtcatcctcggcaccgtcaccctggatgctgtaggc
+
+template: 	ATAGGCTTGGTTATGCCGGTACTGCCGGGCCTCTTGCGGGATATCGTCCATTCCGACAGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ataggcttggttatgccggtactgccgggcctcttgcgggatatcgtccattccgacagc
+
+template: 	ATCGCCAGTCACTATGGCGTGCTGCTAGCGCTATATGCGTTGATGCAATTTCTATGCGCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atcgccagtcactatggcgtgctgctagcgctatatgcgttgatgcaatttctatgcgca
+
+template: 	CCCGTTCTCGGAGCACTGTCCGACCGCTTTGGCCGCCGCCCAGTCCTGCTCGCTTCGCTA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cccgttctcggagcactgtccgaccgctttggccgccgcccagtcctgctcgcttcgcta
+
+template: 	CTTGGAGCCACTATCGACTACGCGATCATGGCGACCACACCCGTCCTGTGGATCCTCTAC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cttggagccactatcgactacgcgatcatggcgaccacacccgtcctgtggatcctctac
+
+template: 	GCCGGACGCATCGTGGCCGGCATCACCGGCGCCACAGGTGCGGTTGCTGGCGCCTATATC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gccggacgcatcgtggccggcatcaccggcgccacaggtgcggttgctggcgcctatatc
+
+template: 	GCCGACATCACCGATGGGGAAGATCGGGCTCGCCACTTCGGGCTCATGAGCGCTTGTTTC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gccgacatcaccgatggggaagatcgggctcgccacttcgggctcatgagcgcttgtttc
+
+template: 	GGCGTGGGTATGGTGGCAGGCCCCGTGGCCGGGGGACTGTTGGGCGCCATCTCCTTGCAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggcgtgggtatggtggcaggccccgtggccgggggactgttgggcgccatctccttgcat
+
+template: 	GCACCATTCCTTGCGGCGGCGGTGCTCAACGGCCTCAACCTACTACTGGGCTGCTTCCTA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcaccattccttgcggcggcggtgctcaacggcctcaacctactactgggctgcttccta
+
+template: 	ATGCAGGAGTCGCATAAGGGAGAGCGTCGACCGATGCCCTTGAGAGCCTTCAACCCAGTC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgcaggagtcgcataagggagagcgtcgaccgatgcccttgagagccttcaacccagtc
+
+template: 	AGCTCCTTCCGGTGGGCGCGGGGCATGACTATCGTCGCCGCACTTATGACTGTCTTCTTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	agctccttccggtgggcgcggggcatgactatcgtcgccgcacttatgactgtcttcttt
+
+template: 	ATCATGCAACTCGTAGGACAGGTGCCGGCAGCGCTCTGGGTCATTTTCGGCGAGGACCGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atcatgcaactcgtaggacaggtgccggcagcgctctgggtcattttcggcgaggaccgc
+
+template: 	TTTCGCTGGAGCGCGACGATGATCGGCCTGTCGCTTGCGGTATTCGGAATCTTGCACGCC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tttcgctggagcgcgacgatgatcggcctgtcgcttgcggtattcggaatcttgcacgcc
+
+template: 	CTCGCTCAAGCCTTCGTCACTGGTCCCGCCACCAAACGTTTCGGCGAGAAGCAGGCCATT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctcgctcaagccttcgtcactggtcccgccaccaaacgtttcggcgagaagcaggccatt
+
+template: 	ATCGCCGGCATGGCGGCCGACGCGCTGGGCTACGTCTTGCTGGCGTTCGCGACGCGAGGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atcgccggcatggcggccgacgcgctgggctacgtcttgctggcgttcgcgacgcgaggc
+
+template: 	TGGATGGCCTTCCCCATTATGATTCTTCTCGCTTCCGGCGGCATCGGGATGCCCGCGTTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tggatggccttccccattatgattcttctcgcttccggcggcatcgggatgcccgcgttg
+
+template: 	CAGGCCATGCTGTCCAGGCAGGTAGATGACGACCATCAGGGACAGCTTCAAGGATCGCTC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	caggccatgctgtccaggcaggtagatgacgaccatcagggacagcttcaaggatcgctc
+
+template: 	GCGGCTCTTACCAGCCTAACTTCGATCACTGGACCGCTGATCGTCACGGCGATTTATGCC
+          	||||||||||||||||||||||||||||_|||||||||||||_|||||||||||||||||
+query:    	gcggctcttaccagcctaacttcgatcattggaccgctgatcttcacggcgatttatgcc
+
+template: 	GCCTCGGCGAGCACATGGAACGGGTTGGCATGGATTGTAGGCGCCGCCCTATACCTTGTC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcctcggcgagcacatggaacgggttggcatggattgtaggcgccgccctataccttgtc
+
+template: 	TGCCTCCCCGCGTTGCGTCGCGGTGCATGGAGCCGGGCCACCTCGACCTGA
+          	|||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tgcctccccgcgttgcgtcgcggtgcatggagccgggccacctcgacctga
+
+# tet(M)_8_X04388
+template: 	ATGAAAATTATTAATATTGGAGTTTTAGCTCATGTTGATGCGGGAAAAACTACCTTAACA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgaaaattattaatattggagttttagctcatgttgatgcgggaaaaactaccttaaca
+
+template: 	GAAAGCTTATTATATAACAGTGGAGCGATTACAGAATTAGGAAGCGTGGACAGAGGTACA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gaaagcttattatataacagtggagcgattacagaattaggaagcgtggacagaggtaca
+
+template: 	ACGAAAACGGATAATACGCTTTTAGAACGTCAGAGAGGAATTACAATTCAGACGGCGATA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	acgaaaacggataatacgcttttagaacgtcagagaggaattacaattcagacggcgata
+
+template: 	ACCTCTTTTCAGTGGAAAAATACTAAGGTGAACATCATAGACACGCCAGGACATATGGAT
+          	_||||||||||||||||||||||||||_||||||||||||||||||||||||||||||||
+query:    	gcctcttttcagtggaaaaatactaagatgaacatcatagacacgccaggacatatggat
+
+template: 	TTTTTAGCAGAAGTATATCGTTCATTATCAGTATTAGATGGGGCAATTCTACTGATTTCT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tttttagcagaagtatatcgttcattatcagtattagatggggcaattctactgatttct
+
+template: 	GCAAAAGATGGCGTACAAGCACAAACTCGTATATTGTTTCATGCACTTAGGAAAATAGGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcaaaagatggcgtacaagcacaaactcgtatattgtttcatgcacttaggaaaataggt
+
+template: 	ATTCCCACAATCTTTTTTATCAATAAGATTGACCAAAATGGAATTGATTTATCAACGGTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	attcccacaatcttttttatcaataagattgaccaaaatggaattgatttatcaacggtt
+
+template: 	TATCAGGATATTAAAGAGAAACTTTCTGCGGAAATTGTAATCAAACAGAAGGTAGAACTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tatcaggatattaaagagaaactttctgcggaaattgtaatcaaacagaaggtagaactg
+
+template: 	CATCCTAATATGCGTGTAATGAACTTTACCGAATCTGAACAATGGGATATGGTAATAGAA
+          	|||||||||||||||||||||||||||||||||||||||||||||||||_|||||||||_
+query:    	catcctaatatgcgtgtaatgaactttaccgaatctgaacaatgggatacggtaatagag
+
+template: 	GGAAATGATTACCTTTTGGAGAAATATACGTCTGGGAAATTATTGGAAGCATTAGAACTC
+          	|||||_|||_|||||||_||||||||||_|||_||_||||_|||||||||||||||||||
+query:    	ggaaacgatgaccttttagagaaatatatgtccggtaaatcattggaagcattagaactc
+
+template: 	GAACAAGAGGAAAGCATAAGATTTCATAATTGTTCCCTGTTCCCTGTTTATCACGGAAGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gaacaagaggaaagcataagatttcataattgttccctgttccctgtttatcacggaagt
+
+template: 	GCAAAAAACAATATAGGGATTGATAACCTTATAGAAGTGATTACGAATAAATTTTATTCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcaaaaaacaatatagggattgataaccttatagaagtgattacgaataaattttattca
+
+template: 	TCAACACATCGAGGTCAGTCTGAACTTTGCGGAAAAGTTTTCAAAATTGAGTATTCGGAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tcaacacatcgaggtcagtctgaactttgcggaaaagttttcaaaattgagtattcggaa
+
+template: 	AAAAGACAGCGTCTTGCATATATACGTCTTTATAGTGGCGTACTGCATTTGCGAGATCCG
+          	|||||||||||||||||||||||||||||||||||||||||||||||||||||||||_||
+query:    	aaaagacagcgtcttgcatatatacgtctttatagtggcgtactgcatttgcgagattcg
+
+template: 	GTTAGAATATCGGAAAAGGAAAAAATAAAAATTACAGAAATGTATACTTCAATAAATGGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gttagaatatcggaaaaggaaaaaataaaaattacagaaatgtatacttcaataaatggt
+
+template: 	GAATTATGTAAAATCGATAAGGCTTATTCCGGGGAAATTGTTATTTTGCAGAATGAGTTT
+          	||||||||||||||_|||||||||||||||||||||||||||||||||||||||||||||
+query:    	gaattatgtaaaattgataaggcttattccggggaaattgttattttgcagaatgagttt
+
+template: 	TTGAAGTTAAATAGTGTTCTTGGAGATACAAAGCTATTGCCACAGAGAGAGAGAATTGAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ttgaagttaaatagtgttcttggagatacaaagctattgccacagagagagagaattgaa
+
+template: 	AATCCCCTCCCTCTGCTGCAAACGACTGTTGAACCGAGCAAACCTCAACAAAGGGAAATG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aatcccctccctctgctgcaaacgactgttgaaccgagcaaacctcaacaaagggaaatg
+
+template: 	TTACTTGATGCACTTTTAGAAATCTCCGACAGTGACCCGCTTCTGCGATATTATGTGGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ttacttgatgcacttttagaaatctccgacagtgacccgcttctgcgatattatgtggat
+
+template: 	TCTGCGACACATGAAATCATACTTTCTTTCTTAGGGAAAGTACAAATGGAAGTGACTTGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tctgcgacacatgaaatcatactttctttcttagggaaagtacaaatggaagtgacttgt
+
+template: 	GCTCTGCTGCAAGAAAAGTATCATGTGGAGATAGAAATAAAAGAGCCTACAGTCATTTAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gctctgctgcaagaaaagtatcatgtggagatagaaataaaagagcctacagtcatttat
+
+template: 	ATGGAAAGACCGTTAAAAAAAGCAGAGTATACCATTCACATCGAAGTTCCACCGAATCCT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atggaaagaccgttaaaaaaagcagagtataccattcacatcgaagttccaccgaatcct
+
+template: 	TTCTGGGCTTCCATTGGTCTATCTGTAGCACCGCTTCCATTAGGGAGCGGAGTACAGTAT
+          	|||||||||||||||||||||||||||||||_||||||||||||||||||||||||||||
+query:    	ttctgggcttccattggtctatctgtagcacagcttccattagggagcggagtacagtat
+
+template: 	GAGAGCTCGGTTTCTCTTGGATACTTAAATCAATCGTTTCAAAATGCAGTTATGGAGGGG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gagagctcggtttctcttggatacttaaatcaatcgtttcaaaatgcagttatggagggg
+
+template: 	ATACGCTATGGCTGTGAACAAGGATTGTATGGTTGGAATGTGACGGACTGTAAAATCTGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atacgctatggctgtgaacaaggattgtatggttggaatgtgacggactgtaaaatctgt
+
+template: 	TTTAAGTATGGCTTATACTATAGCCCTGTTAGTACCCCAGCAGATTTTCGGATGCTTGCT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tttaagtatggcttatactatagccctgttagtaccccagcagattttcggatgcttgct
+
+template: 	CCTATTGTATTGGAACAAGTCTTAAAAAAAGCTGGAACAGAATTGTTAGAGCCATATCTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cctattgtattggaacaagtcttaaaaaaagctggaacagaattgttagagccatatctt
+
+template: 	AGTTTTAAAATTTATGCGCCACAGGAATATCTTTCACGAGCATACAACGATGCTCCTAAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	agttttaaaatttatgcgccacaggaatatctttcacgagcatacaacgatgctcctaaa
+
+template: 	TATTGTGCGAACATCGTAGACACTCAATTGAAAAATAATGAGGTCATTCTTAGTGGAGAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tattgtgcgaacatcgtagacactcaattgaaaaataatgaggtcattcttagtggagaa
+
+template: 	ATCCCTGCTCGGTGTATTCAAGAATATCGTAGTGATTTAACTTTCTTTACAAATGGACGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atccctgctcggtgtattcaagaatatcgtagtgatttaactttctttacaaatggacgt
+
+template: 	AGTGTTTGTTTAACAGAGTTAAAAGGGTACCATGTTACTACCGGTGAACCTGTTTGCCAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	agtgtttgtttaacagagttaaaagggtaccatgttactaccggtgaacctgtttgccag
+
+template: 	CCCCGTCGTCCAAATAGTCGGATAGATAAAGTACGATATATGTTCAATAAAATAACTTAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ccccgtcgtccaaatagtcggatagataaagtacgatatatgttcaataaaataacttag
+
+# tet(X)_2_M37699
+template: 	ATGACAATGCGAATAGATACAGACAAACAAATGAATTTACTTAGTGATAAGAACGTTGCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ATGACAATGCGAATAGATACAGACAAACAAATGAATTTACTTAGTGATAAGAACGTTGCA
+
+template: 	ATAATTGGTGGTGGACCCGTTGGACTGACTATGGCAAAATTATTACAGCAAAACGGCATA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ATAATTGGTGGTGGACCCGTTGGACTGACTATGGCAAAATTATTACAGCAAAACGGCATA
+
+template: 	GACGTTTCAGTTTACGAAAGAGACAACGACCGAGAGGCAAGAATTTTTGGTGGAACCCTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	GACGTTTCAGTTTACGAAAGAGACAACGACCGAGAGGCAAGAATTTTTGGTGGAACCCTT
+
+template: 	GACCTACACAAAGGTTCAGGTCAGGAAGCAATGAAAAAAGCGGGATTGTTACAAACTTAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	GACCTACACAAAGGTTCAGGTCAGGAAGCAATGAAAAAAGCGGGATTGTTACAAACTTAT
+
+template: 	TATGACTTAGCCTTACCAATGGGTGTAAATATTGCTGATAAAAAAGGCAATATTTTATCC
+          	|||||||||||||||||||||||||||||||||||||||_||||||||||||||||||||
+query:    	TATGACTTAGCCTTACCAATGGGTGTAAATATTGCTGATGAAAAAGGCAATATTTTATCC
+
+template: 	ACAAAAAATGTAAAGCCCGAAAATCGATTTGACAATCCTGAAATAAACAGAAATGACTTA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ACAAAAAATGTAAAGCCCGAAAATCGATTTGACAATCCTGAAATAAACAGAAATGACTTA
+
+template: 	AGGGCTATCTTGTTGAATAGTTTAGAAAACGACACGGTTATTTGGGATAGAAAACTTGTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	AGGGCTATCTTGTTGAATAGTTTAGAAAACGACACGGTTATTTGGGATAGAAAACTTGTT
+
+template: 	ATGCTTGAACCTGGTAAGAAGAAGTGGACACTAACTTTTGAGAATAAACCGAGTGAAACA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ATGCTTGAACCTGGTAAGAAGAAGTGGACACTAACTTTTGAGAATAAACCGAGTGAAACA
+
+template: 	GCAGATTTGGTTATTCTTGCCAATGGCGGGATGTCCAAGGTAAGAAAATTTGTTACCGAC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	GCAGATTTGGTTATTCTTGCCAATGGCGGGATGTCCAAGGTAAGAAAATTTGTTACCGAC
+
+template: 	ACGGAAGTTGAAGAAACAGGTACTTTCAATATACAAGCCGATATTCATCAACCAGAGATA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ACGGAAGTTGAAGAAACAGGTACTTTCAATATACAAGCCGATATTCATCAACCAGAGATA
+
+template: 	AACTGTCCTGGATTTTTTCAGCTATGCAATGGAAACCGGCTAATGGCATCTCACCAAGGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	AACTGTCCTGGATTTTTTCAGCTATGCAATGGAAACCGGCTAATGGCATCTCACCAAGGT
+
+template: 	AATTTATTATTTGCTAACCCCAATAATAATGGTGCATTGCATTTTGGAATAAGTTTTAAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	AATTTATTATTTGCTAACCCCAATAATAATGGTGCATTGCATTTTGGAATAAGTTTTAAA
+
+template: 	ACACCTGATGAATGGAAAAACCAAACGCAGGTAGATTTTCAAAACAGAAATAGTGTCGTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ACACCTGATGAATGGAAAAACCAAACGCAGGTAGATTTTCAAAACAGAAATAGTGTCGTT
+
+template: 	GATTTTCTTCTGAAAGAATTTTCCGATTGGGACGAACGCTACAAAGAATTGATTCATACG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	GATTTTCTTCTGAAAGAATTTTCCGATTGGGACGAACGCTACAAAGAATTGATTCATACG
+
+template: 	ACGTTGTCATTTGTAGGATTGGCTACACGGATATTTCCTTTAGAAAAGCCTTGGAAAAGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ACGTTGTCATTTGTAGGATTGGCTACACGGATATTTCCTTTAGAAAAGCCTTGGAAAAGC
+
+template: 	AAGCGCCCATTACCCATAACAATGATTGGGGATGCCGCACATTTGATGCCGCCTTTTGCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	AAGCGCCCATTACCCATAACAATGATTGGGGATGCCGCACATTTGATGCCGCCTTTTGCA
+
+template: 	GGGCAGGGAGTAAATAGTGGGTTGGTGGATGCCTTGATATTGTCTGATAATCTAGCCGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	GGGCAGGGAGTAAATAGTGGGTTGGTGGATGCCTTGATATTGTCTGATAATCTAGCCGAT
+
+template: 	GGAAAATTTAATAGCATTGAAGAGGCTGTTAAAAATTATGAACAGCAAATGTTTATGTAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||_|||
+query:    	GGAAAATTTAATAGCATTGAAGAGGCTGTTAAAAATTATGAACAGCAAATGTTTATCTAT
+
+template: 	GGCAAAGAAGCACAAGAAGAATCAACTCAAAACGAAATTGAAATGTTTAAACCCGACTTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	GGCAAAGAAGCACAAGAAGAATCAACTCAAAACGAAATTGAAATGTTTAAACCCGACTTT
+
+template: 	ACGTTTCAGCAATTGTTAAATGTATAA
+          	|||||||||||||||||||||||||||
+query:    	ACGTTTCAGCAATTGTTAAATGTATAA
+
+# tmexD2_1_MN175502
+template: 	ATGTCCCTGTTTTTCATCCGGCGCCCCAATTTCGCCTGGGTAGTCGCCCTGTTCATCTCG
+          	_______________________________________________________|||||
+query:    	-------------------------------------------------------tctcg
+
+template: 	CTGGGTGGCCTGCTGGCCATCCCGTTCCTGCCGGTGGCGCAGTACCCCAACGTGGCGCCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctgggtggcctgctggccatcccgttcctgccggtggcgcagtaccccaacgtggcgccg
+
+template: 	CCGCAGATCACCGTGACCGCCACCTATCCCGGCGCTTCGGCGCAGGTGCTCACCGACTCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ccgcagatcaccgtgaccgccacctatcccggcgcttcggcgcaggtgctcaccgactcg
+
+template: 	GTGACCAGCGTCATCGAGGAAGAACTCAACGGCGCCAAGAACCTGCTGTACTTCGAGTCC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gtgaccagcgtcatcgaggaagaactcaacggcgccaagaacctgctgtacttcgagtcc
+
+template: 	ACCAGCAACGCCAACGGCATCGCCGAGATCACCGTCACCTTCCAGCCAGGGACCGACCCC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	accagcaacgccaacggcatcgccgagatcaccgtcaccttccagccagggaccgacccc
+
+template: 	GAACTGGCCCAGGTTGACGTGCAGAACCGTCTGAAGAAGGCCGAGGCACGCATGCCGCAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||_|||||||||
+query:    	gaactggcccaggttgacgtgcagaaccgtctgaagaaggccgaggcacgtatgccgcag
+
+template: 	GCCGTGCTGACGCTCGGCATCCAGACCGAGCAGGCCACCGCCGGCTTCCTGCTGATCTAT
+          	|||||||||||_||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gccgtgctgaccctcggcatccagaccgagcaggccaccgccggcttcctgctgatctat
+
+template: 	GCGCTGAGCTACACCGATGGCGACAAGGACGCCAACGTCACGGCGCTGGCCGATTACGCC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcgctgagctacaccgatggcgacaaggacgccaacgtcacggcgctggccgattacgcc
+
+template: 	GCGCGCAACATCAACAACGAAATCCGTCGCGTGAACGGCGTCGGCAAGCTGCAGTTCTTC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcgcgcaacatcaacaacgaaatccgtcgcgtgaacggcgtcggcaagctgcagttcttc
+
+template: 	GCCTCCGAGGCGGCCATGCGCGTGTGGATCGATCCGCAGAAGCTGGTCGGCTACGGCCTA
+          	|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||_
+query:    	gcctccgaggcggccatgcgcgtgtggatcgatccgcagaagctggtcggctacggcctg
+
+template: 	TCCATCGATGACGTGAACAACGCCATCCGCGCGCAGAACGTGCAGGTGCCGGCCGGTGCC
+          	|||||||||||||||||||||||_||||||||||||||||||||||||||||||||||||
+query:    	tccatcgatgacgtgaacaacgcgatccgcgcgcagaacgtgcaggtgccggccggtgcc
+
+template: 	TTCGGCAGCACGCCGGGTTCCAGCGAGCAGGAGCTGACGGCGACCCTGGCGGTCAAGGGT
+          	|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||_
+query:    	ttcggcagcacgccgggttccagcgagcaggagctgacggcgaccctggcggtcaagggc
+
+template: 	ACCCTGGACAACCCGCAGGAATTCGCCGCCATCGTGCTGCGTGCCAACCAGGACGGCTCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	accctggacaacccgcaggaattcgccgccatcgtgctgcgtgccaaccaggacggctcg
+
+template: 	CGCCTGACCCTGGGCGACGTGGCGCGCATCGAGGTCGGCAGCCAGGACTACAACTTCGGC
+          	|||||||||||||||||||||||_||||||||||||||||||||||||||||||||||||
+query:    	cgcctgaccctgggcgacgtggcacgcatcgaggtcggcagccaggactacaacttcggc
+
+template: 	TCGCGCCAGGACGGCAAGCCCGCCGTTGCCGCCGCCGTGCAGCTGTCGCCCGGTGCCAAC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tcgcgccaggacggcaagcccgccgttgccgccgccgtgcagctgtcgcccggtgccaac
+
+template: 	GCGATCCAGACCGCCGAGGCGGTCAAGCAGCGTCTGACCGAGCTGTCGGCCAACTTCCCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcgatccagaccgccgaggcggtcaagcagcgtctgaccgagctgtcggccaacttcccg
+
+template: 	GACAACGTCGAGTTCTCCGTGCCGTACGACACCTCGCGCTTCGTCGACGTGGCGATCGAC
+          	|||||||||||||||||||||||||||||||||||||||||||||||||||||_||||||
+query:    	gacaacgtcgagttctccgtgccgtacgacacctcgcgcttcgtcgacgtggccatcgac
+
+template: 	AAGGTCATCATGACCCTCATCGAGGCCATGGTGCTGGTGTTCCTGGTGATGTTCCTGTTC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aaggtcatcatgaccctcatcgaggccatggtgctggtgttcctggtgatgttcctgttc
+
+template: 	CTGCAGAACGTGCGCTACACCCTGATCCCGTCCATCGTCGTGCCGGTGTGTCTGCTCGGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||_|||
+query:    	ctgcagaacgtgcgctacaccctgatcccgtccatcgtcgtgccggtgtgtctgcttggt
+
+template: 	ACGCTGACCTTCATGTACCTGCTTGGCTTCTCGGTGAACATGATGACCATGTTCGGCATG
+          	||_||||||||||||||||||||_||||||||||||||||||||||||||||||||||||
+query:    	accctgaccttcatgtacctgctgggcttctcggtgaacatgatgaccatgttcggcatg
+
+template: 	GTGCTGGCCATCGGCATCCTGGTGGACGACGCCATCGTGGTGGTGGAGAACGTCGAGCGG
+          	||||||||||||||||||_|||||||||||||||||||||||||||||||||||||||||
+query:    	gtgctggccatcggcatcttggtggacgacgccatcgtggtggtggagaacgtcgagcgg
+
+template: 	ATCATGGCCGAGGAAGGCCTGGCGCCGGTGCCGGCGACCATCAAGGCGATGGGGCAGGTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atcatggccgaggaaggcctggcgccggtgccggcgaccatcaaggcgatggggcaggtg
+
+template: 	TCCGGGGCGATCATCGGTATCACCCTGGTGCTGTCGGCGGTGTTCCTGCCGCTGGCCTTC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tccggggcgatcatcggtatcaccctggtgctgtcggcggtgttcctgccgctggccttc
+
+template: 	ATGGCCGGCTCGGTGGGGGTGATCTACCAGCAGTTCTCGCTGTCGCTGGCGGTGTCGATC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atggccggctcggtgggggtgatctaccagcagttctcgctgtcgctggcggtgtcgatc
+
+template: 	CTGTTCTCGGGCTTCCTCGCGCTGACCTTCACCCCGGCGCTGTGCGCCACGCTGCTCAAA
+          	||||||||||||||_||_||||||||||||||||||||||||||_|||||||||||||||
+query:    	ctgttctcgggctttcttgcgctgaccttcaccccggcgctgtgtgccacgctgctcaaa
+
+template: 	CCGATCCCCGAAGGCCATCACGAGAAGACCGGTTTCTTCGGCTGGTTCAACCGCAAGTTC
+          	|||||||||||_||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ccgatccccgagggccatcacgagaagaccggtttcttcggctggttcaaccgcaagttc
+
+template: 	ACCGCCCTGACCGGCCGCTACACCAAACTCAACGGCAAGCTGGTGCCGCGCGCCGGGCGG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	accgccctgaccggccgctacaccaaactcaacggcaagctggtgccgcgcgccgggcgg
+
+template: 	GTGATGTTCATCTACCTGGGCGTGGTGGTGCTGATGGGTTTCTTCTACCTGCGCCTGCCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gtgatgttcatctacctgggcgtggtggtgctgatgggtttcttctacctgcgcctgccg
+
+template: 	GAATCCTTCGTGCCGGTGGAAGACCAGGGCTACATGATCGTCGACATCCAGTTGCCGCCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gaatccttcgtgccggtggaagaccagggctacatgatcgtcgacatccagttgccgcca
+
+template: 	GGCGCCACCCGTGAGCGCACCTCGGCCACGGGTGAGGAGCTGGAAGAGTTTCTGATGGCC
+          	|||||_||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggcgctacccgtgagcgcacctcggccacgggtgaggagctggaagagtttctgatggcc
+
+template: 	C-GCGAGGCCGTGCAGACGTCCTTCCTGGTCCTCGGCTTCAGCTTCTCCGGCATGGGTGA
+          	|_||||||||||||||||||||||_|||||||||||||||||||||||||||||||||||
+query:    	ccgcgaggccgtgcagacgtcctttctggtcctcggcttcagcttctccggcatgggtga
+
+template: 	GAACGCGGCCATTGCCTTCCCGCTGCTCAAGGACTGGTCCGAGCGAGATTCTTCGCAGTC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gaacgcggccattgccttcccgctgctcaaggactggtccgagcgagattcttcgcagtc
+
+template: 	GCCGGAAGCCGAGTCGGCTGCGGTCAACCAGCACTTCGCCAACCTCGATGACGGCGCGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gccggaagccgagtcggctgcggtcaaccagcacttcgccaacctcgatgacggcgcgat
+
+template: 	CATGGCGGTGCCGCCACCGCCGGTCGAAGGCCTGGGCAACTCGGGTGGTTTCGCCCTGCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	catggcggtgccgccaccgccggtcgaaggcctgggcaactcgggtggtttcgccctgcg
+
+template: 	CCTGCAGGACCGCGCCGGCCTTGGCCGCGATGCCCTGTTGGCAGCGCGCGATGAAGTGCT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cctgcaggaccgcgccggccttggccgcgatgccctgttggcagcgcgcgatgaagtgct
+
+template: 	GGGCAAGGTCAACGGCAATCCGAAGTTCCTCTACGCCATGATGGAAGGTCTGGCCGAGGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gggcaaggtcaacggcaatccgaagttcctctacgccatgatggaaggtctggccgaggc
+
+template: 	GCCGCAGCTGCGCCTGGTGATCGACCGTGAGCAGGCGCGCACGCTGGGAGTCAGCTTCGA
+          	||||||||||||||||||||||||||||||||||||_|||||||||||_|||||||||||
+query:    	gccgcagctgcgcctggtgatcgaccgtgagcaggcccgcacgctgggtgtcagcttcga
+
+template: 	AGCGATCAGCAGCGCGCTGTCCACTGCGTTCGGCTCGTCGGTGATCAACGACTTCGCCAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	agcgatcagcagcgcgctgtccactgcgttcggctcgtcggtgatcaacgacttcgccaa
+
+template: 	CGCCGGCCGCCAGCAGCGCGTGGTGGTACAGGCCGAACAGGCCGAGCGCATGACACCGGA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||_|||||
+query:    	cgccggccgccagcagcgcgtggtggtacaggccgaacaggccgagcgcatgacgccgga
+
+template: 	AAGCGTCCTGCGCCTGCATGTGCCCAACGACAGCGGCAGCCTGGTACCGCTGAGTGCTTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aagcgtcctgcgcctgcatgtgcccaacgacagcggcagcctggtaccgctgagtgcttt
+
+template: 	CGTCACCACGAGCTGGGAAGAAGGCCCGGTGCAGGTCGCGCGTTACAACGGTTACCCGTC
+          	||||||||||||||||||_|||||||||||||||||||||||||||||||||||||||||
+query:    	cgtcaccacgagctgggaggaaggcccggtgcaggtcgcgcgttacaacggttacccgtc
+
+template: 	GATCCGCATTGCCGGTGACGCCGCGCCCGGCGTGAGCACTGGCGAGGCGATGCTCGAACT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gatccgcattgccggtgacgccgcgcccggcgtgagcactggcgaggcgatgctcgaact
+
+template: 	GGAGCGCATCGCTGCCGAGCTGCCCGAAGGTATCGGTTACGAGTGGACCGGGCTGTCGTA
+          	||||||||||||||||||||||||||||||||||||_|||||||||||||||||_|||||
+query:    	ggagcgcatcgctgccgagctgcccgaaggtatcggctacgagtggaccgggctttcgta
+
+template: 	TCAGGAGCGGGTCGCCAGCGGGCAGGCGACGATGCTGTTCGCCCTGGCCATCACCGTGGT
+          	|||||||||||||||||||||_||||||||||||||||||||_|||||||||||||||||
+query:    	tcaggagcgggtcgccagcggccaggcgacgatgctgttcgcgctggccatcaccgtggt
+
+template: 	GTTCCTGCTGCTGGTGGCGCTCTACGAGAGCTGGGCGATCCCGCTGACGGTGATGCTGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gttcctgctgctggtggcgctctacgagagctgggcgatcccgctgacggtgatgctgat
+
+template: 	CGTGCCGGTCGGCGCACTCGGCGCGGTACTGGCGGTGACTGCTATCGGCCTGCCCAACGA
+          	||||||||||||||||||||||||||||||||||||||||||_|||||||||||||||||
+query:    	cgtgccggtcggcgcactcggcgcggtactggcggtgactgccatcggcctgcccaacga
+
+template: 	CGTGTACTTCAAGGTCGGCCTGATCACCGTGATCGGCCTGGCGGCGAAGAACGCCATTCT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cgtgtacttcaaggtcggcctgatcaccgtgatcggcctggcggcgaagaacgccattct
+
+template: 	CATCGTCGAGTTCGCCAAGGACCTGTGGGAAGACGGCTACTCGCTGCGCGATGCTGCTGT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||_|||||
+query:    	catcgtcgagttcgccaaggacctgtgggaagacggctactcgctgcgcgatgccgctgt
+
+template: 	CGAAGCCGCGCGCCTGCGTTTCCGCCCGATCATCATGACCTCCATGGCGTTCATGCTCGG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cgaagccgcgcgcctgcgtttccgcccgatcatcatgacctccatggcgttcatgctcgg
+
+template: 	CGTGGTGCCGCTGGCCATCGCCACTGGCGCCGGCGCTGCGAGCCAGCGCGCACTGGGCAC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cgtggtgccgctggccatcgccactggcgccggcgctgcgagccagcgcgcactgggcac
+
+template: 	CGGGGTGCTGGGCGGGATGCTCAGCGCGACCATGCTCGGGGTGATCTTCGTGCCGATCTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cggggtgctgggcgggatgctcagcgcgaccatgctcggggtgatcttcgtgccgatctt
+
+template: 	CTTCGTCTGGGTGCTGTCGCTGCTGCGCACCAAACCTCAGCAAACCGACAACCATCCCCT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cttcgtctgggtgctgtcgctgctgcgcaccaaacctcagcaaaccgacaaccatcccct
+
+template: 	GCATAAAGCGGAGTAA
+          	||||||||||||||||
+query:    	gcataaagcggagtaa
+
+# TOprJ3_1_LC633285
+template: 	ATGACCTCTCACTTCATGCTCCGTCGCGCTCTGCTGCCCCTGGCCATCGCCGCCCTGGCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgacctctcacttcatgctccgtcgcgctctgctgcccctggccatcgccgccctggcg
+
+template: 	GGGTGTTCGCTGGCCCCGACCTACGAGCGCCCGCAGGCACCGGTCGCGTCGCACTGGCAA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gggtgttcgctggccccgacctacgagcgcccgcaggcaccggtcgcgtcgcactggcaa
+
+template: 	GCCGCCGACGCGGAGGGCGCCCGTGCCCAGGCGCTGGACTGGCAGACCTTCATCGTCGAT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gccgccgacgcggagggcgcccgtgcccaggcgctggactggcagaccttcatcgtcgat
+
+template: 	GCCGACTTGCGCCGCGCGGTGGATACGGCGCTGAGCAACAACCGCAGCCTGCGCCAGGCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gccgacttgcgccgcgcggtggatacggcgctgagcaacaaccgcagcctgcgccaggcg
+
+template: 	CTGCTGGATATCGAAGCTGCGCGTGCCCAGTACCGCATCCAGCGTGCTGATCGCCTGCCT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctgctggatatcgaagctgcgcgtgcccagtaccgcatccagcgtgctgatcgcctgcct
+
+template: 	TCGATCAACGCCAATGCCAGCGGCAACCGCCAGCGCCTGCCTGCCGATCTGTCGCAGACC
+          	|||||||||||||||||||||||||||||||||||||||||||||||||_||||||||||
+query:    	tcgatcaacgccaatgccagcggcaaccgccagcgcctgcctgccgatccgtcgcagacc
+
+template: 	GGGCGCTCGGAAGTGACCAGCAACTATCAGGTCGGCCTCGGCCTCGCGGAGTACGAAGTC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gggcgctcggaagtgaccagcaactatcaggtcggcctcggcctcgcggagtacgaagtc
+
+template: 	GACCTGTTCGGCCGCGTGCGCAACCTCTCCGAGGCCGCGCTGGAGACCTACCTGGCGACC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gacctgttcggccgcgtgcgcaacctctccgaggccgcgctggagacctacctggcgacc
+
+template: 	GAGGAGGCGACCCGTGCCACGCAGATCAGCCTGGTTGCCGAGGTCATCCAGGCCTACCTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gaggaggcgacccgtgccacgcagatcagcctggttgccgaggtcatccaggcctacctg
+
+template: 	ACCCGCGATGGTGCGCTACGCCGCATGGCCCTGGTCGAACAAACCCTGGACAGCCGCATG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	acccgcgatggtgcgctacgccgcatggccctggtcgaacaaaccctggacagccgcatg
+
+template: 	GCCTCGCTGGAGCTGGTCAGCCAGCGCCGTGCAGCGGGGGCCGCCACCGCCCTGGATTAC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcctcgctggagctggtcagccagcgccgtgcagcgggggccgccaccgccctggattac
+
+template: 	CAGGAAGCGGTCGGCCTTGCCGAACAGGCTAGGGCCGAGCGCGAGAGCACCGAACGCCAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	caggaagcggtcggccttgccgaacaggctagggccgagcgcgagagcaccgaacgccag
+
+template: 	TTACGCCAGGCGGACAACGCCCTGGTCCTGTTGCTCGGCACGCCAGATGCCGCTCGCCTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ttacgccaggcggacaacgccctggtcctgttgctcggcacgccagatgccgctcgcctg
+
+template: 	CTGCCCGCGACGCCCCGCGACGACCTGATGGTGCTGCAGGACATCGCCCCCGGCACCAGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctgcccgcgacgccccgcgacgacctgatggtgctgcaggacatcgcccccggcaccagc
+
+template: 	TCGGAACTGATCGAACGGCGCCCGGACATTCTCGCCAGCGAGCACCGCCTCAAGGCGCGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tcggaactgatcgaacggcgcccggacattctcgccagcgagcaccgcctcaaggcgcgc
+
+template: 	AATGCCGATATCGGTGCAGCTCGCGCCGCGTTCTTTCCCCGGATCAGCCTGACCGGTTCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	aatgccgatatcggtgcagctcgcgccgcgttctttccccggatcagcctgaccggttcg
+
+template: 	GTGGGCAGCTCCAGTGCCGAGTTGTCCGGATTGTTCGATGGCGGCTCGCGGGCCTGGAGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gtgggcagctccagtgccgagttgtccggattgttcgatggcggctcgcgggcctggagc
+
+template: 	TTTGCCCCGACGCTGTCGCTGCCGATCTTCGCCGGTGGCCGCAACCGCGCCAACCTGGAC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tttgccccgacgctgtcgctgccgatcttcgccggtggccgcaaccgcgccaacctggac
+
+template: 	CTCGCCGAAGTGCGCCAGGACGCGGCGGTGGCCGACTACGAAGGCACCATCCAGACCGCC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctcgccgaagtgcgccaggacgcggcggtggccgactacgaaggcaccatccagaccgcc
+
+template: 	TTCCGCGAAGTGGCCGATGCCCTGGCCGCCACCGACACCCTGCGCCGCGAGGAGGCTGCC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ttccgcgaagtggccgatgccctggccgccaccgacaccctgcgccgcgaggaggctgcc
+
+template: 	CGCCAGGCTCTGGCCGGTTCCAGCGAGGCTGCGATGGCCCTGGCTAAGGCGCGTTACGAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cgccaggctctggccggttccagcgaggctgcgatggccctggctaaggcgcgttacgag
+
+template: 	GGCGGCGTGGACGACTACCTGCGTTATCTTGACGCCCAGCGCAGCACCTTTAGCAACCAG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggcggcgtggacgactacctgcgttatcttgacgcccagcgcagcacctttagcaaccag
+
+template: 	ACCACACTAATTCAAATCAGCACGGAACGGCAGATTGCGCTGGTTGACCTGTTCAGGTCT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	accacactaattcaaatcagcacggaacggcagattgcgctggttgacctgttcaggtct
+
+template: 	CTGGGCGGTGGCTGGGGCCAAACTGAACCGATGGCCGGGATCGGCGCTGAGTGA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctgggcggtggctggggccaaactgaaccgatggccgggatcggcgctgagtga
+
+# CmlA9_1_JN406319
+template: 	ATGACCACCACACGCCCCGCGTGGGCCTATACGCTGCCGGCAGCCTTGCTGCTTATGGCT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgaccaccacacgccccgcgtgggcctatacgctgccggcagccttgctgcttatggct
+
+template: 	CCCTTCGACATCCTCGCCTCGCTGGCGATGGATATTTATCTTCCAGTCGTTCCGGCGATG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	cccttcgacatcctcgcctcgctggcgatggatatttatcttccagtcgttccggcgatg
+
+template: 	CCGGGCGTCCTGAACACGACTCCATCCATAATCCAACTCACGTTGAGCCTCTACATGGTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ccgggcgtcctgaacacgactccatccataatccaactcacgttgagcctctacatggtg
+
+template: 	ATGCTCGGTGTGGGCCAAGTGATCTTTGGGCCACTCTCCGATCGCGTCGGGCGACGGCCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atgctcggtgtgggccaagtgatctttgggccactctccgatcgcgtcgggcgacggccg
+
+template: 	ATCCTGCTTGTAGGCGCAACGGCTTTCGTTGCTGCGTCTCTGGGAGCGGCTTGTTCTTCA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atcctgcttgtaggcgcaacggctttcgttgctgcgtctctgggagcggcttgttcttca
+
+template: 	ACTGCATTAGCCTTTGTTGCGTTTCGTCTGGTTCAGGCTGTTGGAGCATCGGCCATGCTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	actgcattagcctttgttgcgtttcgtctggttcaggctgttggagcatcggccatgctg
+
+template: 	GTGGCCACCTTCGCGACCGTGCGCGACGTATATGCCAATCGTCCCGAAGGTGCCGTCATC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gtggccaccttcgcgaccgtgcgcgacgtatatgccaatcgtcccgaaggtgccgtcatc
+
+template: 	TACGGCCTTTTCAGTTCGATGCTGGCGTTCGTGCCTGCGCTCGGCCCTATAGCCGGTGCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tacggccttttcagttcgatgctggcgttcgtgcctgcgctcggccctatagccggtgcg
+
+template: 	CTGATCGGCGAGTTTTGGGGATGGCAGGCGATCTTCATCACACTGGCTGCACTGGCTTCG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctgatcggcgagttttggggatggcaggcgatcttcatcacactggctgcactggcttcg
+
+template: 	CTCGCACTCTTAAACGCCAGTTTCAGGTGGCATGAAACCCGACCGTTGGATCAGGCCAGA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ctcgcactcttaaacgccagtttcaggtggcatgaaacccgaccgttggatcaggccaga
+
+template: 	ACGCAACGATCTGTTTTGCCGATCTTCGCGAGTCCGGCCTTTTGGGTTTACACGGTCGGA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	acgcaacgatctgttttgccgatcttcgcgagtccggccttttgggtttacacggtcgga
+
+template: 	TTTAGTGCCGGCATGGGCACATTCTTCGTTTTCTTCTCGACAGCCCCCCGTGTTCTCATA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tttagtgccggcatgggcacattcttcgttttcttctcgacagccccccgtgttctcata
+
+template: 	GGCCAAGCCGGCTATTCCGAGATCGGATTTAGCTTGGCCTTCGCGACTGTCGCGCTGGTC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	ggccaagccggctattccgagatcggatttagcttggccttcgcgactgtcgcgctggtc
+
+template: 	ATGGTCACGACAACCCGCTTCGCAAAGTCCTTCGTTGCCAAATGGGGTATCGCGGGATGC
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	atggtcacgacaacccgcttcgcaaagtccttcgttgccaaatggggtatcgcgggatgc
+
+template: 	GTAGCGCGCGGGATGGCGTTGCTCGTTTCCGGCGCGATCCTGTTGGGGATCGGCCAACTT
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gtagcgcgcgggatggcgttgctcgtttccggcgcgatcctgttggggatcggccaactt
+
+template: 	TTCGGATCGCCGTCATTTTTCAGCTTCATCCTGCCGATGTGGGTTGTCGCGGTCGGCATT
+          	|||||||||||||||||||_||||||||||||||||||||||||||||||||||||||||
+query:    	ttcggatcgccgtcatttt-cagcttcatcctgccgatgtgggttgtcgcggtcggcatt
+
+template: 	GTCTTCACGGTGTCCGTTACCGCCAACGGCGCACTTGCGCAGTTCGACGACATCGCTGGA
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gtcttcacggtgtccgttaccgccaacggcgcacttgcgcagttcgacgacatcgctgga
+
+template: 	TCAGCGGTTGCGTTCTACTTCTGCATCCAAAGCCTGATAGTCAGTATCGTCGGGACATTG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	tcagcggttgcgttctacttctgcatccaaagcctgatagtcagtatcgtcgggacattg
+
+template: 	GCGGTGACGCTGTTAAACGGCGATACAGCGTGGCCCGTGATTTGTTACGCCACGGCAATG
+          	||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	gcggtgacgctgttaaacggcgatacagcgtggcccgtgatttgttacgccacggcaatg
+
+template: 	GCAGTGCTGGTGTCGTTGGGGCTGGCGCTCCTTCGATCCCGTGATGCTGCCACCGAGAAG
+          	_|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query:    	-cagtgctggtgtcgttggggctggcgctccttcgatcccgtgatgctgccaccgagaag
+
+template: 	TCGCCAGTCGTCTAG
+          	|||||||||||||||
+query:    	tcgccagtcgtctag
+

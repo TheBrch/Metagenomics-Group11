@@ -1,0 +1,18 @@
+ >> Checking for Valid Options...
+ >> Running Bracken 
+      >> python src/est_abundance.py -i results/kraken2/SRR35571893_kraken2.report -o results/bracken/SRR35571893_bracken.S.out -k /home/projects/co_23260/data/databases/minikraken2_v2_8GB_201904_UPDATE/database200mers.kmer_distrib -l S -t 10
+PROGRAM START TIME: 12-09-2026 20:48:09
+BRACKEN SUMMARY (Kraken report: results/kraken2/SRR35571893_kraken2.report)
+    >>> Threshold: 10 
+    >>> Number of species in sample: 3696 
+	  >> Number of species with reads > threshold: 2116 
+	  >> Number of species with reads < threshold: 1580 
+    >>> Total reads in sample: 535990
+	  >> Total reads kept at species level (reads > threshold): 168440
+	  >> Total reads discarded (species reads < threshold): 6609
+	  >> Reads distributed: 90537
+	  >> Reads not distributed (eg. no species above threshold): 379
+	  >> Unclassified reads: 270025
+BRACKEN OUTPUT PRODUCED: results/bracken/SRR35571893_bracken.S.out
+PROGRAM END TIME: 12-09-2026 20:48:09
+  Bracken complete.

@@ -1,0 +1,99 @@
+[2026-12-08 06:32:28] INFO: GTDB-Tk v2.1.1
+[2026-12-08 06:32:28] INFO: gtdbtk classify_wf --genome_dir results/drep/dereplicated_genomes/ --out_dir results/gtdbtk --extension fa --cpus 40
+[2026-12-08 06:32:28] INFO: Using GTDB-Tk reference data version r207: /home/databases/gtdbtk/release207_v2
+[2026-12-08 06:32:28] INFO: Identifying markers in 556 genomes with 40 threads.
+[2026-12-08 06:32:28] TASK: Running Prodigal V2.6.3 to identify genes.
+[2026-12-08 06:45:03] INFO: Completed 556 genomes in 12.58 minutes (44.20 genomes/minute).
+[2026-12-08 06:45:04] TASK: Identifying TIGRFAM protein families.
+[2026-12-08 06:46:44] INFO: Completed 556 genomes in 1.67 minutes (333.85 genomes/minute).
+[2026-12-08 06:46:44] TASK: Identifying Pfam protein families.
+[2026-12-08 06:46:50] INFO: Completed 556 genomes in 5.79 seconds (95.96 genomes/second).
+[2026-12-08 06:46:50] INFO: Annotations done using HMMER 3.1b2 (February 2015).
+[2026-12-08 06:46:50] TASK: Summarising identified marker genes.
+[2026-12-08 06:47:06] INFO: Completed 556 genomes in 16.18 seconds (34.37 genomes/second).
+[2026-12-08 06:47:06] INFO: Done.
+[2026-12-08 06:47:06] INFO: Aligning markers in 556 genomes with 40 CPUs.
+[2026-12-08 06:47:06] INFO: Processing 553 genomes identified as bacterial.
+[2026-12-08 06:47:12] INFO: Read concatenated alignment for 62,291 GTDB genomes.
+[2026-12-08 06:47:12] TASK: Generating concatenated alignment for each marker.
+[2026-12-08 06:47:14] INFO: Completed 553 genomes in 0.68 seconds (819.24 genomes/second).
+[2026-12-08 06:47:15] TASK: Aligning 120 identified markers using hmmalign 3.1b2 (February 2015).
+[2026-12-08 06:47:43] INFO: Completed 120 markers in 25.76 seconds (4.66 markers/second).
+[2026-12-08 06:47:43] TASK: Masking columns of bacterial multiple sequence alignment using canonical mask.
+[2026-12-08 06:49:20] INFO: Completed 62,844 sequences in 1.62 minutes (38,839.35 sequences/minute).
+[2026-12-08 06:49:20] INFO: Masked bacterial alignment from 41,084 to 5,036 AAs.
+[2026-12-08 06:49:20] INFO: 1 bacterial user genomes have amino acids in <10.0% of columns in filtered MSA.
+[2026-12-08 06:49:20] INFO: Creating concatenated alignment for 62,843 bacterial GTDB and user genomes.
+[2026-12-08 06:49:38] INFO: Creating concatenated alignment for 552 bacterial user genomes.
+[2026-12-08 06:49:38] INFO: Processing 3 genomes identified as archaeal.
+[2026-12-08 06:49:38] INFO: Read concatenated alignment for 3,412 GTDB genomes.
+[2026-12-08 06:49:38] TASK: Generating concatenated alignment for each marker.
+[2026-12-08 06:49:39] INFO: Completed 3 genomes in 0.02 seconds (158.71 genomes/second).
+[2026-12-08 06:49:40] TASK: Aligning 47 identified markers using hmmalign 3.1b2 (February 2015).
+[2026-12-08 06:49:42] INFO: Completed 47 markers in 0.40 seconds (116.94 markers/second).
+[2026-12-08 06:49:42] TASK: Masking columns of archaeal multiple sequence alignment using canonical mask.
+[2026-12-08 06:49:45] INFO: Completed 3,415 sequences in 3.27 seconds (1,043.62 sequences/second).
+[2026-12-08 06:49:45] INFO: Masked archaeal alignment from 13,540 to 10,153 AAs.
+[2026-12-08 06:49:45] INFO: 0 archaeal user genomes have amino acids in <10.0% of columns in filtered MSA.
+[2026-12-08 06:49:45] INFO: Creating concatenated alignment for 3,415 archaeal GTDB and user genomes.
+[2026-12-08 06:49:47] INFO: Creating concatenated alignment for 3 archaeal user genomes.
+[2026-12-08 06:49:47] INFO: Done.
+[2026-12-08 06:49:48] TASK: Placing 3 archaeal genomes into reference tree with pplacer using 40 CPUs (be patient).
+[2026-12-08 06:49:48] INFO: pplacer version: v1.1.alpha19-0-g807f6f3
+[2026-12-08 06:53:11] INFO: Calculating RED values based on reference tree.
+[2026-12-08 06:53:11] TASK: Traversing tree to determine classification method.
+[2026-12-08 06:53:11] INFO: Completed 3 genomes in 0.00 seconds (14,614.30 genomes/second).
+[2026-12-08 06:53:11] TASK: Calculating average nucleotide identity using FastANI (v1.3).
+[2026-12-08 06:53:11] INFO: Completed 26 comparisons in 0.32 seconds (80.38 comparisons/second).
+[2026-12-08 06:53:11] INFO: 0 genome(s) have been classified using FastANI and pplacer.
+[2026-12-08 06:53:12] TASK: Placing 552 bacterial genomes into backbone reference tree with pplacer using 40 CPUs (be patient).
+[2026-12-08 06:53:12] INFO: pplacer version: v1.1.alpha19-0-g807f6f3
+[2026-12-08 06:56:37] INFO: Calculating RED values based on reference tree.
+[2026-12-08 06:56:38] INFO: 552 out of 552 have an class assignments. Those genomes will be reclassified.
+[2026-12-08 06:56:38] TASK: Placing 121 bacterial genomes into class-level reference tree 4 (1/6) with pplacer using 40 CPUs (be patient).
+[2026-12-08 07:03:14] INFO: Calculating RED values based on reference tree.
+[2026-12-08 07:03:16] TASK: Traversing tree to determine classification method.
+[2026-12-08 07:03:16] INFO: Completed 121 genomes in 0.09 seconds (1,351.84 genomes/second).
+[2026-12-08 07:03:17] TASK: Calculating average nucleotide identity using FastANI (v1.3).
+[2026-12-08 07:04:14] INFO: Completed 1,236 comparisons in 57.05 seconds (21.67 comparisons/second).
+[2026-12-08 07:04:14] INFO: 6 genome(s) have been classified using FastANI and pplacer.
+[2026-12-08 07:04:14] TASK: Placing 120 bacterial genomes into class-level reference tree 3 (2/6) with pplacer using 40 CPUs (be patient).
+[2026-12-08 07:10:15] INFO: Calculating RED values based on reference tree.
+[2026-12-08 07:10:16] TASK: Traversing tree to determine classification method.
+[2026-12-08 07:10:16] INFO: Completed 120 genomes in 0.08 seconds (1,493.42 genomes/second).
+[2026-12-08 07:10:17] TASK: Calculating average nucleotide identity using FastANI (v1.3).
+[2026-12-08 07:11:29] INFO: Completed 3,302 comparisons in 1.19 minutes (2,766.74 comparisons/minute).
+[2026-12-08 07:11:29] INFO: 21 genome(s) have been classified using FastANI and pplacer.
+[2026-12-08 07:11:29] TASK: Placing 113 bacterial genomes into class-level reference tree 1 (3/6) with pplacer using 40 CPUs (be patient).
+[2026-12-08 07:17:22] INFO: Calculating RED values based on reference tree.
+[2026-12-08 07:17:23] TASK: Traversing tree to determine classification method.
+[2026-12-08 07:17:24] INFO: Completed 113 genomes in 0.12 seconds (939.82 genomes/second).
+[2026-12-08 07:17:25] TASK: Calculating average nucleotide identity using FastANI (v1.3).
+[2026-12-08 07:18:46] INFO: Completed 2,718 comparisons in 1.35 minutes (2,014.12 comparisons/minute).
+[2026-12-08 07:18:46] INFO: 26 genome(s) have been classified using FastANI and pplacer.
+[2026-12-08 07:18:46] TASK: Placing 99 bacterial genomes into class-level reference tree 6 (4/6) with pplacer using 40 CPUs (be patient).
+[2026-12-08 07:24:44] INFO: Calculating RED values based on reference tree.
+[2026-12-08 07:24:45] TASK: Traversing tree to determine classification method.
+[2026-12-08 07:24:45] INFO: Completed 99 genomes in 0.01 seconds (8,633.84 genomes/second).
+[2026-12-08 07:24:46] TASK: Calculating average nucleotide identity using FastANI (v1.3).
+[2026-12-08 07:24:57] INFO: Completed 648 comparisons in 11.24 seconds (57.66 comparisons/second).
+[2026-12-08 07:24:57] INFO: 6 genome(s) have been classified using FastANI and pplacer.
+[2026-12-08 07:24:57] TASK: Placing 83 bacterial genomes into class-level reference tree 7 (5/6) with pplacer using 40 CPUs (be patient).
+[2026-12-08 07:28:25] INFO: Calculating RED values based on reference tree.
+[2026-12-08 07:28:26] TASK: Traversing tree to determine classification method.
+[2026-12-08 07:28:26] INFO: Completed 83 genomes in 0.00 seconds (21,724.01 genomes/second).
+[2026-12-08 07:28:26] TASK: Calculating average nucleotide identity using FastANI (v1.3).
+[2026-12-08 07:28:41] INFO: Completed 498 comparisons in 14.84 seconds (33.57 comparisons/second).
+[2026-12-08 07:28:41] INFO: 8 genome(s) have been classified using FastANI and pplacer.
+[2026-12-08 07:28:41] TASK: Placing 16 bacterial genomes into class-level reference tree 5 (6/6) with pplacer using 40 CPUs (be patient).
+[2026-12-08 07:33:08] INFO: Calculating RED values based on reference tree.
+[2026-12-08 07:33:09] TASK: Traversing tree to determine classification method.
+[2026-12-08 07:33:09] INFO: Completed 16 genomes in 0.00 seconds (10,866.07 genomes/second).
+[2026-12-08 07:33:10] TASK: Calculating average nucleotide identity using FastANI (v1.3).
+[2026-12-08 07:33:19] INFO: Completed 286 comparisons in 9.16 seconds (31.21 comparisons/second).
+[2026-12-08 07:33:20] INFO: 3 genome(s) have been classified using FastANI and pplacer.
+[2026-12-08 07:33:20] INFO: Note that Tk classification mode is insufficient for publication of new taxonomic designations. New designations should be based on one or more de novo trees, an example of which can be produced by Tk in de novo mode.
+[2026-12-08 07:33:20] INFO: Done.
+[2026-12-08 07:33:20] INFO: Removing intermediate files.
+[2026-12-08 07:33:31] INFO: Intermediate files removed.
+[2026-12-08 07:33:31] INFO: Done.

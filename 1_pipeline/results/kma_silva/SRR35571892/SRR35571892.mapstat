@@ -1,0 +1,424 @@
+## method	KMA
+## version	1.6.17
+## database	Silva_20200116
+## fragmentCount	512716
+## bpTotal	3365820019
+## date	2026-12-07
+## command	/home/people/berluk/bin/kma -i "results/fastplong/SRR35571892.fastplong.trim.fastq.gz" -t_db /home/projects/co_23260/data/databases/kma_silva_v138/Silva_20200116 -o "results/kma_silva/SRR35571892/SRR35571892" -ef -reassign -ont -t 12 -mem_mode 
+# refSequence	readCount	fragmentCount	mapScoreSum	refCoveredPositions	refConsensusSum	bpTotal	depthVariance	nucHighDepthVariance	depthMax	snpSum	insertSum	deletionSum	readCountAln	fragmentCountAln
+LC150051.1.1727 Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Ecdysozoa;Tardigrada;Eutardigrada;Parachela;uncultured eukaryote	2	2	3251	1727	1727	3385	0.038357	0	2	0	0	0	2	2
+X72724.1.1500 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Comamonadaceae;Ideonella;Ideonella dechloratans	1	1	1382	1506	1468	1506	0.000016	0	1	29	9	3	1	1
+EU421151.1.1202 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Aquaspirillaceae;Laribacter;Laribacter hongkongensis	1	1	1198	1201	1199	1201	0.000831	0	1	2	0	1	1	1
+AJ784892.1.1509 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;Saprospiraceae;Haliscomenobacter;Haliscomenobacter hydrossis	2	2	2907	1509	1496	3018	0.000000	0	2	36	4	1	2	2
+X86447.1.1303 Bacteria;Chloroflexi;Chloroflexia;Chloroflexales;Herpetosiphonaceae;Herpetosiphon;Herpetosiphon sp.	3	3	1204	1304	1275	1304	0.000001	0	1	23	6	5	1	1
+AJ575430.1.1475 Bacteria;Bacteroidota;Bacteroidia;Flavobacteriales;Weeksellaceae;Cloacibacterium;Cloacibacterium normanense	1	1	1439	1475	1461	1475	0.000000	0	1	14	0	0	1	1
+EU273445.1.1392 Eukaryota;Amorphea;Amoebozoa;Tubulinea;Arcellinida;Arcellina;Arcella;Arcella hemisphaerica	18	18	19184	1394	1369	20017	0.290205	0	15	240	43	18	15	15
+FJ447562.1.1212 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Comamonadaceae;Acidovorax;Acidovorax citrulli	19	19	17082	1214	1192	18210	0.000613	0	15	323	44	32	15	15
+AM084022.1.1313 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Comamonadaceae;uncultured;Acidovorax sp. R-25212	13	13	16823	1312	1307	17056	0.128615	0	13	53	11	27	13	13
+FP929140.1090464.1091986 Bacteria;Proteobacteria;Gammaproteobacteria;Oceanospirillales;Halomonadaceae;HdN1;gamma proteobacterium HdN1	1	1	1319	1524	1463	1524	0.000000	0	1	50	11	10	1	1
+AY183888.1.1959 Eukaryota;Amorphea;Amoebozoa;Discosea;Flabellinia;Vannellida;Vannella;Vannella miroides	1	1	1429	1958	1800	1958	0.000510	0	1	137	21	22	1	1
+AB286410.1.1448 Bacteria;Patescibacteria;Saccharimonadia;Saccharimonadales;uncultured bacterium	2	2	2783	1454	1439	2880	0.002640	0	2	13	15	5	2	2
+FJ769468.1.1509 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Comamonadaceae;Ottowia;uncultured bacterium	1	1	1403	1516	1478	1516	0.000022	0	1	31	7	0	1	1
+FJ769514.1.1471 Bacteria;Actinobacteriota;Acidimicrobiia;Microtrichales;Microtrichaceae;uncultured;uncultured bacterium	1	1	1383	1509	1467	1509	0.000667	0	1	3	39	1	1	1
+KP719198.1.1419 Eukaryota;Amorphea;Amoebozoa;Discosea;Flabellinia;Vannellida;Vannella;Vannella simplex	6	6	3533	1420	1402	3872	0.193476	0	3	96	13	12	3	3
+FJ769434.1.1471 Bacteria;Actinobacteriota;Actinobacteria;PeM15;uncultured bacterium	2	2	1400	1511	1470	1511	0.000739	0	1	1	40	0	1	1
+FJ358428.1.1205 Eukaryota;Archaeplastida;Chloroplastida;Chlorophyta;Trebouxiophyceae;Prototheca zopfii var. portoricensis	1	1	1211	1205	1205	1205	0.000000	0	1	0	0	0	1	1
+AB476245.1.1396 Bacteria;Patescibacteria;Saccharimonadia;Saccharimonadales;uncultured bacterium	2	2	2422	1380	1335	2760	0.045320	0	2	86	4	36	2	2
+MG450546.1.1523 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Rhodocyclaceae;Uliginosibacterium;Uliginosibacterium sp.	2	2	2734	1514	1481	3028	0.023498	0	2	54	28	32	2	2
+LK392887.1.1369 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;uncultured;uncultured bacterium	4	4	4061	1372	1365	4116	0.000043	0	3	10	10	1	3	3
+LK392811.1.1396 Bacteria;Proteobacteria;Gammaproteobacteria;Pseudomonadales;Moraxellaceae;Alkanindiges;uncultured bacterium	1	1	1373	1393	1390	1393	0.002144	0	1	0	2	5	1	1
+AB246767.1.1228 Bacteria;Myxococcota;Polyangia;Nannocystales;Nannocystaceae;Enhygromyxa;myxobacterium AT1-02	1	1	987	1195	1127	1195	0.026151	0	1	63	4	2	1	1
+FJ793177.1.1486 Bacteria;Bacteroidota;Bacteroidia;Sphingobacteriales;env.OPS 17;uncultured bacterium	1	1	1388	1484	1454	1484	0.001344	0	1	26	3	5	1	1
+CU926014.1.1309 Bacteria;Proteobacteria;Alphaproteobacteria;Sphingomonadales;Sphingomonadaceae;Sphingobium;uncultured bacterium	1	1	1380	1309	1309	1309	0.000000	0	1	0	0	0	1	1
+KY114789.1.1320 Bacteria;Bacteroidota;Bacteroidia;Cytophagales;Spirosomaceae;Runella;Runella slithyformis	1	1	1261	1318	1299	1318	0.001513	0	1	19	0	2	1	1
+KF441650.1.1527 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Comamonadaceae;Curvibacter;Curvibacter sp. 7A-622	8	8	6484	1527	1491	7191	0.206221	0	5	190	18	29	5	5
+KF441638.1.1495 Bacteria;Bacteroidota;Bacteroidia;Flavobacteriales;Flavobacteriaceae;Flavobacterium;Flavobacterium sp. 7A-207	1	1	1447	1495	1477	1495	0.000000	0	1	18	0	0	1	1
+KU869709.1.1730 Eukaryota;SAR;Alveolata;Ciliophora;Intramacronucleata;Conthreep;Oligohymenophorea;Peritrichia;Telotrochidium;Epistylis wuhanensis	5	5	2870	1719	1701	3057	0.191400	0	2	52	6	14	2	2
+FJ828507.1.1370 Bacteria;Planctomycetota;OM190;bacterium enrichment culture clone KIST-JJY168	1	1	1356	1353	1352	1353	0.012255	0	1	1	0	0	1	1
+JX458412.1.1525 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Comamonadaceae;uncultured;Ideonella sp. BM1.09-78	2	2	1384	1524	1479	1524	0.000655	0	1	42	2	3	1	1
+KY324910.1.1279 Bacteria;Proteobacteria;Gammaproteobacteria;Pseudomonadales;Pseudomonadaceae;Pseudomonas;Pseudomonas veronii	1	1	941	1278	1166	1278	0.000781	0	1	111	1	2	1	1
+AP012547.3257199.3258739 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Rhodocyclaceae;Sulfuritalea;Sulfuritalea hydrogenivorans sk43H	3	3	1408	1539	1498	1539	0.001296	0	1	39	2	4	1	1
+AB630783.1.1466 Bacteria;Dependentiae;Babeliae;Babeliales;Vermiphilaceae;uncultured bacterium	1	1	1221	1290	1265	1290	0.105641	0	1	25	0	0	1	1
+KC189647.1.1445 Bacteria;Proteobacteria;Alphaproteobacteria;Micavibrionales;uncultured;uncultured bacterium	1	1	1335	1449	1411	1449	0.000008	0	1	32	5	1	1	1
+MH311779.1.1439 Bacteria;Actinobacteriota;Actinobacteria;Actinomycetales;Actinomycetaceae;uncultured;Actinomycetaceae bacterium sk1b4	1	1	1326	1434	1403	1434	0.003463	0	1	29	2	7	1	1
+HQ114029.1.1475 Bacteria;Myxococcota;Polyangia;mle1-27;uncultured bacterium	5	5	5665	1475	1463	5900	0.000000	0	4	76	5	4	4	4
+KC238411.1.1442 Bacteria;Planctomycetota;Phycisphaerae;Phycisphaerales;Phycisphaeraceae;SM1A02;uncultured bacterium	2	2	2559	1442	1412	2751	0.083726	0	2	58	6	3	2	2
+MH444948.1.1492 Bacteria;Elusimicrobiota;Elusimicrobia;MVP-88;uncultured bacterium	1	1	1462	1496	1484	1496	0.000007	0	1	8	4	0	1	1
+KC189701.1.1513 Bacteria;Myxococcota;Polyangia;Haliangiales;Haliangiaceae;Haliangium;uncultured bacterium	5	5	4530	1513	1510	4539	0.000000	0	3	9	0	0	3	3
+KJ782915.1.1429 Bacteria;Patescibacteria;Parcubacteria;uncultured bacterium	1	1	1260	1428	1371	1428	0.000699	0	1	56	0	1	1	1
+KC189757.1.1452 Bacteria;Patescibacteria;Gracilibacteria;Absconditabacteriales (SR1);uncultured bacterium	1	1	1424	1452	1442	1452	0.000000	0	1	9	1	1	1	1
+KC255328.1.1461 Bacteria;Chloroflexi;Anaerolineae;Anaerolineales;Anaerolineaceae;uncultured;uncultured bacterium	1	1	1352	1466	1427	1466	0.000012	0	1	32	7	2	1	1
+MH445079.1.1301 Bacteria;Proteobacteria;Gammaproteobacteria;uncultured bacterium	1	1	919	1103	1041	1103	0.129029	0	1	61	1	1	1	1
+KJ782955.1.1522 Bacteria;Planctomycetota;OM190;uncultured bacterium	1	1	1304	1523	1453	1523	0.000000	0	1	62	8	7	1	1
+KC295710.1.1399 Bacteria;Patescibacteria;Saccharimonadia;Saccharimonadales;uncultured bacterium	2	2	2450	1399	1339	2798	0.000000	0	2	120	0	0	2	2
+LN570751.1.1317 Bacteria;Patescibacteria;Saccharimonadia;Saccharimonadales;uncultured bacterium	2	2	2323	1290	1264	2580	0.080323	0	2	53	6	55	2	2
+KJ808060.1.1495 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Hydrogenophilaceae;uncultured;uncultured bacterium	2	2	1453	1487	1483	1487	0.005323	0	1	3	1	9	1	1
+KJ807881.1.1474 Bacteria;Chloroflexi;Anaerolineae;Anaerolineales;Anaerolineaceae;uncultured;uncultured bacterium	3	3	2785	1474	1461	2948	0.000000	0	2	30	15	11	2	2
+AB753980.1.1466 Bacteria;Bdellovibrionota;Oligoflexia;0319-6G20;uncultured bacterium	1	1	1157	1466	1365	1466	0.000000	0	1	98	3	3	1	1
+KX025141.1.1422 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Nitrosomonadaceae;Ellin6067;Pandoraea sp.	2	2	2798	1422	1413	2844	0.000000	0	2	18	0	1	2	2
+KJ782922.1.1526 Bacteria;Patescibacteria;Saccharimonadia;Saccharimonadales;uncultured bacterium	1	1	979	1146	1095	1146	0.187008	0	1	34	17	1	1	1
+KJ808495.1.1488 Bacteria;Bacteroidota;Bacteroidia;Flavobacteriales;NS9 marine group;uncultured bacterium	3	3	4423	1488	1488	4464	0.000000	0	3	1	8	8	3	3
+FJ947136.1.1485 Bacteria;Bacteroidota;Bacteroidia;Flavobacteriales;NS9 marine group;uncultured sludge bacterium	2	2	2828	1485	1463	2970	0.000000	0	2	44	6	2	2	2
+KJ783076.1.1439 Bacteria;Patescibacteria;Gracilibacteria;Absconditabacteriales (SR1);uncultured bacterium	1	1	1320	1435	1400	1435	0.002772	0	1	34	1	5	1	1
+KJ782798.1.1463 Bacteria;Bdellovibrionota;Bdellovibrionia;Bdellovibrionales;Bdellovibrionaceae;Bdellovibrio;uncultured bacterium	1	1	1166	1463	1362	1463	0.000000	0	1	101	0	0	1	1
+KJ807893.1.1502 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Nitrosomonadaceae;Nitrosomonas;uncultured bacterium	1	1	1484	1502	1494	1502	0.000000	0	1	8	0	0	1	1
+GQ994740.1.1448 Bacteria;Planctomycetota;Planctomycetes;Pirellulales;Pirellulaceae;Pir4 lineage;uncultured organism	1	1	1276	1297	1291	1297	0.093407	0	1	6	0	3	1	1
+KM016321.1.1389 Bacteria;Patescibacteria;Parcubacteria;uncultured bacterium	1	1	1147	1390	1312	1390	0.000001	0	1	73	5	4	1	1
+KJ807883.1.1438 Bacteria;Patescibacteria;Saccharimonadia;Saccharimonadales;uncultured bacterium	1	1	1435	1439	1436	1439	0.000000	0	1	2	1	0	1	1
+KM105790.1.1401 Bacteria;Patescibacteria;Parcubacteria;uncultured bacterium	1	1	1123	1287	1244	1287	0.074749	0	1	40	3	14	1	1
+EF516801.1.1473 Bacteria;Bdellovibrionota;Bdellovibrionia;Bdellovibrionales;Bdellovibrionaceae;Bdellovibrio;uncultured bacterium	2	2	2169	1473	1349	2946	0.000000	0	2	242	8	12	2	2
+KX161735.1.1535 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Comamonadaceae;Tibeticola;Tibeticola sediminis	4	4	2669	1530	1490	3060	0.012987	0	2	78	31	33	2	2
+AB930759.1.1447 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;uncultured;uncultured bacterium	10	10	8311	1447	1425	8682	0.000000	0	6	132	1	2	6	6
+X84565.1.1398 Bacteria;Chloroflexi;Chloroflexia;Chloroflexales;Roseiflexaceae;Kouleothrix;uncultured bacterium	1	1	1353	1401	1384	1401	0.000005	0	1	14	3	0	1	1
+EF527105.1.1759 Eukaryota;SAR;Alveolata;Ciliophora;Intramacronucleata;Conthreep;Prostomatea;Prorodon;uncultured marine eukaryote	5	5	2757	1759	1718	2998	0.208230	0	2	69	11	4	2	2
+AF479766.1.2092 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Rhodocyclaceae;Dechloromonas;Dechloromonas sp. HZ	19	19	5994	2120	1995	8097	0.144776	0	4	455	240	86	4	4
+JQ238984.1.1502 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Nitrosomonadaceae;oc32;uncultured bacterium	1	1	1492	1501	1497	1501	0.000665	0	1	4	0	1	1	1
+EF565162.1.1533 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Rhodocyclaceae;Candidatus Accumulibacter;uncultured bacterium	21	21	25514	1533	1503	27429	0.191286	0	18	451	120	115	18	18
+EF565150.1.1234 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Rhodocyclaceae;Candidatus Accumulibacter;uncultured bacterium	12	12	12797	1234	1209	13326	0.160583	0	11	186	5	6	11	11
+HE650062.1.1230 Bacteria;Acidobacteriota;Blastocatellia;11-24;uncultured bacterium	2	2	1836	1230	1222	2460	0.000000	0	2	167	36	26	2	2
+JQ427985.1.1419 Bacteria;Proteobacteria;Alphaproteobacteria;Caulobacterales;Hyphomonadaceae;SWB02;uncultured bacterium	1	1	1273	1419	1371	1419	0.000000	0	1	46	2	2	1	1
+EF565151.1.1531 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Rhodocyclaceae;Candidatus Accumulibacter;uncultured bacterium	5	5	1360	1533	1474	1533	0.000002	0	1	57	2	0	1	1
+EF632941.1.1532 Bacteria;Proteobacteria;Gammaproteobacteria;Steroidobacterales;Steroidobacteraceae;uncultured;uncultured bacterium	3	3	2748	1530	1485	3060	0.005215	0	2	92	4	9	2	2
+HQ385592.1.1334 Bacteria;Chloroflexi;Chloroflexia;Chloroflexales;Roseiflexaceae;Kouleothrix;uncultured bacterium	1	1	1285	1334	1317	1334	0.000000	0	1	16	1	1	1	1
+EF565154.1.1531 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Rhodocyclaceae;Candidatus Accumulibacter;uncultured bacterium	1	1	1427	1530	1496	1530	0.000653	0	1	33	1	2	1	1
+CU926843.2.1322 Bacteria;Planctomycetota;Planctomycetes;Planctomycetales;Rubinisphaeraceae;SH-PL14;uncultured bacterium	2	2	2965	1321	1321	2642	0.000000	0	2	0	7	0	2	2
+KC554647.1.1516 Bacteria;Actinobacteriota;Acidimicrobiia;Microtrichales;Microtrichaceae;uncultured;uncultured bacterium	2	2	2582	1517	1502	2734	0.156611	0	2	36	7	9	2	2
+HE646334.1.1461 Bacteria;Planctomycetota;Planctomycetes;Planctomycetales;uncultured;uncultured bacterium	3	3	4492	1461	1461	4383	0.000000	0	3	20	0	2	3	3
+KC551571.1.1456 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Sutterellaceae;AAP99;uncultured bacterium	1	1	1465	1456	1456	1456	0.000000	0	1	0	0	0	1	1
+KP686931.1.1483 Bacteria;Patescibacteria;Parcubacteria;Candidatus Nomurabacteria;uncultured bacterium	1	1	1409	1481	1469	1481	0.001347	0	1	3	9	11	1	1
+EF590023.1.1362 Bacteria;Chloroflexi;Anaerolineae;Anaerolineales;Anaerolineaceae;UTCFX1;uncultured bacterium	1	1	1268	1367	1335	1367	0.000013	0	1	26	6	1	1	1
+AF314430.1.1347 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;Chitinophagaceae;Terrimonas;uncultured bacterium PHOS-HE31	1	1	1277	1345	1325	1345	0.001483	0	1	18	2	4	1	1
+EF632901.1.1488 Bacteria;Proteobacteria;Alphaproteobacteria;uncultured;uncultured bacterium	3	3	4382	1487	1478	4461	0.006044	0	3	27	1	4	3	3
+LN870837.1.1332 Bacteria;Patescibacteria;Parcubacteria;Candidatus Kaiserbacteria;uncultured bacterium	4	4	3459	1331	1274	3963	0.028665	0	3	170	1	3	3	3
+KC551742.1.1471 Bacteria;Bacteroidota;Bacteroidia;Cytophagales;Microscillaceae;uncultured;uncultured bacterium	1	1	1278	1470	1406	1470	0.000679	0	1	63	1	2	1	1
+KC551646.1.1432 Bacteria;Patescibacteria;Saccharimonadia;Saccharimonadales;uncultured bacterium	1	1	1307	1431	1390	1431	0.000698	0	1	39	2	3	1	1
+FN429810.1.1214 Bacteria;Desulfobacterota;Syntrophia;Syntrophales;Syntrophaceae;Syntrophus;uncultured delta proteobacterium	2	2	584	1195	1012	1195	0.015406	0	1	167	15	34	1	1
+HE650011.1.1382 Bacteria;Planctomycetota;OM190;uncultured bacterium	1	1	1224	1371	1335	1371	0.007896	0	1	33	3	14	1	1
+CP002959.2844748.2846253 Bacteria;Spirochaetota;Leptospirae;Leptospirales;Leptospiraceae;Turneriella;Turneriella parva DSM 21527	8	8	5120	1506	1501	5674	0.178392	0	4	157	13	18	4	4
+JF951740.1.1502 Bacteria;Proteobacteria;Gammaproteobacteria;Xanthomonadales;Xanthomonadaceae;Pseudoxanthomonas;bromate-reducing bacterium B9	1	1	1510	1502	1502	1502	0.000000	0	1	0	0	0	1	1
+KC620742.1.1530 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Comamonadaceae;Xylophilus;uncultured bacterium	1	1	1412	1526	1490	1526	0.002608	0	1	35	0	4	1	1
+AF280857.1.1545 Bacteria;Myxococcota;Polyangia;mle1-27;uncultured bacterium mle1-27	4	4	2892	1545	1512	3090	0.000000	0	2	70	0	0	2	2
+KC683244.1.1500 Bacteria;Chloroflexi;Anaerolineae;Caldilineales;Caldilineaceae;uncultured;uncultured bacterium	3	3	2328	1496	1457	2579	0.207226	0	2	72	7	8	2	2
+KC608868.1.1503 Bacteria;Verrucomicrobiota;Chlamydiae;Chlamydiales;Simkaniaceae;uncultured;uncultured Simkaniaceae bacterium	1	1	1412	1502	1471	1502	0.000665	0	1	31	0	1	1	1
+JQ428045.1.1507 Bacteria;Myxococcota;Polyangia;Polyangiales;Phaselicystidaceae;Phaselicystis;uncultured bacterium	1	1	1360	1509	1458	1509	0.000002	0	1	49	2	0	1	1
+JQ427611.1.1493 Bacteria;Proteobacteria;Gammaproteobacteria;Xanthomonadales;Rhodanobacteraceae;uncultured;uncultured bacterium	1	1	1360	1493	1452	1493	0.000000	0	1	37	4	4	1	1
+KC683035.1.1496 Bacteria;Chloroflexi;Anaerolineae;Caldilineales;Caldilineaceae;uncultured;uncultured bacterium	1	1	1483	1498	1493	1498	0.000002	0	1	2	3	1	1	1
+KC683206.1.1530 Bacteria;Proteobacteria;Gammaproteobacteria;Steroidobacterales;Steroidobacteraceae;uncultured;uncultured bacterium	1	1	1395	1532	1485	1532	0.000002	0	1	44	2	0	1	1
+KM203494.1.1200 Bacteria;Proteobacteria;Alphaproteobacteria;Rickettsiales;Rickettsiaceae;Candidatus Megaira;uncultured bacterium	1	1	1136	1187	1181	1187	0.010716	0	1	6	0	13	1	1
+HQ330611.1.1375 Bacteria;SAR324 clade(Marine group B);uncultured bacterium	2	2	1976	1377	1326	2754	0.000008	0	2	228	14	20	2	2
+AF502205.1.1441 Bacteria;Bacteroidota;Bacteroidia;Flavobacteriales;Flavobacteriaceae;Flavobacterium;uncultured bacterium	2	2	2461	1438	1436	2494	0.200922	0	2	9	0	6	2	2
+KC540963.1.1508 Bacteria;Chloroflexi;Anaerolineae;Anaerolineales;Anaerolineaceae;uncultured;uncultured bacterium	5	5	6660	1508	1478	7232	0.162528	0	5	163	11	20	5	5
+HM007546.1.1529 Bacteria;Myxococcota;Polyangia;Haliangiales;Haliangiaceae;Haliangium;uncultured bacterium	10	10	14006	1529	1498	15021	0.144980	0	10	320	16	19	10	10
+AF507706.1.1436 Bacteria;Patescibacteria;Parcubacteria;Candidatus Moranbacteria;uncultured soil bacterium	1	1	1128	1471	1348	1471	0.000594	0	1	85	38	3	1	1
+KP717515.1.1485 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;uncultured;uncultured bacterium	1	1	1482	1485	1482	1485	0.000000	0	1	3	0	0	1	1
+KC554662.1.1514 Bacteria;Actinobacteriota;Actinobacteria;Propionibacteriales;Nocardioidaceae;Nocardioides;uncultured bacterium	1	1	1337	1510	1458	1510	0.002635	0	1	48	4	8	1	1
+AF445650.1.1448 Bacteria;SAR324 clade(Marine group B);uncultured bacterium	1	1	1147	1447	1350	1447	0.000690	0	1	94	3	4	1	1
+KC541190.1.1526 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Rhodocyclaceae;Methyloversatilis;uncultured bacterium	2	2	2877	1528	1508	3056	0.000007	0	2	37	8	14	2	2
+EU104238.1.1470 Bacteria;Proteobacteria;Gammaproteobacteria;Xanthomonadales;Xanthomonadaceae;Thermomonas;uncultured bacterium	1	1	1513	1470	1470	1470	0.000000	0	1	0	0	0	1	1
+KC551654.1.1477 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;37-13;uncultured bacterium	5	5	5807	1477	1474	5908	0.000000	0	4	19	14	8	4	4
+HQ343221.1.1496 Bacteria;Patescibacteria;Saccharimonadia;Saccharimonadales;uncultured bacterium	1	1	1222	1500	1415	1500	0.000007	0	1	63	22	18	1	1
+JQ426388.1.1476 Bacteria;Acidobacteriota;Blastocatellia;11-24;uncultured bacterium	1	1	1403	1477	1452	1477	0.000000	0	1	23	2	1	1	1
+AM268369.1.1303 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Rhodocyclaceae;uncultured;uncultured Rhodocyclaceae bacterium	1	1	1210	1303	1270	1303	0.000000	0	1	33	0	0	1	1
+CU926337.1.1285 Bacteria;Proteobacteria;Alphaproteobacteria;Rhodobacterales;Rhodobacteraceae;Defluviimonas;uncultured bacterium	1	1	1367	1285	1285	1285	0.000000	0	1	0	0	0	1	1
+FQ660019.1.1383 Bacteria;Patescibacteria;Parcubacteria;Candidatus Campbellbacteria;uncultured soil bacterium	3	3	1928	1388	1255	2776	0.000052	0	2	224	42	33	2	2
+KM210538.1.1445 Bacteria;Proteobacteria;Alphaproteobacteria;Micavibrionales;uncultured;bacterium enrichment culture clone SRAO_28	1	1	1247	1445	1379	1445	0.000000	0	1	64	2	2	1	1
+AY212731.1.1519 Bacteria;Proteobacteria;Gammaproteobacteria;Cellvibrionales;Cellvibrionaceae;uncultured;uncultured bacterium	2	2	2872	1519	1494	3038	0.000000	0	2	50	4	4	2	2
+EU177725.1.1318 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;Saprospiraceae;uncultured;uncultured Saprospiraceae bacterium	1	1	1280	1323	1309	1323	0.000014	0	1	7	7	2	1	1
+LNFR01000025.7461.8980 Bacteria;Bacteroidota;Bacteroidia;Cytophagales;Microscillaceae;OLB12;Bacteroidetes bacterium OLB12	15	15	17999	1520	1488	19327	0.311613	0	13	420	26	18	13	13
+AM490748.1.1504 Bacteria;Myxococcota;Polyangia;mle1-27;uncultured bacterium	1	1	1449	1511	1492	1511	0.000022	0	1	9	9	2	1	1
+AY661974.1.1485 Bacteria;Verrucomicrobiota;Verrucomicrobiae;Opitutales;Opitutaceae;Opitutus;uncultured bacterium	1	1	1355	1485	1443	1485	0.000000	0	1	37	5	5	1	1
+EU104062.1.1467 Bacteria;Proteobacteria;Gammaproteobacteria;Gammaproteobacteria Incertae Sedis;Unknown Family;Acidibacter;uncultured bacterium	2	2	1403	1463	1453	1463	0.002719	0	1	4	6	10	1	1
+EU177692.1.1302 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;37-13;uncultured Saprospiraceae bacterium	1	1	1272	1314	1298	1314	0.000085	0	1	4	12	0	1	1
+JQ624264.1.1490 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;Saprospiraceae;uncultured;uncultured Bacteroidetes bacterium	2	2	1470	1489	1482	1489	0.000671	0	1	5	1	2	1	1
+EU177718.1.1302 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;Saprospiraceae;uncultured;uncultured Saprospiraceae bacterium	2	2	977	991	985	991	0.181808	0	1	0	6	0	1	1
+JN038877.1.1496 Bacteria;Patescibacteria;Parcubacteria;Candidatus Nomurabacteria;uncultured bacterium	3	3	1667	1560	1336	3120	0.007321	0	2	322	220	13	2	2
+CU466912.2.1353 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Burkholderiaceae;Lautropia;uncultured beta proteobacterium	1	1	967	973	969	973	0.201743	0	1	4	0	0	1	1
+AY328729.1.1425 Bacteria;Cyanobacteria;Vampirivibrionia;Obscuribacterales;Obscuribacteraceae;Candidatus Obscuribacter;uncultured bacterium	1	1	1359	1425	1401	1425	0.000000	0	1	24	0	0	1	1
+EU244016.1.1487 Bacteria;Bacteroidota;Bacteroidia;Sphingobacteriales;env.OPS 17;uncultured bacterium	2	2	2706	1480	1445	2960	0.018741	0	2	66	8	22	2	2
+CU926910.1.1389 Bacteria;Patescibacteria;Saccharimonadia;Saccharimonadales;LWQ8;uncultured bacterium	2	2	2325	1396	1325	2792	0.000102	0	2	128	27	4	2	2
+JF800692.1.1221 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Rhodocyclaceae;Sulfuritalea;uncultured bacterium	7	7	5928	1216	1179	6804	1.134181	0	6	240	10	68	6	6
+JF922438.1.1447 Bacteria;Planctomycetota;Phycisphaerae;Phycisphaerales;Phycisphaeraceae;SM1A02;uncultured bacterium	1	1	1290	1449	1396	1449	0.000002	0	1	50	3	1	1	1
+FOUK01000012.1018.2280 Bacteria;Actinobacteriota;Actinobacteria;Propionibacteriales;Nocardioidaceae;Nocardioides;Nocardioides simplex	1	1	1021	1267	1187	1267	0.000010	0	1	68	12	8	1	1
+EU192981.1.1455 Bacteria;Acidobacteriota;Acidobacteriae;Elev-16S-1166;uncultured Acidobacteriales bacterium	1	1	1236	1451	1386	1451	0.002742	0	1	61	4	8	1	1
+JF800688.1.1228 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Comamonadaceae;Extensimonas;uncultured bacterium	24	24	14216	1228	1199	16298	1.487912	0	14	580	86	64	14	14
+AY945924.1.1497 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Hydrogenophilaceae;uncultured;uncultured bacterium	1	1	1388	1497	1460	1497	0.000000	0	1	34	2	2	1	1
+EU177730.1.1305 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;Saprospiraceae;uncultured;uncultured Saprospiraceae bacterium	2	2	1036	1319	1230	1319	0.000115	0	1	66	23	9	1	1
+GU454934.1.1494 Bacteria;Verrucomicrobiota;Verrucomicrobiae;Verrucomicrobiales;uncultured bacterium	1	1	1479	1494	1487	1494	0.000000	0	1	7	0	0	1	1
+KR110064.1.1513 Bacteria;Myxococcota;Polyangia;Polyangiales;Sandaracinaceae;uncultured;uncultured bacterium	1	1	1369	1514	1464	1514	0.000000	0	1	49	1	0	1	1
+DQ295908.1.1551 Bacteria;Myxococcota;Polyangia;Polyangiales;Polyangiaceae;uncultured;uncultured bacterium	2	2	2909	1551	1520	3102	0.000000	0	2	59	4	4	2	2
+JN023543.1.1479 Bacteria;Actinobacteriota;Acidimicrobiia;Microtrichales;Microtrichaceae;uncultured;uncultured bacterium	1	1	1383	1474	1448	1474	0.003369	0	1	25	1	6	1	1
+CU466766.2.1378 Bacteria;Myxococcota;Polyangia;Polyangiales;Sandaracinaceae;uncultured;uncultured delta proteobacterium	2	2	2601	1378	1360	2756	0.000002	0	2	33	14	6	2	2
+JQ624341.1.1487 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;Saprospiraceae;uncultured;uncultured bacterium	3	3	4184	1493	1466	4479	0.006248	0	3	55	31	13	3	3
+CU927490.1.1361 Bacteria;Planctomycetota;Planctomycetes;Planctomycetales;uncultured;uncultured bacterium	1	1	1354	1362	1359	1362	0.000001	0	1	1	2	1	1	1
+KM410683.1.1361 Bacteria;Verrucomicrobiota;Kiritimatiellae;WCHB1-41;uncultured prokaryote	1	1	1223	1369	1321	1369	0.000035	0	1	40	8	0	1	1
+HM243774.1.1457 Bacteria;Patescibacteria;Parcubacteria;Candidatus Moranbacteria;uncultured bacterium	3	3	2189	1463	1377	2926	0.000068	0	2	212	47	11	2	2
+JQ770032.1.1474 Bacteria;SAR324 clade(Marine group B);uncultured bacterium	2	2	2160	1470	1416	2940	0.010825	0	2	221	19	30	2	2
+JX016641.1.1516 Bacteria;Acidobacteriota;Blastocatellia;11-24;uncultured bacterium	1	1	1486	1510	1500	1510	0.003942	0	1	10	0	0	1	1
+HM276374.1.1339 Bacteria;Bdellovibrionota;Bdellovibrionia;Bdellovibrionales;Bdellovibrionaceae;Bdellovibrio;uncultured bacterium	1	1	1181	1338	1286	1338	0.000746	0	1	51	1	2	1	1
+DQ017941.1.1436 Bacteria;Planctomycetota;Phycisphaerae;Phycisphaerales;Phycisphaeraceae;SM1A02;uncultured bacterium	3	3	2758	1434	1417	2868	0.005563	0	2	32	2	6	2	2
+JQ958718.1.1484 Bacteria;Bacteroidota;OC31;uncultured bacterium	3	3	2695	1477	1446	2954	0.018779	0	2	52	13	32	2	2
+EU506471.1.1364 Bacteria;Firmicutes;Clostridia;Peptostreptococcales-Tissierellales;Peptostreptococcaceae;uncultured;uncultured bacterium	1	1	1102	1162	1142	1162	0.126162	0	1	20	0	2	1	1
+GQ060714.1.1307 Bacteria;Proteobacteria;Alphaproteobacteria;Rhodospirillales;Rhodospirillaceae;Candidatus Riegeria;uncultured bacterium	1	1	1193	1307	1267	1307	0.000000	0	1	40	0	0	1	1
+JX040339.1.1484 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;37-13;uncultured bacterium	2	2	2722	1481	1479	2735	0.136400	0	2	3	1	4	2	2
+KF037783.1.1470 Bacteria;Planctomycetota;Planctomycetes;Gemmatales;Gemmataceae;Fimbriiglobus;uncultured bacterium	1	1	1095	1244	1196	1244	0.130105	0	1	45	3	6	1	1
+JX222979.1.1421 Bacteria;Patescibacteria;Parcubacteria;Candidatus Kaiserbacteria;uncultured bacterium	1	1	1304	1421	1381	1421	0.000000	0	1	38	1	1	1	1
+JX047096.1.1524 Bacteria;Planctomycetota;OM190;uncultured bacterium	1	1	1430	1520	1498	1520	0.002618	0	1	17	5	7	1	1
+JX079302.1.1280 Bacteria;Chloroflexi;Anaerolineae;Caldilineales;Caldilineaceae;uncultured;uncultured bacterium	6	6	5611	1281	1233	7686	0.000022	0	6	446	467	68	6	6
+JX040409.1.1468 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;uncultured;uncultured bacterium	10	10	8591	1468	1467	8808	0.000000	0	6	53	14	13	6	6
+JX105575.1.1375 Bacteria;SAR324 clade(Marine group B);uncultured bacterium	1	1	1060	1373	1270	1373	0.001452	0	1	102	1	3	1	1
+JX105603.1.1521 Bacteria;Patescibacteria;Parcubacteria;Candidatus Nomurabacteria;uncultured bacterium	2	2	762	1632	1320	1632	0.005326	0	1	186	126	15	1	1
+JN391718.1.1488 Bacteria;Bacteroidota;Bacteroidia;Flavobacteriales;NS9 marine group;uncultured bacterium	1	1	1172	1239	1218	1239	0.139336	0	1	17	4	3	1	1
+DQ856516.1.1473 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;uncultured;uncultured bacterium	1	1	1103	1491	1367	1491	0.000149	0	1	96	27	9	1	1
+JX224189.1.1225 Bacteria;Desulfobacterota;Desulfobulbia;Desulfobulbales;Desulfocapsaceae;Desulfocapsa;uncultured bacterium	1	1	653	1218	1043	1218	0.005682	0	1	161	14	21	1	1
+JN391910.1.1468 Bacteria;Chloroflexi;Anaerolineae;Caldilineales;Caldilineaceae;uncultured;uncultured bacterium	1	1	1226	1468	1392	1468	0.000000	0	1	68	8	8	1	1
+KJ808035.1.1495 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;Chitinophagaceae;Terrimonas;uncultured bacterium	1	1	1388	1495	1495	1495	0.000000	0	1	0	0	0	1	1
+KF102038.1.1316 Bacteria;Planctomycetota;Phycisphaerae;Phycisphaerales;Phycisphaeraceae;SM1A02;uncultured bacterium	7	7	7472	1316	1294	7896	0.000000	0	6	135	7	9	6	6
+DQ833496.1.1527 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Nitrosomonadaceae;Ellin6067;uncultured bacterium	8	8	9863	1529	1493	10703	0.000084	0	7	228	21	31	7	7
+EF018956.1.1514 Bacteria;Patescibacteria;Parcubacteria;uncultured bacterium	2	2	1967	1666	1404	3332	0.040318	0	2	198	327	24	2	2
+JX225800.1.1208 Bacteria;Desulfobacterota;Desulfobulbia;Desulfobulbales;Desulfocapsaceae;Desulfocapsa;uncultured bacterium	2	2	1209	1203	1037	2406	0.016488	0	2	324	39	51	2	2
+JN391762.1.1499 Bacteria;Proteobacteria;Gammaproteobacteria;Xanthomonadales;Rhodanobacteraceae;uncultured;uncultured bacterium	1	1	1355	1502	1459	1502	0.000674	0	1	33	10	6	1	1
+KF697465.1.1227 Bacteria;Bacteroidota;Bacteroidia;Bacteroidales;Bacteroidetes BD2-2;uncultured bacterium	4	4	2931	1227	1227	2454	0.000000	0	2	0	2	1	2	2
+JN391836.1.1484 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;Saprospiraceae;uncultured;uncultured bacterium	1	1	1329	1475	1433	1475	0.006028	0	1	38	3	12	1	1
+JN391617.1.1446 Bacteria;Planctomycetota;Phycisphaerae;Phycisphaerales;Phycisphaeraceae;SM1A02;uncultured bacterium	1	1	1437	1446	1441	1446	0.000000	0	1	4	0	0	1	1
+HM438452.1.1484 Bacteria;Proteobacteria;Gammaproteobacteria;Xanthomonadales;Rhodanobacteraceae;uncultured;uncultured Dokdonella sp.	1	1	1358	1494	1450	1494	0.000045	0	1	34	10	0	1	1
+JN391699.1.1514 Bacteria;Myxococcota;Polyangia;Polyangiales;Phaselicystidaceae;Phaselicystis;uncultured bacterium	1	1	1487	1515	1508	1515	0.000000	0	1	3	4	3	1	1
+KM016258.1.1451 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;Chitinophagaceae;Ferruginibacter;uncultured Sphingobacteriales bacterium	4	4	5988	1451	1451	5804	0.000000	0	4	0	0	0	4	4
+JN391827.1.1232 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Rhodocyclaceae;Sulfuritalea;uncultured bacterium	2	2	2148	1233	1181	2465	0.000814	0	2	98	5	3	2	2
+EU834763.1.1449 Bacteria;Chloroflexi;Anaerolineae;SBR1031;A4b;uncultured bacterium	1	1	1386	1449	1426	1449	0.000000	0	1	23	0	0	1	1
+JN397923.1.1385 Bacteria;Patescibacteria;Parcubacteria;Candidatus Kaiserbacteria;uncultured bacterium	1	1	1382	1385	1382	1385	0.000000	0	1	2	0	0	1	1
+CU926221.1.1314 Bacteria;Cyanobacteria;Vampirivibrionia;Obscuribacterales;Obscuribacteraceae;Candidatus Obscuribacter;uncultured bacterium	2	2	2730	1314	1314	2628	0.000000	0	2	0	0	3	2	2
+JN440455.1.1211 Bacteria;Verrucomicrobiota;Kiritimatiellae;WCHB1-41;uncultured organism	2	2	1551	1219	1082	2438	0.000175	0	2	235	40	25	2	2
+KT308340.1.1330 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Comamonadaceae;Sphaerotilus;uncultured Burkholderiales bacterium	3	3	3750	1327	1309	3981	0.020255	0	3	51	7	21	3	3
+DQ988323.1.1298 Bacteria;Bacteroidota;Bacteroidia;Cytophagales;Cytophagaceae;Cytophaga;uncultured bacterium	1	1	1272	1298	1290	1298	0.000000	0	1	6	2	2	1	1
+FJ152820.1.1504 Bacteria;Myxococcota;Polyangia;Haliangiales;Haliangiaceae;Haliangium;uncultured bacterium	1	1	1410	1503	1471	1503	0.000664	0	1	31	0	1	1	1
+HM487978.1.1283 Bacteria;Planctomycetota;OM190;uncultured bacterium	6	6	6982	1287	1255	7707	0.011905	0	6	197	28	25	6	6
+HM447935.1.1511 Bacteria;Elusimicrobiota;Lineage IIb;uncultured bacterium	2	2	2371	1513	1461	3026	0.000007	0	2	202	11	7	2	2
+KP054205.1.1474 Bacteria;Myxococcota;Polyangia;mle1-27;uncultured bacterium	1	1	1418	1475	1459	1475	0.000000	0	1	11	5	4	1	1
+GQ249362.1.1490 Bacteria;Proteobacteria;Gammaproteobacteria;Pseudomonadales;Moraxellaceae;[Agitococcus] lubricus group;uncultured sludge bacterium	3	3	2887	1489	1476	2978	0.002683	0	2	28	1	5	2	2
+KF428038.1.1493 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;SC-I-84;uncultured bacterium	1	1	1315	1499	1443	1499	0.000016	0	1	44	12	6	1	1
+EF157669.14551.16070 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Comamonadaceae;Inhella;uncultured beta proteobacterium CBNPD1 BAC clone 578	4	4	4227	1520	1505	4356	0.116198	0	3	44	7	1	3	3
+HQ860702.1.1440 Bacteria;Patescibacteria;Gracilibacteria;uncultured bacterium	3	3	3607	1439	1371	4317	0.006246	0	3	168	45	38	3	3
+FJ152629.1.1480 Bacteria;Bacteroidota;Rhodothermia;Rhodothermales;Rhodothermaceae;uncultured;uncultured bacterium	1	1	896	1480	1300	1480	0.000000	0	1	161	19	19	1	1
+KP096158.1.1208 Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Cryptomycota;LKM11;uncultured Cryptomycota	1	1	479	1141	941	1141	0.052387	0	1	154	45	45	1	1
+KT835607.1.1499 Bacteria;Proteobacteria;Gammaproteobacteria;Oceanospirillales;Halomonadaceae;Halomonas;uncultured bacterium	4	4	5695	1499	1474	5996	0.000000	0	4	103	0	4	4	4
+KF697567.1.1227 Bacteria;Myxococcota;Polyangia;Haliangiales;Haliangiaceae;Haliangium;uncultured bacterium	6	6	5878	1227	1211	6010	0.091496	0	5	52	2	0	5	5
+KF697506.1.1227 Bacteria;Proteobacteria;Alphaproteobacteria;Tistrellales;Geminicoccaceae;Candidatus Alysiosphaera;uncultured bacterium	1	1	1179	1227	1209	1227	0.000000	0	1	18	0	0	1	1
+KF963663.1.1360 Bacteria;Patescibacteria;Microgenomatia;Candidatus Collierbacteria;uncultured bacterium	1	1	796	1329	1187	1329	0.022275	0	1	111	31	62	1	1
+KJ192012.1.1480 Bacteria;SAR324 clade(Marine group B);uncultured delta proteobacterium	1	1	1408	1482	1456	1482	0.000002	0	1	24	2	0	1	1
+MF942658.1.1628 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Rhodocyclaceae;Sulfuritalea;uncultured bacterium	7	7	1538	1634	1606	1634	0.000014	0	1	19	9	3	1	1
+GQ487899.1.1485 Bacteria;Actinobacteriota;Acidimicrobiia;Microtrichales;Ilumatobacteraceae;uncultured;uncultured bacterium	1	1	1455	1484	1476	1484	0.000673	0	1	6	2	3	1	1
+JN609315.1.1485 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;Chitinophagaceae;uncultured;uncultured bacterium	1	1	1435	1491	1471	1491	0.000016	0	1	14	6	0	1	1
+GQ274154.1.1539 Bacteria;Myxococcota;Polyangia;Nannocystales;Nannocystaceae;Nannocystis;uncultured delta proteobacterium	1	1	1280	1532	1459	1532	0.004528	0	1	67	6	13	1	1
+JX406208.1.1499 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Nitrosomonadaceae;Ellin6067;uncultured bacterium	1	1	1387	1498	1462	1498	0.000667	0	1	34	2	3	1	1
+JX521041.1.1504 Bacteria;Myxococcota;Polyangia;Nannocystales;Nannocystaceae;uncultured;uncultured bacterium	4	4	5158	1486	1445	5696	0.311114	0	4	152	1	70	4	4
+JN609370.1.1483 Bacteria;Verrucomicrobiota;Verrucomicrobiae;Verrucomicrobiales;Verrucomicrobiaceae;uncultured;uncultured bacterium	2	2	2922	1483	1478	2966	0.000000	0	2	10	8	2	2	2
+JF168264.1.1354 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;uncultured;uncultured bacterium	7	7	4356	1352	1272	5408	0.023599	0	4	310	15	28	4	4
+KJ127999.1.1445 Bacteria;Proteobacteria;Alphaproteobacteria;Rickettsiales;SM2D12;uncultured Hyphomicrobiaceae bacterium	1	1	1322	1445	1402	1445	0.000000	0	1	43	0	0	1	1
+GQ389162.1.1482 Bacteria;Bacteroidota;Bacteroidia;Sphingobacteriales;env.OPS 17;uncultured bacterium	3	3	2906	1482	1475	2964	0.000000	0	2	8	6	7	2	2
+GQ500794.1.1486 Bacteria;Planctomycetota;Planctomycetes;Gemmatales;Gemmataceae;Fimbriiglobus;uncultured bacterium	2	2	2712	1484	1447	2968	0.005376	0	2	74	6	10	2	2
+JN869057.1.1531 Bacteria;Proteobacteria;Gammaproteobacteria;JG36-GS-52;uncultured bacterium	1	1	1416	1528	1493	1528	0.001956	0	1	34	1	4	1	1
+JZQW01000031.13817.15341 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;Saprospiraceae;OLB8;Bacteroidetes bacterium OLB8	3	3	4573	1525	1524	4575	0.000000	0	3	3	1	2	3	3
+KX771895.1.1655 Eukaryota;SAR;Alveolata;Ciliophora;Intramacronucleata;Conthreep;Phyllopharyngea;Cyrtophoria;uncultured eukaryote	3	3	4480	1652	1603	4956	0.016285	0	3	136	11	20	3	3
+KX823819.1.1501 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Rhodocyclaceae;Azospira;uncultured bacterium	18	18	24811	1501	1495	25171	0.192034	0	17	109	23	17	17	17
+JN868943.1.1521 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Comamonadaceae;uncultured;uncultured bacterium	2	2	2710	1520	1499	3040	0.002628	0	2	79	13	22	2	2
+KX774240.1.1519 Bacteria;Myxococcota;Polyangia;Polyangiales;Polyangiaceae;Pajaroellobacter;uncultured Sorangium sp.	1	1	1515	1519	1517	1519	0.000000	0	1	1	1	1	1	1
+KX852001.1.1223 Bacteria;Planctomycetota;Planctomycetes;Gemmatales;Gemmataceae;uncultured;uncultured bacterium	1	1	1131	1225	1193	1225	0.000003	0	1	28	4	2	1	1
+MG551517.1.1463 Bacteria;Proteobacteria;Alphaproteobacteria;Rickettsiales;AB1;uncultured Alphaproteobacteria bacterium	2	2	1210	1467	1386	1467	0.000007	0	1	71	10	6	1	1
+JN656886.1.1517 Bacteria;Bdellovibrionota;Bdellovibrionia;Bacteriovoracales;Bacteriovoracaceae;Peredibacter;uncultured delta proteobacterium	1	1	1195	1517	1413	1517	0.000000	0	1	100	4	4	1	1
+JNCW01000042.42.1325 Bacteria;Proteobacteria;Gammaproteobacteria;Pseudomonadales;Pseudomonadaceae;Pseudomonas;Pseudomonas sp. AAC	2	2	1175	1284	1250	1284	0.000000	0	1	30	4	4	1	1
+JN609333.1.1446 Bacteria;Proteobacteria;Alphaproteobacteria;Micavibrionales;uncultured;uncultured bacterium	1	1	1193	1221	1211	1221	0.131390	0	1	9	1	1	1	1
+JN868758.1.1506 Bacteria;Bacteroidota;Bacteroidia;Flavobacteriales;Flavobacteriaceae;Flavobacterium;uncultured bacterium	1	1	1410	1506	1475	1506	0.000000	0	1	27	4	4	1	1
+HM856393.1.1454 Bacteria;Patescibacteria;Saccharimonadia;Saccharimonadales;uncultured candidate division WS5 bacterium	1	1	1237	1438	1385	1438	0.010883	0	1	48	5	21	1	1
+LC109092.1.1746 Eukaryota;Amorphea;Obazoa;Opisthokonta;Nucletmycea;Fungi;Cryptomycota;LKM11;uncultured eukaryote	1	1	1683	1740	1723	1740	0.003425	0	1	16	1	7	1	1
+FJ484856.1.1332 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Rhodocyclaceae;Sulfuritalea;uncultured beta proteobacterium	1	1	1214	1331	1291	1331	0.000750	0	1	40	0	1	1	1
+JF502993.1.1295 Bacteria;Bacteroidota;Bacteroidia;Sphingobacteriales;AKYH767;uncultured bacterium	8	8	8599	1291	1275	9037	0.150884	0	7	85	28	62	7	7
+JN868960.1.1539 Bacteria;Verrucomicrobiota;Verrucomicrobiae;Verrucomicrobiales;Verrucomicrobiaceae;Prosthecobacter;uncultured bacterium	1	1	1496	1539	1524	1539	0.000000	0	1	14	1	1	1	1
+FJ479026.1.1514 Bacteria;Acidobacteriota;Thermoanaerobaculia;Thermoanaerobaculales;Thermoanaerobaculaceae;Subgroup 10;uncultured bacterium	1	1	1237	1511	1428	1511	0.001978	0	1	76	6	9	1	1
+CP031842.755917.757460 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Rhodocyclaceae;Ferribacterium;Dechloromonas sp. HYN0024	2	2	2929	1546	1526	3092	0.000007	0	2	37	8	11	2	2
+JN679154.1.1483 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;37-13;uncultured Saprospiraceae bacterium	21	21	16865	1488	1350	22724	0.624470	0	16	1651	235	134	16	16
+FJ444702.1.1504 Bacteria;Myxococcota;Polyangia;Blfdi19;uncultured bacterium	4	4	5222	1503	1451	5800	0.130970	0	4	187	3	9	4	4
+ALMX01000015.3640.4855 Bacteria;Firmicutes;Bacilli;Lactobacillales;Streptococcaceae;Streptococcus;Streptococcus suis YS54	1	1	1141	1215	1192	1215	0.000822	0	1	21	2	3	1	1
+FJ623297.1.1464 Bacteria;Chloroflexi;Anaerolineae;Caldilineales;Caldilineaceae;uncultured;uncultured bacterium	1	1	1443	1467	1458	1467	0.000004	0	1	6	3	0	1	1
+KC551557.1.1467 Bacteria;Proteobacteria;Gammaproteobacteria;Xanthomonadales;Rhodanobacteraceae;Ahniella;uncultured bacterium	3	3	4346	1467	1467	4401	0.000000	0	3	16	1	4	3	3
+FPLS01000706.21.1265 Bacteria;Myxococcota;Polyangia;Polyangiales;Polyangiaceae;Pajaroellobacter;metagenome	1	1	1070	1247	1188	1247	0.000003	0	1	56	3	1	1	1
+JN977187.1.1551 Bacteria;Desulfobacterota;uncultured;uncultured bacterium	1	1	1200	1548	1437	1548	0.001930	0	1	105	6	9	1	1
+FPLS01002405.19.1523 Bacteria;Sumerlaeota;Sumerlaeia;Sumerlaeales;Sumerlaeaceae;Sumerlaea;metagenome	1	1	1071	1509	1371	1509	0.000007	0	1	126	12	8	1	1
+FPLS01004051.16.1548 Bacteria;Bdellovibrionota;Oligoflexia;0319-6G20;metagenome	1	1	1187	1531	1421	1531	0.001303	0	1	105	5	7	1	1
+FPLS01017059.1.1303 Eukaryota;Amorphea;Amoebozoa;uncultured;metagenome	1	1	964	1358	1230	1358	0.001782	0	1	59	68	13	1	1
+FPLS01037196.20.1289 Bacteria;Proteobacteria;Alphaproteobacteria;Caulobacterales;Hyphomonadaceae;Hirschia;metagenome	1	1	1252	1272	1264	1272	0.000002	0	1	6	2	0	1	1
+FJ660501.1.1485 Bacteria;Bacteroidota;Bacteroidia;Sphingobacteriales;AKYH767;uncultured bacterium	1	1	1443	1486	1470	1486	0.000000	0	1	14	1	0	1	1
+LQBL01000032.3902.5445 Bacteria;Actinobacteriota;Actinobacteria;Micrococcales;Intrasporangiaceae;Serinicoccus;Serinicoccus chungangensis	1	1	908	1222	1126	1222	0.165056	0	1	81	15	19	1	1
+FPLS01047880.1.1220 Bacteria;Verrucomicrobiota;Verrucomicrobiae;Opitutales;Opitutaceae;Lacunisphaera;metagenome	2	2	1148	1221	1195	1221	0.000001	0	1	25	1	0	1	1
+FPLS01043310.1.1209 Bacteria;Proteobacteria;Alphaproteobacteria;Micropepsales;Micropepsaceae;uncultured;metagenome	2	2	2057	1210	1200	2193	0.149815	0	2	38	3	7	2	2
+FPLS01049356.2.1326 Bacteria;Myxococcota;Polyangia;Nannocystales;Nannocystaceae;Nannocystis;metagenome	23	23	19135	1327	1294	20921	0.179334	0	16	545	33	36	16	16
+FPLS01033407.16.1265 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Nitrosomonadaceae;uncultured;metagenome	3	3	986	1249	1161	1249	0.000799	0	1	87	1	2	1	1
+FJ660576.1.1518 Bacteria;Myxococcota;Myxococcia;Myxococcales;Myxococcaceae;P3OB-42;uncultured bacterium	4	4	5810	1518	1499	6072	0.000000	0	4	65	15	15	4	4
+FPLS01053534.11.1465 Bacteria;Proteobacteria;Alphaproteobacteria;Rickettsiales;SM2D12;metagenome	1	1	1187	1466	1376	1466	0.000057	0	1	71	19	8	1	1
+FJ623353.1.1477 Bacteria;Planctomycetota;Planctomycetes;Gemmatales;Gemmataceae;Fimbriiglobus;uncultured bacterium	1	1	1302	1466	1421	1466	0.007392	0	1	39	6	17	1	1
+FPLP01005785.11.1463 Bacteria;Patescibacteria;Gracilibacteria;metagenome	1	1	1181	1423	1360	1423	0.020221	0	1	57	6	36	1	1
+FPLP01005906.17.1520 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;Saprospiraceae;uncultured;metagenome	5	5	5655	1501	1402	7295	0.167114	0	5	391	65	107	5	5
+FPLP01005694.10.1423 Bacteria;Proteobacteria;Gammaproteobacteria;Oceanospirillales;Halomonadaceae;Halomonas;metagenome	1	1	1336	1412	1386	1412	0.001412	0	1	26	0	0	1	1
+FPLS01007832.120.1319 Bacteria;Verrucomicrobiota;Verrucomicrobiae;Opitutales;Opitutaceae;Opitutus;metagenome	3	3	2256	1200	1174	2400	0.000000	0	2	52	0	0	2	2
+FPLP01012104.14.1417 Bacteria;Proteobacteria;Gammaproteobacteria;Pseudomonadales;Moraxellaceae;[Agitococcus] lubricus group;metagenome	1	1	882	1000	959	1000	0.204950	0	1	40	1	0	1	1
+FPLP01010234.16.1232 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Rhodocyclaceae;Zoogloea;metagenome	2	2	1153	1217	1195	1217	0.000000	0	1	21	1	1	1	1
+FPLS01010404.1.1225 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Comamonadaceae;Leptothrix;metagenome	12	12	12693	1226	1201	13486	0.000081	0	11	252	12	14	11	11
+FPLS01012968.1.1201 Bacteria;Proteobacteria;Gammaproteobacteria;Steroidobacterales;Steroidobacteraceae;uncultured;metagenome	1	1	817	946	904	946	0.167242	0	1	39	3	2	1	1
+FPLP01000013.1.1346 Bacteria;Proteobacteria;Gammaproteobacteria;Xanthomonadales;Rhodanobacteraceae;uncultured;metagenome	1	1	1148	1246	1216	1246	0.068775	0	1	28	2	6	1	1
+FPLP01000973.8.1512 Bacteria;Proteobacteria;Gammaproteobacteria;Pseudomonadales;Moraxellaceae;Fluviicoccus;metagenome	1	1	1402	1503	1472	1503	0.001327	0	1	29	2	4	1	1
+FPLP01002044.16.1248 Bacteria;Nitrospirota;Nitrospiria;Nitrospirales;Nitrospiraceae;Nitrospira;metagenome	8	8	8186	1235	1227	8341	0.111754	0	7	40	17	3	7	7
+FPLS01019504.1.1281 Bacteria;Myxococcota;Polyangia;Polyangiales;Polyangiaceae;Pajaroellobacter;metagenome	2	2	2270	1284	1234	2568	0.000022	0	2	92	8	2	2	2
+FPLP01004020.15.1241 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;Saprospiraceae;uncultured;metagenome	4	4	3478	1227	1205	3681	0.000000	0	3	65	6	2	3	3
+FPLP01006393.16.1479 Bacteria;Planctomycetota;Phycisphaerae;Phycisphaerales;Phycisphaeraceae;SM1A02;metagenome	1	1	1203	1277	1253	1277	0.111417	0	1	22	2	2	1	1
+FPLS01029713.15.1222 Bacteria;Bacteroidota;Bacteroidia;Sphingobacteriales;env.OPS 17;metagenome	1	1	1007	1207	1142	1207	0.000827	0	1	62	3	4	1	1
+FPLL01008774.1.1237 Bacteria;Myxococcota;Polyangia;Polyangiales;Polyangiaceae;Polyangium;metagenome	5	5	4723	1236	1220	4944	0.012924	0	4	65	6	10	4	4
+FPLS01008514.22.1541 Bacteria;Sumerlaeota;Sumerlaeia;Sumerlaeales;Sumerlaeaceae;Sumerlaea;metagenome	1	1	823	1343	1188	1343	0.102887	0	1	135	20	23	1	1
+FPLS01008736.12.1214 Bacteria;Proteobacteria;Alphaproteobacteria;Rickettsiales;Rickettsiaceae;Candidatus Megaira;metagenome	8	8	8396	1209	1154	9672	0.001592	0	8	332	62	37	8	8
+APKA01105891.43.1849 Eukaryota;Amorphea;Obazoa;Opisthokonta;Holozoa;Choanozoa;Metazoa;Animalia;BCP clade;Bilateria;Protostomia;Lophotrochozoa;Rotifera;Bdelloidea;Adinetida;Biomphalaria glabrata	44	44	61499	1807	1807	62300	0.409960	0	35	208	73	44	35	35
+FPLL01008157.15.1475 Bacteria;Planctomycetota;Phycisphaerae;Phycisphaerales;Phycisphaeraceae;SM1A02;metagenome	2	2	2613	1460	1443	2789	0.084115	0	2	36	9	14	2	2
+KY356881.1.909 Archaea;Nanoarchaeota;Nanoarchaeia;Woesearchaeales;uncultured archaeon	1	1	605	915	813	915	0.000044	0	1	91	10	4	1	1
+FPLP01003286.3.1402 Bacteria;Chloroflexi;Anaerolineae;Ardenticatenales;uncultured;metagenome	3	3	4108	1401	1391	4201	0.001431	0	3	26	6	2	3	3
+CABV01003858.358.1891 Bacteria;Verrucomicrobiota;Verrucomicrobiae;Pedosphaerales;Pedosphaeraceae;Oikopleura;Oikopleura dioica	1	1	1333	1336	1333	1336	0.112414	0	1	3	0	0	1	1
+FNRC01000006.1.1311 Bacteria;Actinobacteriota;Actinobacteria;Corynebacteriales;Mycobacteriaceae;Mycobacterium;Mycobacterium sp. 283mftsu	3	3	3793	1313	1295	3939	0.000021	0	3	42	8	2	3	3
+JX898098.1.1523 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Comamonadaceae;Ottowia;uncultured bacterium	3	3	4350	1523	1499	4569	0.000000	0	3	68	0	6	3	3
+FPLS01020476.1.1222 Bacteria;Proteobacteria;Gammaproteobacteria;Cellvibrionales;Cellvibrionaceae;Cellvibrio;metagenome	2	2	2281	1221	1199	2442	0.003271	0	2	40	5	10	2	2
+LYCQ01000127.3598.4965 Bacteria;Actinobacteriota;Actinobacteria;Corynebacteriales;Nocardiaceae;Gordonia;Nocardia farcinica	4	4	5217	1368	1350	5472	0.000000	0	4	73	8	9	4	4
+FPLP01000437.16.1332 Bacteria;Bacteroidota;Bacteroidia;Sphingobacteriales;AKYH767;metagenome	2	2	2525	1317	1297	2634	0.000000	0	2	39	0	1	2	2
+FPLS01022190.1.1265 Bacteria;Verrucomicrobiota;Verrucomicrobiae;Opitutales;Opitutaceae;Lacunisphaera;metagenome	6	6	7208	1266	1254	7507	0.037592	0	6	95	12	2	6	6
+LC215125.1.1462 Bacteria;SAR324 clade(Marine group B);uncultured bacterium	3	3	1339	1462	1419	1462	0.000000	0	1	43	0	0	1	1
+MEPT01000090.2665.4173 Bacteria;Bdellovibrionota;Bdellovibrionia;Bdellovibrionales;Bdellovibrionaceae;Bdellovibrio;Bdellovibrionales bacterium RBG_16_40_8	1	1	1199	1520	1410	1520	0.000053	0	1	98	12	1	1	1
+FPLL01003335.16.1548 Bacteria;Myxococcota;Polyangia;Haliangiales;Haliangiaceae;Haliangium;metagenome	3	3	2608	1532	1492	2948	0.072353	0	2	94	8	12	2	2
+FPLP01009355.88.1417 Bacteria;Myxococcota;Polyangia;Polyangiales;Polyangiaceae;uncultured;metagenome	1	1	1315	1330	1323	1330	0.000000	0	1	7	0	0	1	1
+FPLM01008707.1.1264 Bacteria;Proteobacteria;Alphaproteobacteria;Rhizobiales;Hyphomicrobiaceae;Hyphomicrobium;metagenome	1	1	1156	1264	1226	1264	0.000000	0	1	38	0	0	1	1
+LSTH01000205.8648.10172 Bacteria;Planctomycetota;Planctomycetes;Planctomycetales;Rubinisphaeraceae;SH-PL14;Planctomyces sp. SCGC AG-212-M04	2	2	2505	1514	1496	2608	0.220257	0	2	33	0	5	2	2
+FPLS01008129.1.1224 Bacteria;Bacteroidota;Bacteroidia;Sphingobacteriales;env.OPS 17;metagenome	3	3	1722	1221	1170	2080	0.215163	0	2	118	1	2	2	2
+FPLS01018409.21.1405 Bacteria;Proteobacteria;Alphaproteobacteria;Caulobacterales;Hyphomonadaceae;Hirschia;metagenome	3	3	3674	1385	1368	3805	0.188846	0	3	45	2	2	3	3
+FPLP01002178.1.1327 Bacteria;Patescibacteria;Gracilibacteria;Absconditabacteriales (SR1);metagenome	5	5	5577	1329	1272	6473	0.077033	0	5	270	21	16	5	5
+FPLP01003246.16.1437 Bacteria;Bacteroidota;Kapabacteria;Kapabacteriales;metagenome	1	1	1338	1423	1393	1423	0.000000	0	1	29	1	0	1	1
+FPLS01044212.3.1361 Eukaryota;Amorphea;Amoebozoa;Tubulinea;Euamoebida;metagenome	1	1	1216	1372	1321	1372	0.000092	0	1	35	16	3	1	1
+FPLP01004460.15.1362 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Rhodocyclaceae;Candidatus Accumulibacter;metagenome	1	1	954	961	957	961	0.204670	0	1	3	1	0	1	1
+FPLP01005946.16.1383 Bacteria;Myxococcota;Polyangia;Haliangiales;Haliangiaceae;Haliangium;metagenome	3	3	3783	1368	1335	4104	0.000000	0	3	96	9	7	3	3
+FPLP01009684.5.1249 Eukaryota;Amorphea;Amoebozoa;Discosea;Flabellinia;Vannellida;Vannella;metagenome	7	7	6071	1245	1196	6945	0.243867	0	6	258	17	21	6	6
+FPLP01012517.15.1332 Bacteria;Chloroflexi;Anaerolineae;Anaerolineales;Anaerolineaceae;uncultured;metagenome	2	2	1311	1317	1314	1317	0.000758	0	1	3	0	1	1	1
+LC124730.1.1472 Bacteria;Bdellovibrionota;Bdellovibrionia;Bdellovibrionales;Bdellovibrionaceae;Bdellovibrio;uncultured bacterium	1	1	1157	1474	1377	1474	0.000002	0	1	85	12	10	1	1
+AUIF01000105.21.1266 Bacteria;Bacteroidota;Bacteroidia;Cytophagales;Spirosomaceae;Runella;Runella zeae DSM 19591	1	1	1113	1244	1201	1244	0.001603	0	1	42	1	3	1	1
+FPLM01000675.1.1263 Bacteria;Actinobacteriota;Acidimicrobiia;Microtrichales;Iamiaceae;Iamia;metagenome	1	1	1186	1265	1240	1265	0.000003	0	1	21	4	2	1	1
+CU927243.1.1342 Bacteria;Actinobacteriota;Acidimicrobiia;Microtrichales;Microtrichaceae;uncultured;uncultured bacterium	3	3	4487	1342	1342	4026	0.000000	0	3	0	1	1	3	3
+FPLP01003248.16.1334 Bacteria;Myxococcota;Polyangia;Polyangiales;Sandaracinaceae;uncultured;metagenome	2	2	2531	1319	1308	2638	0.000000	0	2	31	8	1	2	2
+FPLP01008513.15.1363 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Rhodocyclaceae;Candidatus Accumulibacter;metagenome	1	1	1277	1343	1325	1343	0.004428	0	1	18	0	6	1	1
+HQ008595.1.1530 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Comamonadaceae;Rhodoferax;uncultured Curvibacter sp.	1	1	1400	1530	1488	1530	0.000000	0	1	39	3	3	1	1
+FPLS01018505.20.1241 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Comamonadaceae;Variovorax;metagenome	1	1	1158	1229	1209	1229	0.000033	0	1	10	10	3	1	1
+FPLM01001183.1.1372 Bacteria;Elusimicrobiota;Elusimicrobia;MVP-88;metagenome	6	6	6538	1374	1352	6870	0.000053	0	5	100	14	5	5	5
+JUGT01000007.101.1321 Bacteria;Bacteroidota;Bacteroidia;Flavobacteriales;Flavobacteriaceae;Flavobacterium;Chryseobacterium sp. YR561	1	1	1113	1221	1183	1221	0.000000	0	1	38	0	0	1	1
+FPLS01006248.2.1376 Bacteria;Patescibacteria;Parcubacteria;metagenome	1	1	727	1490	1205	1490	0.006995	0	1	162	123	8	1	1
+FPLS01002447.1.1219 Bacteria;Planctomycetota;Planctomycetes;Planctomycetales;uncultured;metagenome	1	1	1159	1219	1197	1219	0.000000	0	1	22	0	0	1	1
+FPLK01001160.1.1254 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Comamonadaceae;uncultured;metagenome	1	1	1157	1253	1220	1253	0.000797	0	1	33	0	1	1	1
+FPLS01015974.16.1236 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Comamonadaceae;Acidovorax;metagenome	1	1	995	1074	1049	1074	0.105899	0	1	24	1	5	1	1
+FPLS01043770.10.1549 Bacteria;Verrucomicrobiota;Verrucomicrobiae;Opitutales;Opitutaceae;Lacunisphaera;metagenome	1	1	1449	1537	1510	1537	0.001944	0	1	25	2	5	1	1
+FPLS01043817.34.1483 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;Saprospiraceae;uncultured;metagenome	2	2	2546	1447	1396	2894	0.008259	0	2	96	6	15	2	2
+FPLS01047838.1.1211 Bacteria;Myxococcota;Polyangia;Haliangiales;Haliangiaceae;Haliangium;metagenome	4	4	3019	1211	1187	3396	0.157405	0	3	119	6	5	3	3
+FPLS01022123.17.1392 Bacteria;Bdellovibrionota;Bdellovibrionia;Bdellovibrionales;Bdellovibrionaceae;Bdellovibrio;metagenome	1	1	1208	1379	1321	1379	0.000005	0	1	55	3	0	1	1
+MKST01000010.2116.3669 Bacteria;Actinobacteriota;Thermoleophilia;Solirubrobacterales;67-14;Solirubrobacterales bacterium 67-14	1	1	1533	1556	1547	1556	0.000002	0	1	7	2	0	1	1
+FPLS01010025.1.1242 Bacteria;Proteobacteria;Gammaproteobacteria;Xanthomonadales;Rhodanobacteraceae;Dokdonella;metagenome	16	16	15446	1242	1229	15800	0.429638	0	13	131	3	8	13	13
+FPLS01004019.1.1264 Bacteria;Myxococcota;Polyangia;Haliangiales;Haliangiaceae;Haliangium;metagenome	4	4	1113	1265	1214	1265	0.000001	0	1	48	3	2	1	1
+FPLS01025180.16.1220 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Rhodocyclaceae;uncultured;metagenome	4	4	3139	1206	1168	3604	0.004066	0	3	135	17	11	3	3
+FPLP01006893.18.1413 Bacteria;Verrucomicrobiota;Verrucomicrobiae;Verrucomicrobiales;Verrucomicrobiaceae;Prosthecobacter;metagenome	2	2	2666	1396	1374	2792	0.000000	0	2	42	2	2	2	2
+FPLS01012557.2.1210 Bacteria;Chloroflexi;OLB14;metagenome	1	1	1079	1211	1165	1211	0.000003	0	1	44	2	0	1	1
+FPLS01013319.16.1431 Bacteria;Planctomycetota;Planctomycetes;Pirellulales;Pirellulaceae;Pir4 lineage;metagenome	1	1	1334	1411	1391	1411	0.003519	0	1	18	2	7	1	1
+FPLM01004139.15.1216 Bacteria;Firmicutes;Clostridia;Clostridiales;Clostridiaceae;Clostridium sensu stricto 1;metagenome	2	2	1178	1203	1193	1203	0.000001	0	1	9	1	0	1	1
+FPLS01038498.1.1406 Bacteria;Bacteroidota;Bacteroidia;Sphingobacteriales;env.OPS 17;metagenome	1	1	1268	1406	1361	1406	0.000000	0	1	42	3	3	1	1
+FPLK01002794.8.1555 Bacteria;Verrucomicrobiota;Verrucomicrobiae;Pedosphaerales;Pedosphaeraceae;SH3-11;metagenome	2	2	2869	1548	1525	3072	0.015264	0	2	44	25	2	2	2
+FPLS01041219.1.1264 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Nitrosomonadaceae;MND1;metagenome	1	1	993	1071	1043	1071	0.129376	0	1	26	2	0	1	1
+FPLS01058471.1.1206 Bacteria;Proteobacteria;Alphaproteobacteria;Caulobacterales;Hyphomonadaceae;Hirschia;metagenome	1	1	1188	1204	1198	1204	0.001656	0	1	6	0	0	1	1
+FPLS01034920.1.1213 Bacteria;Proteobacteria;Alphaproteobacteria;Rickettsiales;Rickettsiaceae;Rickettsia;metagenome	6	6	2936	1210	1139	3630	0.022204	0	3	196	15	28	3	3
+FPLS01026699.21.1522 Bacteria;Bacteroidota;Bacteroidia;Sphingobacteriales;NS11-12 marine group;metagenome	2	2	1356	1504	1458	1504	0.000002	0	1	37	9	7	1	1
+FPLS01019016.11.1293 Bacteria;Proteobacteria;Gammaproteobacteria;Oceanospirillales;Halomonadaceae;Halomonas;metagenome	5	5	3370	1283	1255	3613	0.150109	0	3	81	2	3	3	3
+CXWK01030201.54919.56391 Bacteria;Patescibacteria;Parcubacteria;wastewater metagenome	1	1	1100	1683	1430	1683	0.020325	0	1	40	213	3	1	1
+FPLS01025395.1.1289 Bacteria;Bdellovibrionota;Oligoflexia;0319-6G20;metagenome	1	1	970	1296	1197	1296	0.000029	0	1	84	15	8	1	1
+HQ014651.1.1467 Bacteria;Chloroflexi;Anaerolineae;Caldilineales;Caldilineaceae;uncultured;uncultured bacterium	6	6	5549	1467	1462	5576	0.159426	0	4	16	1	0	4	4
+FPLS01036301.1.1369 Bacteria;Verrucomicrobiota;Verrucomicrobiae;Verrucomicrobiales;Verrucomicrobiaceae;uncultured;metagenome	1	1	1173	1371	1305	1371	0.000002	0	1	63	3	1	1	1
+FPLP01005134.10.1467 Eukaryota;SAR;Alveolata;Ciliophora;Intramacronucleata;Conthreep;Phyllopharyngea;Suctoria;metagenome	19	19	17875	1457	1311	27683	0.247430	0	19	1998	771	800	19	19
+FPLL01007409.15.1290 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;Chitinophagaceae;Puia;metagenome	1	1	992	1280	1193	1280	0.000010	0	1	68	19	15	1	1
+FPLS01052765.36.1256 Bacteria;Bdellovibrionota;Bdellovibrionia;Bdellovibrionales;Bdellovibrionaceae;Bdellovibrio;metagenome	3	3	1730	1222	1167	2144	0.182858	0	2	129	6	5	2	2
+FPLS01030154.1.1248 Bacteria;Bacteroidota;Bacteroidia;Cytophagales;Microscillaceae;uncultured;metagenome	7	7	8305	1249	1226	8743	0.000031	0	7	134	17	5	7	7
+FPLP01002613.1.1249 Eukaryota;SAR;Rhizaria;Cercozoa;Novel Clade Gran-3;metagenome	1	1	1219	1249	1237	1249	0.000000	0	1	12	0	0	1	1
+FPLP01002953.14.1285 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Chitinimonadaceae;Chitinivorax;metagenome	2	2	971	986	980	986	0.174288	0	1	6	0	1	1	1
+FPLS01053992.18.1239 Bacteria;Myxococcota;Polyangia;Polyangiales;Polyangiaceae;uncultured;metagenome	15	15	8568	1222	1203	9189	0.650596	0	8	195	24	4	8	8
+FPLP01003146.1.1289 Bacteria;Myxococcota;Polyangia;Polyangiales;Phaselicystidaceae;Phaselicystis;metagenome	1	1	1140	1292	1243	1292	0.000005	0	1	43	5	2	1	1
+FPLP01010292.15.1502 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;Saprospiraceae;uncultured;metagenome	1	1	1246	1493	1413	1493	0.000011	0	1	71	9	4	1	1
+FPLP01010831.15.1295 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;Saprospiraceae;uncultured;metagenome	1	1	1260	1286	1277	1286	0.000015	0	1	3	6	1	1	1
+FPLP01004611.12.1329 Bacteria;Myxococcota;Polyangia;mle1-27;metagenome	5	5	3543	1321	1299	3907	0.020731	0	3	102	14	8	3	3
+FPLP01004542.7.1262 Bacteria;Chloroflexi;Anaerolineae;Ardenticatenales;uncultured;metagenome	1	1	966	1100	1058	1100	0.108777	0	1	37	5	3	1	1
+FPLS01042725.15.1517 Bacteria;Bacteroidota;Bacteroidia;Sphingobacteriales;KD3-93;metagenome	1	1	1355	1507	1459	1507	0.000007	0	1	41	7	3	1	1
+FPLP01005451.16.1266 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Rhodocyclaceae;Dechloromonas;metagenome	5	5	5874	1251	1236	6255	0.000000	0	5	81	46	12	5	5
+FPLP01006677.2.1244 Bacteria;Chloroflexi;Anaerolineae;1-20;metagenome	3	3	3492	1244	1217	3732	0.000006	0	3	69	12	9	3	3
+FPLS01058000.8.1260 Eukaryota;Amorphea;Amoebozoa;Tubulinea;Euamoebida;metagenome	2	2	1052	1154	1121	1154	0.072768	0	1	27	6	1	1	1
+FPLP01007434.22.1305 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;uncultured;metagenome	2	2	2033	1288	1277	2246	0.181658	0	2	66	5	3	2	2
+FPLP01011300.7.1444 Bacteria;Fusobacteriota;Fusobacteriia;Fusobacteriales;Leptotrichiaceae;Hypnocyclicus;metagenome	1	1	1324	1445	1405	1445	0.000024	0	1	33	7	0	1	1
+FPLP01011334.1.1368 Bacteria;Elusimicrobiota;Elusimicrobia;MVP-88;metagenome	3	3	2721	1369	1367	2738	0.000002	0	2	4	5	0	2	2
+FPLS01032747.1.1225 Bacteria;Sumerlaeota;Sumerlaeia;Sumerlaeales;Sumerlaeaceae;Sumerlaea;metagenome	2	2	1694	1226	1104	2452	0.006544	0	2	230	14	8	2	2
+FPLP01012634.7.1281 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Burkholderiaceae;Lautropia;metagenome	1	1	1251	1273	1269	1273	0.001566	0	1	1	3	5	1	1
+FPLK01000657.34.1554 Bacteria;Spirochaetota;Spirochaetia;Spirochaetales;Spirochaetaceae;uncultured;metagenome	1	1	1326	1524	1461	1524	0.000004	0	1	57	6	3	1	1
+FPLS01041128.18.1495 Bacteria;Proteobacteria;Alphaproteobacteria;Rhodospirillales;Rhodospirillaceae;uncultured;metagenome	1	1	1421	1482	1461	1482	0.000007	0	1	17	4	0	1	1
+FPLS01038682.12.1545 Bacteria;Myxococcota;Myxococcia;Myxococcales;Myxococcaceae;P3OB-42;metagenome	5	5	5227	1536	1487	5815	0.149823	0	4	175	17	9	4	4
+FPLM01000323.1.1359 Bacteria;Actinobacteriota;Acidimicrobiia;Microtrichales;Iamiaceae;Iamia;metagenome	1	1	1338	1361	1352	1361	0.000002	0	1	7	2	0	1	1
+BADL01000005.264.1772 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Comamonadaceae;Ideonella;Ideonella sp. B508-1	1	1	1109	1227	1187	1227	0.151955	0	1	39	1	1	1	1
+FPLP01002798.16.1230 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Comamonadaceae;uncultured;metagenome	4	4	4662	1212	1204	4848	0.039409	0	4	59	3	13	4	4
+FPLS01042213.20.1556 Bacteria;Verrucomicrobiota;Verrucomicrobiae;Opitutales;Opitutaceae;Lacunisphaera;metagenome	1	1	1015	1243	1168	1243	0.154693	0	1	67	8	5	1	1
+FPLS01042890.19.1521 Bacteria;Bacteroidota;Bacteroidia;Flavobacteriales;NS9 marine group;metagenome	3	3	4076	1503	1461	4509	0.000000	0	3	140	5	4	3	3
+FPLS01059363.10.1270 Eukaryota;SAR;Alveolata;Ciliophora;Intramacronucleata;Conthreep;Phyllopharyngea;Cyrtophoria;Phascolodon;metagenome	1	1	972	1252	1169	1252	0.007086	0	1	78	5	14	1	1
+FPLS01002494.1.1246 Bacteria;Actinobacteriota;Acidimicrobiia;Microtrichales;Ilumatobacteraceae;CL500-29 marine group;metagenome	2	2	2361	1246	1237	2492	0.000000	0	2	45	0	2	2	2
+FPLS01045282.10.1484 Bacteria;Chloroflexi;Anaerolineae;SBR1031;A4b;metagenome	1	1	1325	1474	1432	1474	0.000678	0	1	35	7	8	1	1
+FPLS01048242.1.1371 Bacteria;Bdellovibrionota;Oligoflexia;0319-6G20;metagenome	1	1	1189	1374	1314	1374	0.000005	0	1	55	5	2	1	1
+FPLP01009737.14.1385 Bacteria;Verrucomicrobiota;Verrucomicrobiae;Pedosphaerales;Pedosphaeraceae;Oikopleura;metagenome	2	2	1317	1374	1355	1374	0.000002	0	1	16	3	1	1	1
+FPLS01052370.29.1263 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Comamonadaceae;uncultured;metagenome	4	4	4642	1239	1223	4956	0.000168	0	4	63	25	20	4	4
+FPLS01055783.57.1294 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Comamonadaceae;Rhizobacter;metagenome	1	1	1109	1246	1204	1246	0.000042	0	1	31	11	3	1	1
+FPLS01011132.1.1447 Bacteria;Myxococcota;Polyangia;Nannocystales;Nannocystaceae;Nannocystis;metagenome	8	8	6999	1449	1441	7245	0.000048	0	5	26	52	13	5	5
+FPLS01056833.1.1239 Bacteria;Verrucomicrobiota;Verrucomicrobiae;Pedosphaerales;Pedosphaeraceae;metagenome	1	1	852	1224	1118	1224	0.011960	0	1	92	14	29	1	1
+FPLP01006274.3.1224 Eukaryota;SAR;Alveolata;Ciliophora;Intramacronucleata;Conthreep;Oligohymenophorea;Peritrichia;Vorticella;metagenome	1	1	1108	1228	1192	1228	0.000024	0	1	27	9	3	1	1
+FPLS01017476.2.1214 Bacteria;Proteobacteria;Alphaproteobacteria;Azospirillales;Azospirillales Incertae Sedis;Stella;metagenome	3	3	2382	1213	1206	2426	0.000000	0	2	14	2	2	2	2
+FPLS01020062.1.1245 Bacteria;Acidobacteriota;Blastocatellia;11-24;metagenome	1	1	793	933	886	933	0.187801	0	1	43	4	1	1	1
+FPLP01000557.1.1319 Bacteria;Spirochaetota;Leptospirae;Leptospirales;Leptospiraceae;Leptospira;metagenome	5	5	4916	1319	1309	4991	0.169385	0	4	33	0	0	4	4
+APMI01000363.28929.30436 Bacteria;Patescibacteria;Saccharimonadia;Saccharimonadales;wastewater metagenome	1	1	1315	1483	1444	1483	0.016303	0	1	34	5	30	1	1
+FPLP01003542.10.1238 Eukaryota;SAR;Alveolata;Ciliophora;Intramacronucleata;Conthreep;Oligohymenophorea;Peritrichia;Telotrochidium;metagenome	8	8	9233	1230	1202	9840	0.000042	0	8	177	14	23	8	8
+FPLP01002966.11.1537 Bacteria;Bdellovibrionota;Oligoflexia;0319-6G20;metagenome	1	1	1018	1084	1060	1084	0.205947	0	1	24	0	0	1	1
+FPLS01050293.1.1445 Bacteria;Actinobacteriota;Thermoleophilia;Solirubrobacterales;Solirubrobacteraceae;Conexibacter;metagenome	1	1	1269	1444	1390	1444	0.000692	0	1	49	5	6	1	1
+FPLP01007598.16.1295 Bacteria;Bacteroidota;Bacteroidia;Flavobacteriales;NS9 marine group;metagenome	1	1	1234	1281	1265	1281	0.000001	0	1	14	2	1	1	1
+FPLS01004915.2.1342 Bacteria;Myxococcota;Polyangia;Polyangiales;Phaselicystidaceae;Phaselicystis;metagenome	1	1	1064	1145	1124	1145	0.124797	0	1	16	5	7	1	1
+FPLP01010047.79.1366 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;Saprospiraceae;uncultured;metagenome	3	3	3505	1288	1282	3576	0.173604	0	3	17	8	4	3	3
+FPLM01006305.23.1316 Bacteria;Patescibacteria;Saccharimonadia;Saccharimonadales;metagenome	1	1	1252	1255	1253	1255	0.029231	0	1	2	0	1	1	1
+FPLS01005779.1.1210 Bacteria;Bacteroidota;Bacteroidia;Cytophagales;Microscillaceae;uncultured;metagenome	1	1	680	1209	1052	1209	0.000826	0	1	135	22	23	1	1
+FPLS01055256.22.1447 Bacteria;Myxococcota;Polyangia;Haliangiales;Haliangiaceae;Haliangium;metagenome	16	16	16945	1427	1422	17912	0.198592	0	13	155	117	93	13	13
+FPLS01028130.1.1365 Bacteria;Bacteroidota;Bacteroidia;Sphingobacteriales;NS11-12 marine group;metagenome	1	1	1311	1367	1349	1367	0.000002	0	1	13	5	3	1	1
+FPLM01007541.2.1231 Bacteria;Firmicutes;Clostridia;Peptostreptococcales-Tissierellales;Peptostreptococcaceae;Romboutsia;metagenome	3	3	3300	1230	1225	3324	0.209018	0	3	14	0	0	3	3
+FPLP01012607.18.1223 Bacteria;Actinobacteriota;Actinobacteria;Propionibacteriales;Propionibacteriaceae;Micropruina;metagenome	1	1	1181	1205	1200	1205	0.000828	0	1	2	3	4	1	1
+FPLS01015170.12.1548 Bacteria;Myxococcota;Polyangia;Polyangiales;Phaselicystidaceae;Phaselicystis;metagenome	1	1	1495	1537	1521	1537	0.000000	0	1	16	0	0	1	1
+FPLP01002840.1.1336 Bacteria;Patescibacteria;Saccharimonadia;Saccharimonadales;metagenome	1	1	1327	1336	1331	1336	0.000000	0	1	5	0	0	1	1
+FPLP01003174.1.1237 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Burkholderiaceae;Lautropia;metagenome	1	1	1225	1237	1231	1237	0.000000	0	1	6	0	0	1	1
+FPLP01009312.6.1482 Bacteria;Elusimicrobiota;Elusimicrobia;MVP-88;metagenome	2	2	2636	1477	1461	2718	0.134253	0	2	22	6	3	2	2
+FPLN01009471.1.1213 Bacteria;Proteobacteria;Gammaproteobacteria;Pseudomonadales;Pseudomonadaceae;Pseudomonas;metagenome	2	2	2260	1214	1205	2359	0.050535	0	2	32	3	1	2	2
+FPLP01011310.8.1540 Bacteria;Myxococcota;Polyangia;mle1-27;metagenome	7	7	8614	1533	1501	9198	0.000000	0	6	194	2	8	6	6
+FPLS01025038.11.1318 Eukaryota;SAR;Alveolata;Ciliophora;Intramacronucleata;Litostomatea;Haptoria;Arcuospathidium;metagenome	1	1	1149	1326	1269	1326	0.000189	0	1	37	20	2	1	1
+APMI01149768.376.1915 Bacteria;Planctomycetota;vadinHA49;wastewater metagenome	1	1	1022	1539	1373	1539	0.000649	0	1	155	11	12	1	1
+FPLP01000300.39.1320 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Rhodocyclaceae;Sulfuritalea;metagenome	7	7	7232	1285	1265	7710	0.000197	0	6	118	38	12	6	6
+FPLP01003302.1.1435 Bacteria;Spirochaetota;Leptospirae;Leptospirales;Leptospiraceae;metagenome	3	3	1423	1435	1429	1435	0.000000	0	1	6	0	0	1	1
+FPLP01001848.8.1458 Bacteria;Myxococcota;Polyangia;Polyangiales;Phaselicystidaceae;Phaselicystis;metagenome	1	1	1333	1396	1374	1396	0.036468	0	1	19	3	0	1	1
+FPLS01042946.8.1471 Bacteria;Planctomycetota;Phycisphaerae;Phycisphaerales;Phycisphaeraceae;SM1A02;metagenome	1	1	1213	1459	1380	1459	0.003404	0	1	79	0	5	1	1
+FPLP01007948.153.1357 Bacteria;Chloroflexi;OLB14;metagenome	1	1	1065	1205	1159	1205	0.000000	0	1	44	2	2	1	1
+MAIC01000006.1.1254 Bacteria;Bacteroidota;Bacteroidia;Flavobacteriales;Weeksellaceae;Elizabethkingia;Elizabethkingia genomosp. 4	2	2	1881	1256	1158	2512	0.000010	0	2	180	17	12	2	2
+FPLP01006833.12.1328 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;Saprospiraceae;uncultured;metagenome	1	1	1299	1317	1309	1317	0.000000	0	1	8	0	0	1	1
+FPLP01011035.1.1438 Eukaryota;SAR;Alveolata;Ciliophora;Intramacronucleata;Conthreep;Prostomatea;Prorodon;metagenome	4	4	4584	1439	1409	5324	0.200704	0	4	153	46	65	4	4
+FPLP01000425.1.1335 Eukaryota;SAR;Alveolata;Ciliophora;Intramacronucleata;Conthreep;Oligohymenophorea;Peritrichia;Telotrochidium;metagenome	4	4	5119	1336	1318	5344	0.000009	0	4	64	13	5	4	4
+FPLP01001109.10.1215 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Rhodocyclaceae;Candidatus Accumulibacter;metagenome	20	20	22882	1206	1189	24120	0.000000	0	20	367	35	42	20	20
+FPLP01003533.6.1424 Bacteria;Proteobacteria;Alphaproteobacteria;Micavibrionales;Micavibrionaceae;uncultured;metagenome	1	1	1398	1419	1410	1419	0.000000	0	1	9	0	0	1	1
+FPLP01004443.14.1281 Bacteria;Proteobacteria;Gammaproteobacteria;Pseudomonadales;Moraxellaceae;[Agitococcus] lubricus group;metagenome	3	3	2215	1269	1216	2538	0.000002	0	2	101	6	5	2	2
+FPLP01004556.13.1255 Bacteria;Proteobacteria;Gammaproteobacteria;Cellvibrionales;Spongiibacteraceae;BD1-7 clade;metagenome	2	2	2480	1243	1242	2486	0.000000	0	2	4	2	0	2	2
+FPLP01005064.14.1394 Bacteria;Patescibacteria;Saccharimonadia;Saccharimonadales;metagenome	4	4	2723	1381	1373	2762	0.000000	0	2	17	0	0	2	2
+FPLP01008974.14.1242 Bacteria;Proteobacteria;Gammaproteobacteria;Burkholderiales;Rhodocyclaceae;Thauera;metagenome	11	11	12070	1229	1222	12290	0.000000	0	10	71	11	9	10	10
+FPLP01012877.94.1300 Bacteria;Chloroflexi;Anaerolineae;Ardenticatenales;uncultured;metagenome	1	1	1162	1208	1191	1208	0.000001	0	1	16	1	0	1	1
+FPLS01031366.1.1219 Bacteria;Planctomycetota;Planctomycetes;Pirellulales;Pirellulaceae;Pir4 lineage;metagenome	1	1	1190	1217	1208	1217	0.001638	0	1	9	0	2	1	1
+LVJQ01001176.1.1277 Bacteria;Proteobacteria;Gammaproteobacteria;Xanthomonadales;Rhodanobacteraceae;Rhodanobacter;Rhodanobacter sp. FW104-R5	5	5	1851	1277	1232	2178	0.207745	0	2	105	4	3	2	2
+FPLP01006956.1.1285 Bacteria;Bacteroidota;Bacteroidia;Chitinophagales;Saprospiraceae;uncultured;metagenome	1	1	1247	1288	1272	1288	0.000005	0	1	13	3	0	1	1
+MEDZ01000053.59.1587 Bacteria;Gemmatimonadota;Gemmatimonadetes;Gemmatimonadales;Gemmatimonadaceae;uncultured;Gemmatimonadetes bacterium SCN 70-22	4	4	5764	1529	1502	6116	0.000000	0	4	113	7	4	4	4
+MHLU01000031.963.2524 Bacteria;Patescibacteria;Parcubacteria;Candidatus Lloydbacteria;Candidatus Lloydbacteria bacterium RIFOXYC12_FULL_46_25	1	1	602	1769	1342	1769	0.017562	0	1	193	234	27	1	1
+CXWK01037176.5832.7037 Bacteria;Campilobacterota;Campylobacteria;Campylobacterales;Arcobacteraceae;Arcobacter;wastewater metagenome	1	1	1156	1202	1190	1202	0.003306	0	1	11	1	5	1	1
+MEWR01000005.28013.29541 Bacteria;Patescibacteria;Gracilibacteria;Candidatus Abawacabacteria;Candidatus Abawacabacteria bacterium RBG_16_42_10	2	2	1139	1365	1291	1365	0.095755	0	1	71	3	3	1	1

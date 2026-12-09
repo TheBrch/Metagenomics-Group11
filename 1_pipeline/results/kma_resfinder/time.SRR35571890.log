@@ -1,0 +1,23 @@
+	Command being timed: "kma -i results/fastplong/SRR35571890.fastplong.trim.fastq.gz -t_db /home/projects/co_23260/data/groups/group_11/databases/resfinder_db/ResFinder -o results/kma_resfinder/SRR35571890/SRR35571890 -ef -reassign -ont -t 8"
+	User time (seconds): 3574.22
+	System time (seconds): 167.34
+	Percent of CPU this job got: 473%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 13:10.15
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 90492
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 437809
+	Voluntary context switches: 51476514
+	Involuntary context switches: 3295064
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

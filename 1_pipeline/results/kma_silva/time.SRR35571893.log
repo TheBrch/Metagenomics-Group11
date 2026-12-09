@@ -1,0 +1,23 @@
+	Command being timed: "/home/people/berluk/bin/kma -i results/fastplong/SRR35571893.fastplong.trim.fastq.gz -t_db /home/projects/co_23260/data/databases/kma_silva_v138/Silva_20200116 -o results/kma_silva/SRR35571893/SRR35571893 -ef -reassign -ont -t 12 -mem_mode"
+	User time (seconds): 39987.72
+	System time (seconds): 111.82
+	Percent of CPU this job got: 1115%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 59:56.24
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 12815180
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1919682
+	Voluntary context switches: 13600265
+	Involuntary context switches: 883283
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

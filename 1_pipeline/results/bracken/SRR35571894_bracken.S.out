@@ -1,0 +1,1903 @@
+name	taxonomy_id	taxonomy_lvl	kraken_assigned_reads	added_reads	new_est_reads	fraction_total_reads
+Acidovorax carolinensis	553814	S	1518	1578	3096	0.01518
+Acidovorax sp. KKS102	358220	S	975	634	1609	0.00789
+Acidovorax sp. RAC01	1842533	S	804	1620	2424	0.01189
+Acidovorax sp. T1	1858609	S	576	3951	4527	0.02220
+Acidovorax avenae	80867	S	536	108	644	0.00316
+Acidovorax sp. JS42	232721	S	469	5137	5606	0.02749
+Acidovorax citrulli	80869	S	169	62	231	0.00113
+Acidovorax cattleyae	80868	S	154	30	184	0.00090
+Acidovorax ebreus	721785	S	120	586	706	0.00346
+Variovorax paradoxus	34073	S	947	128	1075	0.00527
+Variovorax sp. HW608	1034889	S	595	48	643	0.00315
+Variovorax boronicumulans	436515	S	314	96	410	0.00201
+Variovorax sp. PMC12	2126319	S	307	87	394	0.00193
+Variovorax sp. PAMC 28711	1795631	S	203	17	220	0.00108
+Ramlibacter tataouinensis	94132	S	1562	135	1697	0.00832
+Hydrogenophaga sp. PBC	795665	S	485	1332	1817	0.00891
+Hydrogenophaga sp. RAC07	1842537	S	417	33	450	0.00221
+Hydrogenophaga crassostreae	1763535	S	208	8	216	0.00106
+Rhodoferax koreense	1842727	S	372	327	699	0.00343
+Rhodoferax saidenbachensis	1484693	S	188	11	199	0.00098
+Rhodoferax ferrireducens	192843	S	144	7	151	0.00074
+Rhodoferax antarcticus	81479	S	119	7	126	0.00062
+Comamonas testosteroni	285	S	239	173	412	0.00202
+Comamonas serinivorans	1082851	S	196	32	228	0.00112
+Comamonas aquatica	225991	S	151	28	179	0.00088
+Comamonas kerstersii	225992	S	78	86	164	0.00080
+Alicycliphilus denitrificans	179636	S	626	1538	2164	0.01061
+Melaminivora sp. SC2-9	2109913	S	317	514	831	0.00407
+Melaminivora sp. SC2-7	2116657	S	254	41	295	0.00145
+Polaromonas naphthalenivorans	216465	S	269	27	296	0.00145
+Polaromonas sp. JS666	296591	S	228	9	237	0.00116
+Ottowia oryzae	2109914	S	384	69	453	0.00222
+Ottowia sp. oral taxon 894	1658672	S	95	5	100	0.00049
+Delftia tsuruhatensis	180282	S	110	240	350	0.00172
+Delftia acidovorans	80866	S	60	144	204	0.00100
+Delftia sp. Cs1-4	742013	S	54	94	148	0.00073
+Delftia sp. HK171	1920191	S	22	41	63	0.00031
+Simplicispira suum	2109915	S	404	301	705	0.00346
+Comamonadaceae bacterium B1	1458426	S	206	69	275	0.00135
+Comamonadaceae bacterium A1	1458425	S	152	61	213	0.00104
+Verminephrobacter eiseniae	364317	S	231	5	236	0.00116
+Limnohabitans sp. 63ED37-2	1678128	S	142	12	154	0.00076
+Limnohabitans sp. 103DPR2	1678129	S	55	3	58	0.00028
+Curvibacter sp. AEP1-3	1844971	S	146	6	152	0.00075
+Candidatus Symbiobacter mobilis	1436290	S	80	0	80	0.00039
+Diaphorobacter polyhydroxybutyrativorans	1546149	S	73	302	375	0.00184
+Burkholderia cenocepacia	95486	S	149	422	571	0.00280
+Burkholderia ubonensis	101571	S	136	124	260	0.00127
+Burkholderia cepacia	292	S	127	159	286	0.00140
+Burkholderia multivorans	87883	S	120	95	215	0.00105
+Burkholderia stagnalis	1503054	S	67	23	90	0.00044
+Burkholderia contaminans	488447	S	58	37	95	0.00047
+Burkholderia stabilis	95485	S	49	44	93	0.00046
+Burkholderia territorii	1503055	S	47	28	75	0.00037
+Burkholderia lata	482957	S	46	26	72	0.00035
+Burkholderia ambifaria	152480	S	45	27	72	0.00035
+Burkholderia pyrrocinia	60550	S	41	29	70	0.00034
+Burkholderia vietnamiensis	60552	S	40	262	302	0.00148
+Burkholderia metallica	488729	S	31	17	48	0.00024
+[Pseudomonas] mesoacidophila	265293	S	30	13	43	0.00021
+Burkholderia seminalis	488731	S	30	17	47	0.00023
+Burkholderia sp. NRF60-BP8	1637853	S	24	15	39	0.00019
+Burkholderia anthina	179879	S	23	15	38	0.00019
+Burkholderia diffusa	488732	S	23	13	36	0.00018
+Burkholderia sp. LA-2-3-30-S1-D2	1637862	S	18	10	28	0.00014
+Burkholderia sp. MSMB0856	1637869	S	16	11	27	0.00013
+Burkholderia pseudomultivorans	1207504	S	15	20	35	0.00017
+Burkholderia pseudomallei	28450	S	96	357	453	0.00222
+Burkholderia thailandensis	57975	S	52	54	106	0.00052
+Burkholderia sp. BDU6	1385591	S	32	9	41	0.00020
+Burkholderia sp. BDU8	1385592	S	27	7	34	0.00017
+Burkholderia oklahomensis	342113	S	25	8	33	0.00016
+Burkholderia gladioli	28095	S	218	50	268	0.00131
+Burkholderia insecticola	758793	S	112	8	120	0.00059
+Burkholderia glumae	337	S	78	34	112	0.00055
+Burkholderia sp. CCGE1002	640511	S	63	10	73	0.00036
+Burkholderia sp. Bp7605	1740163	S	62	8	70	0.00034
+Burkholderia sp. JP2-270	2217913	S	46	52	98	0.00048
+Burkholderia sp. IDO3	1705310	S	45	44	89	0.00044
+Burkholderia sp. OLGA172	1804984	S	44	13	57	0.00028
+Burkholderia sp. CCGE1003	640512	S	39	7	46	0.00023
+Burkholderia sp. KK1	1855726	S	25	30	55	0.00027
+Burkholderia sp. PAMC 26561	1795043	S	21	27	48	0.00024
+Burkholderia sp. CCGE1001	640510	S	20	121	141	0.00069
+Burkholderia sp. YI23	1097668	S	19	56	75	0.00037
+Burkholderia sp. PAMC 28687	1795874	S	13	24	37	0.00018
+Burkholderia sp. RPE67	758796	S	12	31	43	0.00021
+Burkholderia sp. HB1	1678678	S	10	60	70	0.00034
+Cupriavidus taiwanensis	164546	S	583	172	755	0.00370
+Cupriavidus necator	106590	S	270	131	401	0.00197
+Cupriavidus basilensis	68895	S	178	21	199	0.00098
+Cupriavidus gilardii	82541	S	166	103	269	0.00132
+Cupriavidus metallidurans	119219	S	135	356	491	0.00241
+Cupriavidus oxalaticus	96344	S	102	24	126	0.00062
+Cupriavidus pinatubonensis	248026	S	102	67	169	0.00083
+Cupriavidus nantongensis	1796606	S	43	130	173	0.00085
+Cupriavidus sp. USMAA2-4	876364	S	38	323	361	0.00177
+Cupriavidus sp. USMAA1020	367825	S	18	128	146	0.00072
+Paraburkholderia phymatum	148447	S	71	20	91	0.00045
+Paraburkholderia xenovorans	36873	S	64	114	178	0.00087
+Paraburkholderia sp. SOS3	1926494	S	63	3	66	0.00032
+Paraburkholderia aromaticivorans	2026199	S	62	42	104	0.00051
+Paraburkholderia rhizoxinica	412963	S	59	4	63	0.00031
+Paraburkholderia caribensis	75105	S	57	16	73	0.00036
+Paraburkholderia sprentiae	948107	S	52	7	59	0.00029
+Paraburkholderia caledonica	134536	S	45	8	53	0.00026
+Paraburkholderia hospita	169430	S	40	23	63	0.00031
+Paraburkholderia terricola	169427	S	35	7	42	0.00021
+Paraburkholderia phytofirmans	261302	S	32	12	44	0.00022
+Paraburkholderia caffeinilytica	1761016	S	31	7	38	0.00019
+Paraburkholderia fungorum	134537	S	29	7	36	0.00018
+Paraburkholderia graminis	60548	S	24	136	160	0.00078
+Paraburkholderia terrae	311230	S	23	17	40	0.00020
+Paraburkholderia phenoliruptrix	252970	S	17	109	126	0.00062
+Ralstonia solanacearum	305	S	234	223	457	0.00224
+Ralstonia mannitolilytica	105219	S	100	137	237	0.00116
+Ralstonia insidiosa	190721	S	98	102	200	0.00098
+Ralstonia pickettii	329	S	97	135	232	0.00114
+Pandoraea thiooxydans	445709	S	111	6	117	0.00057
+Pandoraea pnomenusa	93220	S	93	76	169	0.00083
+Pandoraea pulmonicola	93221	S	58	10	68	0.00033
+Pandoraea norimbergensis	93219	S	55	6	61	0.00030
+Pandoraea vervacti	656178	S	47	15	62	0.00030
+Pandoraea faecigallinarum	656179	S	44	12	56	0.00027
+Pandoraea sputorum	93222	S	37	16	53	0.00026
+Pandoraea apista	93218	S	34	23	57	0.00028
+Pandoraea oxalativorans	573737	S	30	16	46	0.00023
+Polynucleobacter necessarius	576610	S	44	8	52	0.00025
+Polynucleobacter difficilis	556054	S	12	3	15	0.00007
+Polynucleobacter duraquae	1835254	S	11	4	15	0.00007
+Paucimonas lemoignei	29443	S	24	13	37	0.00018
+Hydromonas sp. F02	2268024	S	12	0	12	0.00006
+Rubrivivax gelatinosus	28068	S	2247	587	2834	0.01390
+Leptothrix cholodnii	34029	S	944	172	1116	0.00547
+Methylibium petroleiphilum	105560	S	738	349	1087	0.00533
+Thiomonas intermedia	926	S	166	27	193	0.00095
+Thiomonas sp. X19	1050370	S	139	12	151	0.00074
+Thiomonas arsenitoxydans	426114	S	111	40	151	0.00074
+Rhizobacter gummiphilus	946333	S	450	69	519	0.00254
+Mitsuaria sp. 7	1658665	S	348	56	404	0.00198
+Aquabacterium olei	1296669	S	297	90	387	0.00190
+Paucibacter sp. KCTC 42545	1768242	S	245	53	298	0.00146
+Roseateles depolymerans	76731	S	214	47	261	0.00128
+Burkholderiales bacterium JOSHI_001	864051	S	1187	64	1251	0.00613
+Burkholderiales bacterium GJ-E10	1469502	S	75	1	76	0.00037
+[Polyangium] brachysporum	413882	S	227	19	246	0.00121
+Bordetella genomosp. 13	463040	S	99	105	204	0.00100
+Bordetella petrii	94624	S	81	178	259	0.00127
+Bordetella bronchialis	463025	S	78	8	86	0.00042
+Bordetella sp. N	1746199	S	72	4	76	0.00037
+Bordetella sp. H567	1697043	S	72	5	77	0.00038
+Bordetella trematum	123899	S	68	26	94	0.00046
+Bordetella flabilis	463014	S	66	4	70	0.00034
+Bordetella genomosp. 8	1416806	S	62	4	66	0.00032
+Bordetella hinzii	103855	S	54	18	72	0.00035
+Bordetella genomosp. 9	1416803	S	53	12	65	0.00032
+Bordetella bronchiseptica	518	S	43	158	201	0.00099
+Bordetella pseudohinzii	1331258	S	38	10	48	0.00024
+Bordetella avium	521	S	32	2	34	0.00017
+Bordetella parapertussis	519	S	25	136	161	0.00079
+Bordetella holmesii	35814	S	24	3	27	0.00013
+Bordetella sp. HZ20	2163011	S	14	4	18	0.00009
+Bordetella genomosp. 6	463024	S	11	17	28	0.00014
+Achromobacter xylosoxidans	85698	S	196	358	554	0.00272
+Achromobacter spanius	217203	S	95	43	138	0.00068
+Achromobacter sp. AONIH1	1758194	S	83	165	248	0.00122
+Achromobacter denitrificans	32002	S	74	135	209	0.00102
+Achromobacter insolitus	217204	S	73	26	99	0.00049
+Achromobacter sp. MFA1 R4	1881016	S	59	9	68	0.00033
+Achromobacter sp. B7	2282475	S	39	4	43	0.00021
+Castellaniella defragrans	75697	S	102	36	138	0.00068
+Orrella dioscoreae	1851544	S	77	17	94	0.00046
+Alcaligenes faecalis	511	S	33	22	55	0.00027
+Advenella mimigardefordensis	302406	S	21	0	21	0.00010
+Advenella kashmirensis	310575	S	17	0	17	0.00008
+Pusillimonas sp. T7-7	1007105	S	12	2	14	0.00007
+Massilia putida	1141883	S	132	54	186	0.00091
+Massilia timonae	47229	S	109	15	124	0.00061
+Massilia sp. WG5	1707785	S	107	54	161	0.00079
+Massilia sp. YMA4	1593482	S	101	30	131	0.00064
+Massilia violaceinigra	2045208	S	99	8	107	0.00052
+Massilia armeniaca	2072590	S	99	30	129	0.00063
+Massilia sp. NR 4-1	1678028	S	75	10	85	0.00042
+Herbaspirillum frisingense	92645	S	76	17	93	0.00046
+Herbaspirillum seropedicae	964	S	67	20	87	0.00043
+Herbaspirillum hiltneri	341045	S	64	6	70	0.00034
+Herbaspirillum sp. meg3	2025949	S	53	6	59	0.00029
+Herbaspirillum rubrisubalbicans	80842	S	45	11	56	0.00027
+Janthinobacterium sp. 1_2014MBL_MicDiv	1644131	S	72	30	102	0.00050
+Janthinobacterium agaricidamnosum	55508	S	61	2	63	0.00031
+Janthinobacterium sp. Marseille	375286	S	52	35	87	0.00043
+Janthinobacterium sp. LM6	1938606	S	33	17	50	0.00025
+Janthinobacterium svalbardensis	368607	S	28	11	39	0.00019
+Janthinobacterium sp. B9-8	1236179	S	17	2	19	0.00009
+Collimonas fungivorans	158899	S	83	9	92	0.00045
+Collimonas pratensis	279113	S	69	10	79	0.00039
+Collimonas arenae	279058	S	55	6	61	0.00030
+Herminiimonas arsenicoxydans	204773	S	28	42	70	0.00034
+Herminiimonas arsenitoxidans	1809410	S	14	3	17	0.00008
+Oxalobacter formigenes	847	S	11	0	11	0.00005
+Sutterella sp. 6FBBBH3	2259134	S	20	0	20	0.00010
+Thauera sp. MZ1T	85643	S	2087	1410	3497	0.01715
+Thauera sp. K11	2005884	S	581	528	1109	0.00544
+Thauera humireducens	1134435	S	293	176	469	0.00230
+Thauera aromatica	59405	S	207	287	494	0.00242
+Thauera chlorobenzoica	96773	S	147	72	219	0.00107
+Thauera hydrothermalis	2184083	S	18	83	101	0.00050
+Azoarcus sp. CIB	198107	S	388	25	413	0.00203
+Azoarcus sp. KH32C	748247	S	338	15	353	0.00173
+Azoarcus communis	41977	S	300	148	448	0.00220
+Azoarcus sp. SY39	2067960	S	150	76	226	0.00111
+Azoarcus sp. BH72	62928	S	33	122	155	0.00076
+Azoarcus olearius	418699	S	30	108	138	0.00068
+Zoogloeaceae bacteirum Par-f-2	2080469	S	20	116	136	0.00067
+Dechloromonas aromatica	259537	S	845	49	894	0.00438
+Dechloromonas sp. HYN0024	2231055	S	599	40	639	0.00313
+Azospira oryzae	146939	S	374	105	479	0.00235
+Aromatoleum aromaticum	551760	S	170	12	182	0.00089
+Rhodocyclaceae bacterium	1898103	S	27	111	138	0.00068
+Candidatus Accumulibacter phosphatis	327160	S	3495	78	3573	0.01752
+Betaproteobacteria bacterium GR16-43	1904640	S	416	5	421	0.00206
+Sulfuritalea hydrogenivorans	748811	S	2142	68	2210	0.01084
+Methyloversatilis sp. RAC08	1842540	S	177	9	186	0.00091
+Nitrosomonas sp. Is79A3	261292	S	117	4	121	0.00059
+Nitrosomonas ureae	44577	S	97	13	110	0.00054
+Nitrosomonas sp. AL212	153948	S	42	13	55	0.00027
+Nitrosomonas europaea	915	S	38	4	42	0.00021
+Nitrosomonas communis	44574	S	30	0	30	0.00015
+Nitrosomonas eutropha	916	S	20	13	33	0.00016
+Nitrosospira briensis	35799	S	14	2	16	0.00008
+Sideroxydans lithotrophicus	63745	S	65	3	68	0.00033
+Sulfuricella denitrificans	649841	S	50	1	51	0.00025
+Ferriphaselus amnicola	1188319	S	42	3	45	0.00022
+Gallionella capsiferriformans	370405	S	31	2	33	0.00016
+Sulfuriferula sp. AH1	1985873	S	16	3	19	0.00009
+Candidatus Methylopumilus planktonicus	1581557	S	25	1	26	0.00013
+Methylotenera versatilis	1055487	S	12	2	14	0.00007
+Methylobacillus flagellatus	405	S	20	5	25	0.00012
+Methylophilus sp. TWE2	1662285	S	16	0	16	0.00008
+Thiobacillus denitrificans	36861	S	91	8	99	0.00049
+Chromobacterium sp. ATCC 53434	2059672	S	49	22	71	0.00035
+Chromobacterium violaceum	536	S	48	45	93	0.00046
+Chromobacterium vaccinii	1108595	S	45	32	77	0.00038
+Chromobacterium rhizoryzae	1778675	S	38	5	43	0.00021
+Laribacter hongkongensis	168471	S	75	102	177	0.00087
+Jeongeupia sp. USM3	1906741	S	69	5	74	0.00036
+Pseudogulbenkiania sp. NH8B	748280	S	45	7	52	0.00025
+Aquaspirillum sp. LM1	1938604	S	41	3	44	0.00022
+Vogesella sp. LIG4	1192162	S	36	4	40	0.00020
+Microvirgula aerodenitrificans	57480	S	29	3	32	0.00016
+Aquitalea magnusonii	332411	S	27	3	30	0.00015
+Neisseria sp. KEM232	655307	S	13	11	24	0.00012
+Neisseria elongata	495	S	12	32	44	0.00022
+Neisseria sp. 10022	1853276	S	12	6	18	0.00009
+Crenobacter sp. K1W11S-77	2290923	S	62	8	70	0.00034
+Vitreoscilla filiformis	63	S	39	3	42	0.00021
+Pseudomonas aeruginosa	287	S	464	1422	1886	0.00925
+Pseudomonas mendocina	300	S	123	52	175	0.00086
+Pseudomonas alcaligenes	43263	S	113	14	127	0.00062
+Pseudomonas furukawaii	1149133	S	81	29	110	0.00054
+Pseudomonas citronellolis	53408	S	83	32	115	0.00056
+Pseudomonas resinovorans	53412	S	68	14	82	0.00040
+Pseudomonas fluorescens	294	S	202	286	488	0.00239
+Pseudomonas protegens	380021	S	45	16	61	0.00030
+Pseudomonas trivialis	200450	S	29	13	42	0.00021
+Pseudomonas azotoformans	47878	S	25	16	41	0.00020
+Pseudomonas poae	200451	S	22	11	33	0.00016
+Pseudomonas mucidolens	46679	S	20	4	24	0.00012
+Pseudomonas tolaasii	29442	S	18	4	22	0.00011
+Pseudomonas orientalis	76758	S	17	7	24	0.00012
+Pseudomonas corrugata	47879	S	16	4	20	0.00010
+Pseudomonas rhodesiae	76760	S	14	26	40	0.00020
+Pseudomonas mediterranea	183795	S	13	4	17	0.00008
+Pseudomonas mandelii	75612	S	13	11	24	0.00012
+Pseudomonas brenneri	129817	S	12	5	17	0.00008
+Pseudomonas synxantha	47883	S	12	15	27	0.00013
+Pseudomonas extremorientalis	169669	S	10	7	17	0.00008
+Pseudomonas putida	303	S	260	345	605	0.00297
+Pseudomonas monteilii	76759	S	39	13	52	0.00025
+Pseudomonas oryzihabitans	47885	S	33	4	37	0.00018
+Pseudomonas fulva	47880	S	29	3	32	0.00016
+Pseudomonas plecoglossicida	70775	S	24	47	71	0.00035
+Pseudomonas mosselii	78327	S	10	32	42	0.00021
+Pseudomonas stutzeri	316	S	234	155	389	0.00191
+Pseudomonas balearica	74829	S	47	49	96	0.00047
+Pseudomonas xanthomarina	271420	S	19	3	22	0.00011
+Pseudomonas syringae	317	S	73	150	223	0.00109
+Pseudomonas viridiflava	33069	S	16	3	19	0.00009
+Pseudomonas cichorii	36746	S	16	2	18	0.00009
+Pseudomonas chlororaphis	587753	S	87	68	155	0.00076
+Pseudomonas taetrolens	47884	S	14	3	17	0.00008
+Pseudomonas fragi	296	S	13	49	62	0.00030
+Pseudomonas oryzae	1392877	S	97	23	120	0.00059
+Pseudomonas guangdongensis	1245526	S	74	17	91	0.00045
+Pseudomonas knackmussii	65741	S	67	114	181	0.00089
+Pseudomonas parafulva	157782	S	58	15	73	0.00036
+Pseudomonas sp. K2W31S-8	2320867	S	53	7	60	0.00029
+Pseudomonas psychrotolerans	237610	S	52	6	58	0.00028
+Pseudomonas sp. ATCC 13867	1294143	S	52	11	63	0.00031
+Pseudomonas sp. TCU-HL1	1856685	S	52	6	58	0.00028
+Pseudomonas pohangensis	364197	S	40	2	42	0.00021
+Pseudomonas koreensis	198620	S	36	26	62	0.00030
+Pseudomonas sp. StFLB209	1028989	S	35	13	48	0.00024
+Pseudomonas sabulinigri	472181	S	34	2	36	0.00018
+Pseudomonas cremoricolorata	157783	S	32	6	38	0.00019
+Pseudomonas sp. S-6-2	1931241	S	32	2	34	0.00017
+Pseudomonas umsongensis	198618	S	31	8	39	0.00019
+Pseudomonas xinjiangensis	487184	S	29	1	30	0.00015
+Pseudomonas moraviensis	321662	S	29	20	49	0.00024
+Pseudomonas saudiphocaensis	1499686	S	28	16	44	0.00022
+Pseudomonas sp. CC6-YY-74	1930532	S	28	3	31	0.00015
+Pseudomonas litoralis	797277	S	27	4	31	0.00015
+Pseudomonas sp. S09G 359	2054919	S	27	11	38	0.00019
+Pseudomonas reinekei	395598	S	26	7	33	0.00016
+Pseudomonas sp. R2A2	2213057	S	25	12	37	0.00018
+Pseudomonas frederiksbergensis	104087	S	23	14	37	0.00018
+Pseudomonas salegens	1434072	S	23	1	24	0.00012
+Pseudomonas antarctica	219572	S	22	9	31	0.00015
+Pseudomonas sp. HLS-6	2049589	S	21	15	36	0.00018
+Pseudomonas silesiensis	1853130	S	21	6	27	0.00013
+Pseudomonas brassicacearum	930166	S	21	168	189	0.00093
+Pseudomonas rhizosphaerae	216142	S	20	3	23	0.00011
+Pseudomonas alkylphenolica	237609	S	19	6	25	0.00012
+Pseudomonas sp. 31-12	2201356	S	18	8	26	0.00013
+Pseudomonas sp. URMO17WK12:I11	1283291	S	18	38	56	0.00027
+Pseudomonas entomophila	312306	S	18	5	23	0.00011
+Pseudomonas sp. UW4	1207075	S	17	6	23	0.00011
+Pseudomonas sp. 02C 26	2054914	S	16	2	18	0.00009
+Pseudomonas lini	163011	S	15	5	20	0.00010
+Pseudomonas arsenicoxydans	702115	S	14	4	18	0.00009
+Pseudomonas alcaliphila	101564	S	14	26	40	0.00020
+Pseudomonas sp. LPH1	1898684	S	13	8	21	0.00010
+Pseudomonas agarici	46677	S	13	0	13	0.00006
+Pseudomonas vancouverensis	95300	S	13	3	16	0.00008
+Pseudomonas extremaustralis	359110	S	13	5	18	0.00009
+Pseudomonas sp. 09C 129	2054915	S	13	25	38	0.00019
+Pseudomonas thivervalensis	86265	S	12	6	18	0.00009
+Pseudomonas sp. phDV1	253237	S	12	82	94	0.00046
+Pseudomonas sp. MT-1	150396	S	12	31	43	0.00021
+Pseudomonas versuta	1788301	S	12	3	15	0.00007
+Pseudomonas psychrophila	122355	S	12	3	15	0.00007
+Pseudomonas sp. LAB-08	143813	S	11	3	14	0.00007
+Pseudomonas sp. Z003-0.4C(8344-21)	1855380	S	11	15	26	0.00013
+Pseudomonas sp. CCOS 191	1649877	S	11	10	21	0.00010
+Pseudomonas kribbensis	1628086	S	11	5	16	0.00008
+Pseudomonas sp. St29	1500687	S	11	46	57	0.00028
+Pseudomonas palleroniana	191390	S	11	2	13	0.00006
+Pseudomonas prosekii	1148509	S	10	2	12	0.00006
+Azotobacter chroococcum	353	S	69	22	91	0.00045
+Azotobacter vinelandii	354	S	25	0	25	0.00012
+Oblitimonas alkaliphila	1697053	S	10	3	13	0.00006
+Acinetobacter baumannii	470	S	40	265	305	0.00150
+Acinetobacter pittii	48296	S	16	42	58	0.00028
+Acinetobacter johnsonii	40214	S	35	112	147	0.00072
+Acinetobacter junii	40215	S	25	10	35	0.00017
+Acinetobacter sp. SWBY1	2079596	S	25	23	48	0.00024
+Acinetobacter lwoffii	28090	S	23	43	66	0.00032
+Acinetobacter sp. WCHA45	2004644	S	22	21	43	0.00021
+Acinetobacter sp. ACNIH2	1758189	S	20	13	33	0.00016
+Acinetobacter equi	1324350	S	20	1	21	0.00010
+Acinetobacter haemolyticus	29430	S	18	4	22	0.00011
+Acinetobacter venetianus	52133	S	14	3	17	0.00008
+Acinetobacter bereziniae	106648	S	14	0	14	0.00007
+Acinetobacter sp. ADP1	62977	S	14	0	14	0.00007
+Acinetobacter sp. WCHAc010034	1879049	S	13	7	20	0.00010
+Acinetobacter defluvii	1871111	S	13	29	42	0.00021
+Acinetobacter sp. TTH0-4	1646498	S	12	2	14	0.00007
+Acinetobacter wuhouensis	1879050	S	10	6	16	0.00008
+Moraxella osloensis	34062	S	128	16	144	0.00071
+Moraxella bovis	476	S	13	5	18	0.00009
+Psychrobacter sp. P11F6	1699621	S	15	4	19	0.00009
+Psychrobacter sp. P11G3	1699623	S	11	3	14	0.00007
+Psychrobacter urativorans	45610	S	10	1	11	0.00005
+Psychrobacter arcticus	334543	S	10	2	12	0.00006
+Moraxellaceae bacterium HYN0046	2283318	S	18	0	18	0.00009
+Stenotrophomonas maltophilia	40324	S	317	371	688	0.00337
+Stenotrophomonas sp. ESTM1D_MKCIP4_1	2072414	S	37	12	49	0.00024
+Stenotrophomonas sp. SAU14A_NAIMI4_5	2072413	S	25	13	38	0.00019
+Stenotrophomonas sp. ZAC14D2_NAIMI4_7	2072405	S	18	16	34	0.00017
+Stenotrophomonas sp. YAU14D1_LEIMI4_1	2072407	S	12	19	31	0.00015
+Stenotrophomonas sp. ZAC14A_NAIMI4_1	2072412	S	12	22	34	0.00017
+Stenotrophomonas acidaminiphila	128780	S	147	139	286	0.00140
+Stenotrophomonas rhizophila	216778	S	96	21	117	0.00057
+Stenotrophomonas sp. LM091	1904944	S	39	27	66	0.00032
+Stenotrophomonas sp. G4	2303750	S	25	43	68	0.00033
+Stenotrophomonas sp. Pemsol	2040586	S	21	22	43	0.00021
+Stenotrophomonas sp. MYb57	1827305	S	12	20	32	0.00016
+Lysobacter enzymogenes	69	S	218	90	308	0.00151
+Lysobacter sp. TY2-98	2290922	S	151	23	174	0.00085
+Lysobacter capsici	435897	S	116	42	158	0.00077
+Lysobacter maris	1605891	S	113	18	131	0.00064
+Lysobacter antibioticus	84531	S	108	33	141	0.00069
+Lysobacter gummosus	262324	S	85	34	119	0.00058
+Xanthomonas translucens	343	S	122	24	146	0.00072
+Xanthomonas campestris	339	S	111	33	144	0.00071
+Xanthomonas sacchari	56458	S	83	28	111	0.00054
+Xanthomonas vesicatoria	56460	S	57	66	123	0.00060
+Xanthomonas oryzae	347	S	52	7	59	0.00029
+Xanthomonas albilineans	29447	S	48	4	52	0.00025
+Xanthomonas citri	346	S	47	186	233	0.00114
+Xanthomonas phaseoli	1985254	S	26	8	34	0.00017
+Xanthomonas cassavae	56450	S	24	4	28	0.00014
+Xanthomonas fragariae	48664	S	24	7	31	0.00015
+Xanthomonas vasicola	56459	S	20	3	23	0.00011
+Xanthomonas euvesicatoria	456327	S	17	56	73	0.00036
+Xanthomonas arboricola	56448	S	10	3	13	0.00006
+Pseudoxanthomonas suwonensis	314722	S	175	53	228	0.00112
+Pseudoxanthomonas spadix	415229	S	58	39	97	0.00048
+Luteimonas sp. 83-4	2172536	S	87	14	101	0.00050
+Luteimonas sp. JM171	1896164	S	66	8	74	0.00036
+Luteimonas sp. 100111	2006110	S	56	7	63	0.00031
+Xylella fastidiosa	2371	S	20	6	26	0.00013
+Dyella japonica	231455	S	111	37	148	0.00073
+Dyella thiooxydans	445710	S	88	25	113	0.00055
+Dyella jiangningensis	1379159	S	61	15	76	0.00037
+Dokdonella koreensis	323415	S	276	36	312	0.00153
+Rhodanobacter denitrificans	666685	S	125	38	163	0.00080
+Ahniella affigens	2021234	S	99	2	101	0.00050
+Luteibacter rhizovicinus	242606	S	43	4	47	0.00023
+Frateuria aurantia	81475	S	39	9	48	0.00024
+Enterobacter cloacae	550	S	23	140	163	0.00080
+Klebsiella pneumoniae	573	S	33	296	329	0.00161
+Klebsiella michiganensis	1134687	S	16	84	100	0.00049
+Escherichia coli	562	S	63	291	354	0.00174
+Citrobacter freundii	546	S	11	72	83	0.00041
+Salmonella enterica	28901	S	51	2119	2170	0.01064
+Cronobacter muytjensii	413501	S	11	18	29	0.00014
+Cedecea neteri	158822	S	35	6	41	0.00020
+Pluralibacter gergoviae	61647	S	18	3	21	0.00010
+[Enterobacter] lignolyticus	1334193	S	15	1	16	0.00008
+Lelliottia amnigena	61646	S	10	0	10	0.00005
+Gibbsiella quercinecans	929813	S	12	0	12	0.00006
+Serratia marcescens	615	S	44	97	141	0.00069
+Serratia ficaria	61651	S	18	3	21	0.00010
+Serratia fonticola	47917	S	15	1	16	0.00008
+Serratia plymuthica	82996	S	12	4	16	0.00008
+Yersinia pseudotuberculosis	633	S	10	20	30	0.00015
+Yersinia enterocolitica	630	S	14	8	22	0.00011
+Candidatus Fukatsuia symbiotica	1878942	S	22	1	23	0.00011
+Pantoea vagans	470934	S	24	18	42	0.00021
+Pantoea sp. At-9b	592316	S	16	1	17	0.00008
+Pantoea gaviniae	665914	S	15	4	19	0.00009
+Pantoea alhagi	1891675	S	14	2	16	0.00008
+Pantoea ananatis	553	S	12	2	14	0.00007
+Pantoea rwandensis	1076550	S	10	2	12	0.00006
+Erwinia billingiae	182337	S	11	8	19	0.00009
+Buchnera aphidicola	9	S	38	4	42	0.00021
+Dickeya zeae	204042	S	33	36	69	0.00034
+Dickeya chrysanthemi	556	S	17	19	36	0.00018
+Pectobacterium carotovorum	554	S	16	17	33	0.00016
+Sodalis glossinidius	63612	S	12	10	22	0.00011
+Brenneria sp. EniD312	598467	S	19	3	22	0.00011
+Xenorhabdus bovienii	40576	S	12	3	15	0.00007
+Morganella morganii	582	S	15	25	40	0.00020
+Hafnia alvei	569	S	13	20	33	0.00016
+Thioalkalivibrio sulfidiphilus	1033854	S	63	56	119	0.00058
+Thioalkalivibrio nitratireducens	186931	S	61	17	78	0.00038
+Thioalkalivibrio versutus	106634	S	48	4	52	0.00025
+Thioalkalivibrio paradoxus	108010	S	35	10	45	0.00022
+Thioalkalivibrio sp. K90mix	396595	S	31	3	34	0.00017
+Acidihalobacter prosperus	160660	S	70	4	74	0.00036
+Acidihalobacter ferrooxidans	1765967	S	46	2	48	0.00024
+Halorhodospira halophila	1053	S	38	1	39	0.00019
+Alkalilimnicola ehrlichii	351052	S	39	2	41	0.00020
+Ectothiorhodospira sp. BSL-9	1442136	S	28	2	30	0.00015
+Spiribacter salinus	1335746	S	14	0	14	0.00007
+Spiribacter curvatus	1335757	S	11	0	11	0.00005
+Candidatus Thiodictyon syntrophicum	1166950	S	131	5	136	0.00067
+Allochromatium vinosum	1049	S	80	11	91	0.00045
+Marichromatium purpuratum	37487	S	73	11	84	0.00041
+Thioflavicoccus mobilis	80679	S	73	4	77	0.00038
+Thiocystis violascens	73141	S	62	2	64	0.00031
+Chromatiaceae bacterium 2141T.STBD.0c.01a	1978339	S	40	1	41	0.00020
+Nitrosococcus watsonii	473531	S	13	7	20	0.00010
+Halothiobacillus sp. LS2	1860122	S	27	0	27	0.00013
+Halothiobacillus neapolitanus	927	S	18	1	19	0.00009
+Wenzhouxiangella marina	1579979	S	45	1	46	0.00023
+Woeseia oceani	1548547	S	27	0	27	0.00013
+Halomonas sp. JS92-SW72	2306583	S	99	19	118	0.00058
+Halomonas beimenensis	475662	S	53	9	62	0.00030
+Halomonas aestuarii	1897729	S	41	6	47	0.00023
+Halomonas sp. 1513	1883416	S	35	4	39	0.00019
+Halomonas elongata	2746	S	23	2	25	0.00012
+Halomonas hydrothermalis	115561	S	22	12	34	0.00017
+Halomonas sp. SF2003	2136172	S	18	6	24	0.00012
+Halomonas subglaciescola	29571	S	17	2	19	0.00009
+Halomonas sp. KO116	1504981	S	15	55	70	0.00034
+Halomonas chromatireducens	507626	S	15	0	15	0.00007
+Halomonas huangheensis	1178482	S	12	1	13	0.00006
+Halotalea alkalilenta	376489	S	35	7	42	0.00021
+Kushneria marisflavi	157779	S	17	5	22	0.00011
+Salinicola tamaricis	1771309	S	24	2	26	0.00013
+Cobetia marina	28258	S	16	5	21	0.00010
+Chromohalobacter salexigens	158080	S	11	1	12	0.00006
+Alcanivorax sp. N3-2A	2014542	S	36	156	192	0.00094
+Alcanivorax pacificus	1306787	S	28	18	46	0.00023
+Alcanivorax dieselolei	285091	S	19	12	31	0.00015
+Alcanivorax xenomutans	1094342	S	16	19	35	0.00017
+Ketobacter alkanivorans	1917421	S	25	6	31	0.00015
+Marinomonas primoryensis	178399	S	11	1	12	0.00006
+Marinobacterium aestuarii	1821621	S	21	1	22	0.00011
+Thalassolituus oleivorans	187493	S	20	5	25	0.00012
+Bacterioplanes sanyensis	1249553	S	13	0	13	0.00006
+Saccharospirillum mangrovi	2161747	S	13	1	14	0.00007
+Gynuella sunshinyii	1445505	S	12	0	12	0.00006
+Hahella chejuensis	158327	S	32	1	33	0.00016
+Kangiella koreensis	261964	S	10	1	11	0.00005
+Marinobacter sp. Arc7-DN-1	2304594	S	22	2	24	0.00012
+Marinobacter sp. LV10R510-11A	1415568	S	18	0	18	0.00009
+Marinobacter sp. CP1	1671721	S	16	14	30	0.00015
+Marinobacter hydrocarbonoclasticus	2743	S	15	13	28	0.00014
+Marinobacter salarius	1420917	S	15	1	16	0.00008
+Marinobacter sp. LQ44	1749259	S	14	7	21	0.00010
+Marinobacter similis	1420916	S	12	0	12	0.00006
+Marinobacter salinus	1874317	S	11	1	12	0.00006
+Alteromonas macleodii	28108	S	21	37	58	0.00028
+Shewanella baltica	62322	S	29	34	63	0.00031
+Pseudoalteromonas spongiae	298657	S	16	15	31	0.00015
+Pseudoalteromonas aliena	247523	S	11	25	36	0.00018
+Colwellia beringensis	1967665	S	13	3	16	0.00008
+Colwellia sp. PAMC 21821	1816219	S	11	3	14	0.00007
+Ferrimonas balearica	44012	S	16	3	19	0.00009
+Aeromonas hydrophila	644	S	64	149	213	0.00104
+Aeromonas veronii	654	S	35	30	65	0.00032
+Aeromonas salmonicida	645	S	26	42	68	0.00033
+Aeromonas schubertii	652	S	26	5	31	0.00015
+Aeromonas sp. ASNIH3	1636608	S	24	329	353	0.00173
+Aeromonas sp. CA23	2033032	S	18	4	22	0.00011
+Aeromonas rivipollensis	948519	S	16	5	21	0.00010
+Aeromonas caviae	648	S	15	52	67	0.00033
+Aeromonas sp. ASNIH7	1920107	S	14	103	117	0.00057
+Aeromonas media	651	S	12	22	34	0.00017
+Aeromonas sp. ASNIH1	1636606	S	10	96	106	0.00052
+Aeromonas sp. ASNIH4	1636609	S	10	32	42	0.00021
+Zobellella denitrificans	347534	S	41	7	48	0.00024
+Tolumonas auensis	43948	S	23	6	29	0.00014
+Oceanisphaera profunda	1416627	S	13	2	15	0.00007
+Vibrio campbellii	680	S	17	9	26	0.00013
+Vibrio alginolyticus	663	S	14	9	23	0.00011
+Vibrio parahaemolyticus	670	S	13	6	19	0.00009
+Vibrio vulnificus	672	S	29	14	43	0.00021
+Vibrio mimicus	674	S	13	8	21	0.00010
+Vibrio tubiashii	29498	S	11	4	15	0.00007
+Vibrio furnissii	29494	S	11	3	14	0.00007
+Vibrio scophthalmi	45658	S	11	3	14	0.00007
+Vibrio nigripulchritudo	28173	S	10	0	10	0.00005
+Grimontia hollisae	673	S	14	2	16	0.00008
+Cellvibrio sp. PSBB006	1987723	S	26	3	29	0.00014
+Cellvibrio japonicus	155077	S	25	5	30	0.00015
+Cellvibrio sp. PSBB023	1945512	S	24	4	28	0.00014
+Saccharophagus degradans	86304	S	15	1	16	0.00008
+Agarilytica rhodophyticola	1737490	S	12	0	12	0.00006
+Congregibacter litoralis	393662	S	39	28	67	0.00033
+Halioglobus pacificus	930806	S	22	0	22	0.00011
+Halioglobus japonicus	930805	S	11	0	11	0.00005
+Microbulbifer thermotolerans	252514	S	26	2	28	0.00014
+Microbulbifer aggregans	1769779	S	19	2	21	0.00010
+Microbulbifer agarilyticus	260552	S	14	1	15	0.00007
+Zhongshania aliphaticivorans	1470434	S	19	1	20	0.00010
+Spongiibacter sp. IMCC21906	1620392	S	13	5	18	0.00009
+endosymbiont of unidentified scaly snail isolate Monju	1248727	S	57	1	58	0.00028
+gamma proteobacterium HdN1	83406	S	34	4	38	0.00019
+Gammaproteobacteria bacterium ESL0073	2070539	S	10	1	11	0.00005
+Thiohalobacter thiocyanaticus	585455	S	55	2	57	0.00028
+Candidatus Ruthia magnifica	386487	S	14	1	15	0.00007
+Sedimenticola thiotaurini	1543721	S	22	0	22	0.00011
+Thiolapillus brandeum	1076588	S	15	0	15	0.00007
+Pseudohongiella spirulinae	1249552	S	14	0	14	0.00007
+Methylomonas methanica	421	S	24	1	25	0.00012
+Methylomonas denitrificans	1538553	S	12	1	13	0.00006
+Methylomonas koyamae	702114	S	11	16	27	0.00013
+Methylomonas sp. DH-1	1727196	S	11	16	27	0.00013
+Methylocaldum marinum	1432792	S	53	6	59	0.00029
+Methylococcus capsulatus	414	S	42	6	48	0.00024
+Methylomicrobium album	39775	S	28	2	30	0.00015
+Methylovulum psychrotolerans	1704499	S	10	0	10	0.00005
+Solimonas sp. K1W22B-7	2303331	S	133	2	135	0.00066
+Steroidobacter denitrificans	465721	S	106	54	160	0.00078
+Pasteurella multocida	747	S	49	21	70	0.00034
+Haemophilus influenzae	727	S	12	13	25	0.00012
+Glaesserella parasuis	738	S	22	4	26	0.00013
+Aggregatibacter aphrophilus	732	S	16	4	20	0.00010
+Mannheimia haemolytica	75985	S	10	6	16	0.00008
+Gallibacterium anatis	750	S	10	2	12	0.00006
+Francisella noatunensis	657445	S	39	17	56	0.00027
+Methylophaga frappieri	754477	S	14	15	29	0.00014
+Methylophaga nitratireducenticrescens	754476	S	11	0	11	0.00005
+Beggiatoa leptomitoformis	288004	S	13	0	13	0.00006
+Sulfurifustis variabilis	1675686	S	90	1	91	0.00045
+Sulfuricaulis limicola	1620215	S	59	1	60	0.00029
+Acidiferrobacter sp. SPIII_3	1281578	S	21	0	21	0.00010
+Legionella pneumophila	446	S	49	9	58	0.00028
+Legionella longbeachae	450	S	14	1	15	0.00007
+Legionella fallonii	96230	S	12	0	12	0.00006
+Legionella spiritensis	452	S	10	0	10	0.00005
+Legionella anisa	28082	S	10	0	10	0.00005
+Coxiella burnetii	777	S	12	8	20	0.00010
+Immundisolibacter cernigliae	1810504	S	89	7	96	0.00047
+Salinisphaera sp. LB1	2183911	S	23	0	23	0.00011
+Bradyrhizobium erythrophlei	1437360	S	206	12	218	0.00107
+Bradyrhizobium sp. SK17	2057741	S	114	66	180	0.00088
+Bradyrhizobium diazoefficiens	1355477	S	102	69	171	0.00084
+Bradyrhizobium sp. BTAi1	288000	S	89	12	101	0.00050
+Bradyrhizobium icense	1274631	S	88	16	104	0.00051
+Bradyrhizobium oligotrophicum	44255	S	84	11	95	0.00047
+Bradyrhizobium sp. ORS 285	115808	S	78	14	92	0.00045
+Bradyrhizobium sp. ORS 278	114615	S	76	12	88	0.00043
+Bradyrhizobium sp. CCGE-LA001	1223566	S	74	8	82	0.00040
+Bradyrhizobium japonicum	375	S	73	102	175	0.00086
+Bradyrhizobium lablabi	722472	S	59	126	185	0.00091
+Bradyrhizobium sp. S23321	335659	S	58	9	67	0.00033
+Bradyrhizobium sp. 3 85S1MB	1404367	S	41	8	49	0.00024
+Bradyrhizobium ottawaense	931866	S	40	100	140	0.00069
+Bradyrhizobium sp. 2 39S1MB	1404768	S	34	7	41	0.00020
+Bradyrhizobium sp. G22	1839752	S	25	20	45	0.00022
+Bradyrhizobium sp. WSM471	319017	S	17	20	37	0.00018
+Bradyrhizobium sp.	376	S	14	18	32	0.00016
+Rhodopseudomonas palustris	1076	S	410	93	503	0.00247
+Bosea vaviloviae	1526658	S	88	18	106	0.00052
+Bosea sp. RAC05	1842539	S	79	23	102	0.00050
+Bosea sp. AS-1	2015316	S	72	15	87	0.00043
+Bosea sp. PAMC 26642	1792307	S	45	5	50	0.00025
+Nitrobacter hamburgensis	912	S	26	4	30	0.00015
+Nitrobacter winogradskyi	913	S	25	5	30	0.00015
+Bradyrhizobiaceae bacterium SG-6C	709797	S	51	9	60	0.00029
+Variibacter gotjawalensis	1333996	S	48	2	50	0.00025
+Afipia sp. GAS231	1882747	S	46	26	72	0.00035
+Oligotropha carboxidovorans	40137	S	29	270	299	0.00147
+Rhizobium leguminosarum	384	S	142	34	176	0.00086
+Rhizobium etli	29449	S	52	103	155	0.00076
+Rhizobium sp. NT-26	1125847	S	45	14	59	0.00029
+Rhizobium gallicum	56730	S	41	8	49	0.00024
+Rhizobium sp. 11515TR	2028343	S	36	7	43	0.00021
+Rhizobium phaseoli	396	S	35	66	101	0.00050
+Rhizobium favelukesii	348824	S	30	20	50	0.00025
+Rhizobium sp. ACO-34A	1571470	S	30	11	41	0.00020
+Rhizobium tropici	398	S	16	3	19	0.00009
+Rhizobium sp. CIAT894	2020312	S	15	5	20	0.00010
+Rhizobium sp. NXC24	2048897	S	14	2	16	0.00008
+Rhizobium sp. Kim5	2020311	S	10	18	28	0.00014
+Agrobacterium tumefaciens	358	S	67	111	178	0.00087
+Agrobacterium fabrum	1176649	S	15	7	22	0.00011
+Agrobacterium vitis	373	S	27	5	32	0.00016
+Agrobacterium sp. RAC06	1842536	S	27	7	34	0.00017
+Agrobacterium rhizogenes	359	S	18	10	28	0.00014
+Neorhizobium galegae	399	S	31	4	35	0.00017
+Neorhizobium sp. SOG26	2060726	S	26	12	38	0.00019
+Neorhizobium sp. NCHU2750	1825976	S	25	11	36	0.00018
+Sinorhizobium fredii	380	S	95	104	199	0.00098
+Sinorhizobium meliloti	382	S	56	16	72	0.00035
+Sinorhizobium sp. RAC02	1842534	S	36	11	47	0.00023
+Sinorhizobium americanum	194963	S	34	15	49	0.00024
+Sinorhizobium medicae	110321	S	27	8	35	0.00017
+Ensifer adhaerens	106592	S	81	33	114	0.00056
+Ensifer sojae	716925	S	34	18	52	0.00025
+Shinella sp. HZN7	879274	S	58	118	176	0.00086
+Methylobacterium sp. 4-46	426117	S	115	15	130	0.00064
+Methylobacterium sp. 17Sr1-43	2202828	S	88	19	107	0.00052
+Methylobacterium aquaticum	270351	S	78	21	99	0.00049
+Methylobacterium sp. 17Sr1-28	2202827	S	75	20	95	0.00047
+Methylobacterium currus	2051553	S	70	36	106	0.00052
+Methylobacterium sp. 17SD2-17	2202825	S	70	11	81	0.00040
+Methylobacterium nodulans	114616	S	59	6	65	0.00032
+Methylobacterium sp. 17Sr1-1	2202826	S	58	16	74	0.00036
+Methylobacterium sp. DM1	2067957	S	48	37	85	0.00042
+Methylobacterium sp. AMS5	925818	S	26	17	43	0.00021
+Methylobacterium radiotolerans	31998	S	11	50	61	0.00030
+Methylobacterium sp. XJLM	1826873	S	11	211	222	0.00109
+Methylorubrum populi	223967	S	82	60	142	0.00070
+Methylorubrum extorquens	408	S	62	65	127	0.00062
+Methylorubrum zatmanii	29429	S	11	53	64	0.00031
+Microvirga ossetica	1882682	S	48	6	54	0.00026
+Microvirga sp. 17 mud 1-3	2082949	S	48	15	63	0.00031
+Mesorhizobium ciceri	39645	S	64	75	139	0.00068
+Mesorhizobium oceanicum	1670800	S	62	16	78	0.00038
+Mesorhizobium amorphae	71433	S	51	13	64	0.00031
+Mesorhizobium sp. DCY119	2108445	S	47	14	61	0.00030
+Mesorhizobium loti	381	S	46	45	91	0.00045
+Mesorhizobium australicum	536018	S	29	17	46	0.00023
+Mesorhizobium opportunistum	593909	S	27	14	41	0.00020
+Mesorhizobium japonicum	2066070	S	18	9	27	0.00013
+Aminobacter aminovorans	83263	S	41	15	56	0.00027
+Aminobacter sp. MSH1	374606	S	38	39	77	0.00038
+Hoeflea sp. IMCC20628	1620421	S	29	4	33	0.00016
+Hoeflea phototrophica	244596	S	24	5	29	0.00014
+Nitratireductor sp. OM-1	1756988	S	28	7	35	0.00017
+Chelativorans sp. BNC1	266779	S	30	6	36	0.00018
+Phyllobacterium zundukense	1867719	S	16	3	19	0.00009
+Hyphomicrobium denitrificans	53399	S	73	37	110	0.00054
+Hyphomicrobium sp. MC1	717785	S	46	3	49	0.00024
+Hyphomicrobium nitrativorans	1427356	S	45	2	47	0.00023
+Devosia sp. A16	1736675	S	80	7	87	0.00043
+Devosia sp. H5989	1643450	S	40	3	43	0.00021
+Devosia sp. I507	2083786	S	14	1	15	0.00007
+Rhodoplanes sp. Z2-YC6860	674703	S	90	9	99	0.00049
+Rhodomicrobium vannielii	1069	S	47	1	48	0.00024
+Blastochloris viridis	1079	S	38	13	51	0.00025
+Candidatus Filomicrobium marinum	1608628	S	28	0	28	0.00014
+Pelagibacterium halotolerans	531813	S	21	3	24	0.00012
+Xanthobacter autotrophicus	280	S	88	89	177	0.00087
+Starkeya novella	921	S	71	21	92	0.00045
+Pseudolabrys taiwanensis	331696	S	66	13	79	0.00039
+Azorhizobium caulinodans	7	S	40	8	48	0.00024
+Martelella mediterranea	293089	S	35	16	51	0.00025
+Martelella sp. AD-3	686597	S	28	22	50	0.00025
+Martelella endophytica	1486262	S	22	6	28	0.00014
+Aureimonas sp. AU20	1349819	S	51	7	58	0.00028
+Methylocystis sp. SC2	187303	S	39	2	41	0.00020
+Methylocystis bryophila	655015	S	39	6	45	0.00022
+Methylosinus trichosporium	426	S	50	6	56	0.00027
+Hartmannibacter diazotrophicus	1482074	S	41	10	51	0.00025
+Methyloceanibacter caenitepidi	1384459	S	18	4	22	0.00011
+Methyloceanibacter sp. wino2	2170729	S	16	4	20	0.00010
+Pseudorhodoplanes sinuspersici	1235591	S	40	4	44	0.00022
+Parvibaculum lavamentivorans	256618	S	39	52	91	0.00045
+Candidatus Phaeomarinobacter ectocarpi	1458461	S	28	0	28	0.00014
+Anderseniella sp. Alg231-50	1922226	S	27	3	30	0.00015
+Chelatococcus sp. CO-6	1702325	S	44	36	80	0.00039
+Chelatococcus daeguensis	444444	S	26	17	43	0.00021
+Bartonella australis	388640	S	17	13	30	0.00015
+Bartonella apis	1686310	S	12	3	15	0.00007
+Ochrobactrum anthropi	529	S	24	126	150	0.00074
+Breoghania sp. L-A4	2304600	S	47	4	51	0.00025
+Cohaesibacter sp. ES.047	1798205	S	14	3	17	0.00008
+Methylocella silvestris	199596	S	30	2	32	0.00016
+Beijerinckia indica	533	S	23	2	25	0.00012
+Sphingomonas wittichii	160791	S	83	103	186	0.00091
+Sphingomonas sanxanigenens	397260	S	77	44	121	0.00059
+Sphingomonas sp. LM7	1938607	S	55	4	59	0.00029
+Sphingomonas panacis	1560345	S	48	1	49	0.00024
+Sphingomonas koreensis	93064	S	43	31	74	0.00036
+Sphingomonas taxi	1549858	S	41	3	44	0.00022
+Sphingomonas hengshuiensis	1609977	S	41	0	41	0.00020
+Sphingomonas sp. Cra20	1327635	S	37	1	38	0.00019
+Sphingomonas sp. FARSPH	2219696	S	35	44	79	0.00039
+Sphingomonas melonis	152682	S	33	59	92	0.00045
+Sphingomonas sp. LK11	1390395	S	32	4	36	0.00018
+Sphingomonas sp. MM-1	745310	S	30	65	95	0.00047
+Sphingomonas sp. KC8	1030157	S	27	0	27	0.00013
+Sphingomonas indica	941907	S	26	0	26	0.00013
+Sphingomonas sp. JJ-A5	1921510	S	18	37	55	0.00027
+Sphingomonas sp. NIC1	1961362	S	11	18	29	0.00014
+Sphingobium hydrophobicum	1673076	S	95	62	157	0.00077
+Sphingobium yanoikuyae	13690	S	59	17	76	0.00037
+Sphingobium cloacae	120107	S	50	65	115	0.00056
+Sphingobium sp. SYK-6	627192	S	47	11	58	0.00028
+Sphingobium sp. TKS	1315974	S	39	123	162	0.00079
+Sphingobium sp. RAC03	1843368	S	39	3	42	0.00021
+Sphingobium sp. SCG-1	2072936	S	38	0	38	0.00019
+Sphingobium sp. YBL2	484429	S	33	38	71	0.00035
+Sphingobium chlorophenolicum	46429	S	31	9	40	0.00020
+Sphingobium sp. MI1205	407020	S	29	97	126	0.00062
+Sphingobium sp. EP60837	1855519	S	28	12	40	0.00020
+Sphingobium sp. YG1	2082188	S	28	12	40	0.00020
+Sphingobium baderi	1332080	S	26	83	109	0.00053
+Sphingobium herbicidovorans	76947	S	19	36	55	0.00027
+Sphingopyxis macrogoltabida	33050	S	107	58	165	0.00081
+Sphingopyxis alaskensis	117207	S	40	3	43	0.00021
+Sphingopyxis sp. QXT-31	1357916	S	39	1	40	0.00020
+Sphingopyxis fribergensis	1515612	S	38	7	45	0.00022
+Sphingopyxis sp. 113P3	292913	S	37	19	56	0.00027
+Sphingopyxis terrae	33052	S	36	10	46	0.00023
+Sphingopyxis sp. WS5A3p	2054227	S	30	24	54	0.00026
+Sphingopyxis sp. EG6	1874061	S	28	34	62	0.00030
+Sphingopyxis sp. FD7	1914525	S	28	4	32	0.00016
+Sphingopyxis sp. MG	1866325	S	20	86	106	0.00052
+Sphingopyxis granuli	267128	S	19	60	79	0.00039
+Novosphingobium resinovorum	158500	S	56	42	98	0.00048
+Novosphingobium aromaticivorans	48935	S	52	4	56	0.00027
+Novosphingobium sp. THN1	1016987	S	43	2	45	0.00022
+Novosphingobium sp. P6W	1609758	S	37	1	38	0.00019
+Novosphingobium sp. PP1Y	702113	S	35	17	52	0.00025
+Novosphingobium pentaromativorans	205844	S	25	29	54	0.00026
+Rhizorhabdus dicambivorans	1850238	S	56	31	87	0.00043
+Sphingorhabdus flavimaris	266812	S	16	2	18	0.00009
+Sphingorhabdus sp. M41	1806885	S	12	0	12	0.00006
+Sphingorhabdus sp. YGSMI21	2077182	S	10	1	11	0.00005
+Citromicrobium sp. JL477	1634516	S	33	3	36	0.00018
+Zymomonas mobilis	542	S	17	7	24	0.00012
+Erythrobacter litoralis	39960	S	37	10	47	0.00023
+Erythrobacter sp. HL-111	1798193	S	33	2	35	0.00017
+Erythrobacter gangjinensis	502682	S	22	0	22	0.00011
+Erythrobacter flavus	192812	S	21	15	36	0.00018
+Erythrobacter seohaensis	266951	S	19	1	20	0.00010
+Erythrobacter sp. YH-07	2182384	S	15	0	15	0.00007
+Altererythrobacter dongtanensis	692370	S	44	2	46	0.00023
+Altererythrobacter namhicola	645517	S	22	0	22	0.00011
+Altererythrobacter sp. B11	2060312	S	22	5	27	0.00013
+Altererythrobacter atlanticus	1267766	S	21	10	31	0.00015
+Altererythrobacter sp. ZODW24	2185142	S	18	0	18	0.00009
+Altererythrobacter epoxidivorans	361183	S	15	1	16	0.00008
+Altererythrobacter mangrovi	1982042	S	15	0	15	0.00007
+Porphyrobacter sp. CACIAM 03H1	2003315	S	65	8	73	0.00036
+Porphyrobacter sp. LM 6	1896196	S	32	4	36	0.00018
+Porphyrobacter HT-58-2	2023229	S	27	3	30	0.00015
+Porphyrobacter neustonensis	1112	S	15	1	16	0.00008
+Croceicoccus marinus	450378	S	36	16	52	0.00025
+Croceicoccus naphthovorans	1348774	S	24	40	64	0.00031
+Paracoccus aminovorans	34004	S	48	17	65	0.00032
+Paracoccus denitrificans	266	S	47	6	53	0.00026
+Paracoccus sp. SC2-6	2259340	S	45	20	65	0.00032
+Paracoccus zhejiangensis	1077935	S	37	19	56	0.00027
+Paracoccus contaminans	1945662	S	36	5	41	0.00020
+Paracoccus aminophilus	34003	S	34	1	35	0.00017
+Paracoccus sp. CBA4604	2065379	S	33	2	35	0.00017
+Paracoccus yeei	147645	S	29	50	79	0.00039
+Paracoccus sp. BM15	1529068	S	25	1	26	0.00013
+Rhodobacter sphaeroides	1063	S	238	22	260	0.00127
+Rhodobacter sp. LPB0142	1850250	S	57	64	121	0.00059
+Rhodobacter sp. CZR27	2033869	S	38	5	43	0.00021
+Rhodobacter capsulatus	1061	S	25	3	28	0.00014
+Celeribacter indicus	1208324	S	41	31	72	0.00035
+Celeribacter manganoxidans	1411902	S	27	7	34	0.00017
+Celeribacter ethanolicus	1758178	S	24	11	35	0.00017
+Celeribacter baekdonensis	875171	S	21	8	29	0.00014
+Sulfitobacter sp. AM1-D1	1917485	S	28	22	50	0.00025
+Sulfitobacter sp. SK025	1389011	S	16	2	18	0.00009
+Sulfitobacter pseudonitzschiae	1402135	S	15	1	16	0.00008
+Sulfitobacter sp. SK011	1389004	S	14	0	14	0.00007
+Sulfitobacter sp. JL08	2070369	S	14	0	14	0.00007
+Yangia pacifica	311180	S	39	5	44	0.00022
+Yangia sp. CCB-MM3	1792508	S	38	4	42	0.00021
+Phaeobacter inhibens	221822	S	21	12	33	0.00016
+Phaeobacter gallaeciensis	60890	S	14	8	22	0.00011
+Phaeobacter piscinae	1580596	S	11	11	22	0.00011
+Phaeobacter porticola	1844006	S	10	4	14	0.00007
+Rhodobacteraceae bacterium QY30	2033435	S	53	1	54	0.00026
+Rhodobacteraceae bacterium BAR1	2171755	S	11	0	11	0.00005
+Rhodobacteraceae bacterium	1904441	S	10	8	18	0.00009
+Rhodovulum sp. P5	1564506	S	27	2	29	0.00014
+Rhodovulum sulfidophilum	35806	S	19	4	23	0.00011
+Rhodovulum sp. MB263	308754	S	17	5	22	0.00011
+Pannonibacter phragmitetus	121719	S	59	191	250	0.00123
+Labrenzia sp. VG12	2021862	S	32	11	43	0.00021
+Salipiger profundus	1229727	S	50	28	78	0.00038
+Ruegeria pomeroyi	89184	S	20	1	21	0.00010
+Ruegeria sp. AD91A	2293862	S	14	0	14	0.00007
+Ruegeria sp. TM1040	292414	S	13	1	14	0.00007
+Sagittula sp. P11	2009329	S	48	33	81	0.00040
+Defluviimonas alba	1335048	S	45	34	79	0.00039
+Thalassococcus sp. SH-1	2109625	S	32	1	33	0.00016
+Dinoroseobacter shibae	215813	S	32	16	48	0.00024
+Thioclava nitratireducens	1915078	S	32	5	37	0.00018
+Roseovarius sp. TM1035	391613	S	11	16	27	0.00013
+Pelagibaca abyssi	1250539	S	30	16	46	0.00023
+Gemmobacter sp. HYN0069	2169400	S	30	11	41	0.00020
+Ketogulonicigenium vulgare	92945	S	16	1	17	0.00008
+Ketogulonicigenium robustum	92947	S	12	0	12	0.00006
+Tateyamaria omphalii	299262	S	27	0	27	0.00013
+Leisingera methylohalidivorans	133924	S	26	2	28	0.00014
+Octadecabacter antarcticus	1217908	S	18	1	19	0.00009
+Roseibacterium elongatum	159346	S	25	1	26	0.00013
+Stappia sp. ES.058	1881061	S	23	1	24	0.00012
+Brevirhabdus pacifica	1267768	S	22	7	29	0.00014
+Confluentimicrobium sp. EMB200-NS6	1609966	S	22	12	34	0.00017
+Jannaschia sp. CCS1	290400	S	21	0	21	0.00010
+Marinovum algicola	42444	S	21	6	27	0.00013
+Pseudovibrio sp. FO-BEG1	911045	S	14	1	15	0.00007
+Antarctobacter heliothermus	74033	S	14	0	14	0.00007
+Rhodobaca barguzinensis	441209	S	12	0	12	0.00006
+Halocynthiibacter arcticus	1579316	S	10	0	10	0.00005
+Yoonia vestfoldensis	245188	S	10	2	12	0.00006
+Hyphomonas sp. CACIAM 19H1	1873716	S	39	11	50	0.00025
+Maricaulis maris	74318	S	22	1	23	0.00011
+Azospirillum thiophilum	528244	S	192	54	246	0.00121
+Azospirillum brasilense	192	S	138	80	218	0.00107
+Azospirillum lipoferum	193	S	115	48	163	0.00080
+Azospirillum sp. M2T2B2	682998	S	52	28	80	0.00039
+Azospirillum humicireducens	1226968	S	47	27	74	0.00036
+Azospirillum sp. TSH58	664962	S	45	57	102	0.00050
+Magnetospirillum gryphiswaldense	55518	S	72	7	79	0.00039
+Magnetospirillum magneticum	84159	S	52	22	74	0.00036
+Magnetospirillum sp. XM-1	1663591	S	48	27	75	0.00037
+Magnetospirillum sp. ME-1	1639348	S	28	20	48	0.00024
+Rhodospirillum centenum	34018	S	70	25	95	0.00047
+Rhodospirillum rubrum	1085	S	47	0	47	0.00023
+Nitrospirillum amazonense	28077	S	89	13	102	0.00050
+Tistrella mobilis	171437	S	61	46	107	0.00052
+Rhodospirillaceae bacterium SCSIO 08040	2220096	S	57	9	66	0.00032
+Thalassospira marina	2048283	S	15	4	19	0.00009
+Thalassospira xiamenensis	220697	S	14	2	16	0.00008
+Pararhodospirillum photometricum	1084	S	25	3	28	0.00014
+Niveispirillum cyanobacteriorum	1612173	S	24	6	30	0.00015
+Magnetospira sp. QH-2	1288970	S	21	0	21	0.00010
+Roseomonas gilardii	257708	S	49	16	65	0.00032
+Roseomonas sp. FDAARGOS_362	2018065	S	46	50	96	0.00047
+Komagataeibacter nataicola	265960	S	14	5	19	0.00009
+Komagataeibacter hansenii	436	S	12	1	13	0.00006
+Komagataeibacter europaeus	33995	S	12	10	22	0.00011
+Komagataeibacter saccharivorans	265959	S	12	12	24	0.00012
+Komagataeibacter medellinensis	1177712	S	11	11	22	0.00011
+Acidiphilium multivorum	62140	S	10	49	59	0.00029
+Acetobacter aceti	435	S	14	0	14	0.00007
+Acetobacter pasteurianus	438	S	10	24	34	0.00017
+Acidisphaera sp. G45-3	1969806	S	34	3	37	0.00018
+Gluconobacter oxydans	442	S	21	7	28	0.00014
+Gluconobacter albidus	318683	S	10	2	12	0.00006
+Gluconacetobacter diazotrophicus	33996	S	24	2	26	0.00013
+Granulibacter bethesdensis	364410	S	18	1	19	0.00009
+Kozakia baliensis	153496	S	16	4	20	0.00010
+Neoasaia chiangmaiensis	320497	S	11	1	12	0.00006
+Caulobacter sp. K31	366602	S	73	10	83	0.00041
+Caulobacter mirabilis	69666	S	66	11	77	0.00038
+Caulobacter segnis	88688	S	60	18	78	0.00038
+Caulobacter vibrioides	155892	S	59	19	78	0.00038
+Caulobacter henricii	69395	S	23	5	28	0.00014
+Brevundimonas diminuta	293	S	41	64	105	0.00051
+Brevundimonas sp. LM2	1938605	S	32	3	35	0.00017
+Brevundimonas subvibrioides	74313	S	27	4	31	0.00015
+Brevundimonas sp. DS20	1532555	S	18	11	29	0.00014
+Brevundimonas sp. GW460-12-10-14-LB2	1827469	S	17	22	39	0.00019
+Brevundimonas naejangsanensis	588932	S	16	3	19	0.00009
+Brevundimonas vesicularis	41276	S	13	11	24	0.00012
+Phenylobacterium zucineum	284016	S	79	31	110	0.00054
+Phenylobacterium sp. HYN0004	2201350	S	47	3	50	0.00025
+Caulobacteraceae bacterium OTSz_A_272	1759059	S	125	0	125	0.00061
+Asticcacaulis excentricus	78587	S	18	1	19	0.00009
+Rickettsia endosymbiont of Bemisia tabaci	337479	S	21	60	81	0.00040
+Orientia tsutsugamushi	784	S	77	0	77	0.00038
+Candidatus Phycorickettsia trachydisci	2115978	S	23	0	23	0.00011
+Ehrlichia canis	944	S	23	0	23	0.00011
+Rickettsiales bacterium Ac37b	1528098	S	16	0	16	0.00008
+Candidatus Fokinia solitaria	1802984	S	10	0	10	0.00005
+Micavibrio aeruginosavorus	349221	S	87	0	87	0.00043
+Phreatobacter cathodiphilus	1868589	S	76	15	91	0.00045
+Polymorphum gilvum	991904	S	47	21	68	0.00033
+Candidatus Puniceispirillum marinum	767892	S	12	0	12	0.00006
+Candidatus Paracaedibacter acanthamoebae	91604	S	13	0	13	0.00006
+Candidatus Nucleicultrix amoebiphila	1509244	S	10	0	10	0.00005
+Parvularcula bermudensis	208216	S	15	0	15	0.00007
+Magnetococcus marinus	1124597	S	14	0	14	0.00007
+Sorangium cellulosum	56	S	6631	1119	7750	0.03800
+Chondromyces crocatus	52	S	1098	38	1136	0.00557
+Pajaroellobacter abortibovis	1882918	S	39	3	42	0.00021
+Sandaracinus amylolyticus	927083	S	1559	169	1728	0.00847
+Myxococcus fulvus	33	S	331	200	531	0.00260
+Myxococcus stipitatus	83455	S	246	49	295	0.00145
+Myxococcus hansupus	1297742	S	199	59	258	0.00127
+Myxococcus xanthus	34	S	126	40	166	0.00081
+Myxococcus macrosporus	35	S	60	282	342	0.00168
+Corallococcus coralloides	184914	S	289	114	403	0.00198
+Archangium gephyra	48	S	362	77	439	0.00215
+Cystobacter fuscus	43	S	265	105	370	0.00181
+Stigmatella aurantiaca	41	S	240	77	317	0.00155
+Melittangium boletus	83453	S	190	89	279	0.00137
+Anaeromyxobacter sp. Fw109-5	404589	S	350	70	420	0.00206
+Anaeromyxobacter dehalogenans	161493	S	255	176	431	0.00211
+Anaeromyxobacter sp. K	447217	S	74	177	251	0.00123
+Vulgatibacter incomptus	1391653	S	276	44	320	0.00157
+Haliangium ochraceum	80816	S	1273	121	1394	0.00684
+Geobacter sp. M18	443143	S	43	30	73	0.00036
+Geobacter sp. M21	443144	S	35	11	46	0.00023
+Geobacter sulfurreducens	35554	S	33	47	80	0.00039
+Geobacter pickeringii	345632	S	31	3	34	0.00017
+Geobacter uraniireducens	351604	S	26	1	27	0.00013
+Geobacter lovleyi	313985	S	24	1	25	0.00012
+Geobacter bemidjiensis	225194	S	23	7	30	0.00015
+Geobacter anodireducens	1340425	S	22	29	51	0.00025
+Geobacter daltonii	1203471	S	17	1	18	0.00009
+Geobacter metallireducens	28232	S	13	0	13	0.00006
+Geobacter sp. DSM 9736	1277350	S	10	0	10	0.00005
+Geoalkalibacter subterraneus	483547	S	23	32	55	0.00027
+Desulfuromonas soudanensis	1603606	S	40	3	43	0.00021
+Desulfuromonas sp. DDH964	1823759	S	33	6	39	0.00019
+Pelobacter propionicus	29543	S	34	14	48	0.00024
+Pelobacter carbinolicus	19	S	19	3	22	0.00011
+Desulfovibrio vulgaris	881	S	64	1	65	0.00032
+Desulfovibrio magneticus	184917	S	45	0	45	0.00022
+Desulfovibrio desulfuricans	876	S	41	27	68	0.00033
+Desulfovibrio fairfieldensis	44742	S	39	1	40	0.00020
+Desulfovibrio sp. FW1012B	644968	S	36	2	38	0.00019
+Desulfovibrio africanus	873	S	33	0	33	0.00016
+Desulfovibrio gigas	879	S	23	0	23	0.00011
+Desulfovibrio alaskensis	58180	S	19	38	57	0.00028
+Desulfovibrio piger	901	S	12	0	12	0.00006
+Pseudodesulfovibrio aespoeensis	182210	S	32	17	49	0.00024
+Pseudodesulfovibrio indicus	1716143	S	27	1	28	0.00014
+Pseudodesulfovibrio profundus	57320	S	15	15	30	0.00015
+Desulfomicrobium baculatum	899	S	29	4	33	0.00016
+Desulfomicrobium orale	132132	S	23	6	29	0.00014
+Desulfohalobium retbaense	45663	S	11	0	11	0.00005
+Desulfococcus oleovorans	181663	S	23	0	23	0.00011
+Desulfococcus multivorans	897	S	17	3	20	0.00010
+Desulfatibacillum alkenivorans	259354	S	21	0	21	0.00010
+Desulfobacter postgatei	2293	S	14	0	14	0.00007
+Desulfobulbus sp. ORNL	1986146	S	21	3	24	0.00012
+Desulfurivibrio alkaliphilus	427923	S	20	0	20	0.00010
+Desulfotalea psychrophila	84980	S	12	0	12	0.00006
+Syntrophobacter fumaroxidans	119484	S	43	29	72	0.00035
+Syntrophus aciditrophicus	316277	S	15	2	17	0.00008
+Bradymonas sediminis	1548548	S	67	0	67	0.00033
+Desulfarculus baarsii	453230	S	48	58	106	0.00052
+Aliiarcobacter skirrowii	28200	S	72	4	76	0.00037
+Aliiarcobacter trophiarum	708186	S	60	8	68	0.00033
+Aliiarcobacter butzleri	28197	S	30	23	53	0.00026
+Pseudoarcobacter suis	1278212	S	18	2	20	0.00010
+Pseudoarcobacter ellisii	913109	S	17	4	21	0.00010
+Campylobacter pinnipediorum	1965231	S	11	4	15	0.00007
+Campylobacter jejuni	197	S	10	20	30	0.00015
+Campylobacter ureolyticus	827	S	10	9	19	0.00009
+Helicobacter pylori	210	S	11	7	18	0.00009
+Nitratifractor salsuginis	269261	S	11	0	11	0.00005
+Bdellovibrio bacteriovorus	959	S	71	7	78	0.00038
+Bdellovibrio exovorus	453816	S	34	3	37	0.00018
+Acidithiobacillus ferrooxidans	920	S	48	1	49	0.00024
+Acidithiobacillus ferrivorans	160808	S	43	2	45	0.00022
+Acidithiobacillus caldus	33059	S	20	5	25	0.00012
+Mariprofundus ferrinatatus	1921087	S	11	0	11	0.00005
+Hydrogenophilus thermoluteolus	297	S	13	3	16	0.00008
+Streptomyces niveus	193462	S	108	45	153	0.00075
+Streptomyces griseus	1911	S	45	29	74	0.00036
+Streptomyces globisporus	1908	S	27	25	52	0.00025
+Streptomyces anulatus	1892	S	18	12	30	0.00015
+Streptomyces chartreusis	1969	S	92	37	129	0.00063
+Streptomyces lydicus	47763	S	91	84	175	0.00086
+Streptomyces albireticuli	1940	S	91	41	132	0.00065
+Streptomyces albulus	68570	S	90	37	127	0.00062
+Streptomyces venezuelae	54571	S	89	38	127	0.00062
+Streptomyces bingchenggensis	379067	S	81	19	100	0.00049
+Streptomyces formicae	1616117	S	79	23	102	0.00050
+Streptomyces pactum	68249	S	79	42	121	0.00059
+Streptomyces albus	1888	S	78	256	334	0.00164
+Streptomyces cattleya	29303	S	77	27	104	0.00051
+Streptomyces sp. TLI_053	1855352	S	76	35	111	0.00054
+Streptomyces hygroscopicus	1912	S	67	192	259	0.00127
+Streptomyces lincolnensis	1915	S	66	24	90	0.00044
+Streptomyces scabiei	1930	S	64	19	83	0.00041
+Streptomyces sp. RTd22	1841249	S	61	17	78	0.00038
+Streptomyces sp. SCSIO 03032	1109743	S	59	14	73	0.00036
+Streptomyces ambofaciens	1889	S	59	34	93	0.00046
+Streptomyces sp. CdTB01	1725411	S	58	24	82	0.00040
+Streptomyces griseorubiginosus	67304	S	58	21	79	0.00039
+Streptomyces sp. Mg1	465541	S	57	27	84	0.00041
+Streptomyces vietnamensis	362257	S	56	27	83	0.00041
+Streptomyces sp. 3214.6	1882757	S	55	21	76	0.00037
+Streptomyces clavuligerus	1901	S	54	34	88	0.00043
+Streptomyces sp. P3	2135430	S	53	17	70	0.00034
+Streptomyces sp. WAC00288	2094021	S	52	28	80	0.00039
+Streptomyces alboflavus	67267	S	51	17	68	0.00033
+Streptomyces antibioticus	1890	S	51	27	78	0.00038
+Streptomyces sp. SAT1	1849967	S	50	27	77	0.00038
+Streptomyces xiamenensis	408015	S	50	12	62	0.00030
+Streptomyces olivoreticuli	68246	S	49	20	69	0.00034
+Streptomyces davaonensis	348043	S	47	15	62	0.00030
+Streptomyces sp. fd1-xmd	1812480	S	46	29	75	0.00037
+Streptomyces reticuli	1926	S	45	24	69	0.00034
+Streptomyces lavendulae	1914	S	45	20	65	0.00032
+Streptomyces sp. ZFG47	2184053	S	45	14	59	0.00029
+Streptomyces puniciscabiei	164348	S	45	18	63	0.00031
+Streptomyces atratus	1893	S	44	11	55	0.00027
+Streptomyces katrae	68223	S	43	20	63	0.00031
+Streptomyces globosus	68209	S	43	24	67	0.00033
+Streptomyces sp. 2323.1	1938841	S	42	17	59	0.00029
+Streptomyces pluripotens	1355015	S	42	14	56	0.00027
+Streptomyces sp. NEAU-S7GS2	2202000	S	42	14	56	0.00027
+Streptomyces sp. TN58	234612	S	41	24	65	0.00032
+Streptomyces actuosus	1885	S	41	22	63	0.00031
+Streptomyces xinghaiensis	1038928	S	40	17	57	0.00028
+Streptomyces sp. GSSD-12	2282738	S	40	16	56	0.00027
+Streptomyces peucetius	1950	S	40	14	54	0.00026
+Streptomyces sp. CMB-StM0423	2059884	S	39	20	59	0.00029
+Streptomyces nigra	1827580	S	38	18	56	0.00027
+Streptomyces gilvosporeus	553510	S	38	12	50	0.00025
+Streptomyces sp. ETH9427	2211357	S	37	23	60	0.00029
+Streptomyces rubrolavendulae	285473	S	37	21	58	0.00028
+Streptomyces sp. SirexAA-E	862751	S	37	16	53	0.00026
+Streptomyces lunaelactis	1535768	S	37	11	48	0.00024
+Streptomyces pristinaespiralis	38300	S	37	13	50	0.00025
+Streptomyces spongiicola	1690221	S	36	18	54	0.00026
+Streptomyces glaucescens	1907	S	36	19	55	0.00027
+Streptomyces qaidamensis	1783515	S	36	14	50	0.00025
+Streptomyces sp. HNM0039	2174846	S	36	16	52	0.00025
+Streptomyces sp. CNQ-509	444103	S	34	22	56	0.00027
+Streptomyces sp. CCM_MD2014	1561022	S	34	24	58	0.00028
+Streptomyces avermitilis	33903	S	34	10	44	0.00022
+Streptomyces sp. CB09001	2083284	S	34	31	65	0.00032
+Streptomyces violaceoruber	1935	S	34	21	55	0.00027
+Streptomyces roseochromogenus	285450	S	33	12	45	0.00022
+Streptomyces sp. 4F	1751294	S	33	24	57	0.00028
+Streptomyces griseochromogenes	68214	S	32	11	43	0.00021
+Streptomyces parvulus	146923	S	30	17	47	0.00023
+Streptomyces sp. Go-475	2072505	S	29	15	44	0.00022
+Streptomyces nodosus	40318	S	29	7	36	0.00018
+Streptomyces collinus	42684	S	28	13	41	0.00020
+Streptomyces fulvissimus	68202	S	28	16	44	0.00022
+Streptomyces dengpaensis	2049881	S	26	8	34	0.00017
+Streptomyces violaceusniger	68280	S	24	18	42	0.00021
+Streptomyces noursei	1971	S	19	20	39	0.00019
+Streptomyces sp. 769	1262452	S	19	20	39	0.00019
+Streptomyces sp. MOE7	1961713	S	19	45	64	0.00031
+Streptomyces sp. SM18	1736046	S	17	6	23	0.00011
+Streptomyces sp. Sge12	1972846	S	17	45	62	0.00030
+Streptomyces cyaneogriseus	68192	S	16	22	38	0.00019
+Streptomyces sp. 3211	1964449	S	13	30	43	0.00021
+Streptomyces leeuwenhoekii	1437453	S	13	16	29	0.00014
+Streptomyces koyangensis	188770	S	12	18	30	0.00015
+Streptomyces sp. Tu6071	355249	S	12	87	99	0.00049
+Streptomyces sp. 11-1-2	1851167	S	12	57	69	0.00034
+Streptomyces sp. GBA 94-10	1218177	S	11	254	265	0.00130
+Streptomyces cavourensis	67258	S	11	44	55	0.00027
+Streptomyces sp. Tue 6075	1661694	S	10	10	20	0.00010
+Kitasatospora setae	2066	S	65	35	100	0.00049
+Kitasatospora sp. MMS16-BH015	2018025	S	63	29	92	0.00045
+Kitasatospora aureofaciens	1894	S	40	21	61	0.00030
+Kitasatospora albolonga	68173	S	33	29	62	0.00030
+Streptacidiphilus sp. DSM 106435	2126346	S	58	27	85	0.00042
+Mycobacterium avium	1764	S	84	44	128	0.00063
+Mycobacterium colombiense	339268	S	65	5	70	0.00034
+Mycobacterium marseillense	701042	S	43	8	51	0.00025
+Mycobacterium intracellulare	1767	S	16	53	69	0.00034
+Mycobacterium chimaera	222805	S	14	36	50	0.00025
+Mycobacterium dioxanotrophicus	482462	S	76	16	92	0.00045
+Mycobacterium simiae	1784	S	39	4	43	0.00021
+Mycobacterium shigaense	722731	S	30	2	32	0.00016
+Mycobacterium sp. MS1601	1936029	S	69	6	75	0.00037
+Mycobacterium sp. djl-10	1879023	S	68	7	75	0.00037
+Mycobacterium sp. YC-RL4	1682113	S	67	27	94	0.00046
+Mycobacterium sp. EPa45	1545728	S	61	4	65	0.00032
+Mycobacterium sp. JS623	212767	S	58	2	60	0.00029
+Mycobacterium kansasii	1768	S	42	9	51	0.00025
+Mycobacterium canettii	78331	S	18	39	57	0.00028
+Mycobacterium marinum	1781	S	24	47	71	0.00035
+Mycobacterium haemophilum	29311	S	20	0	20	0.00010
+Mycobacterium sp. WY10	1920667	S	14	37	51	0.00025
+Mycobacterium sp. PYR15	2051552	S	14	37	51	0.00025
+Mycobacterium sp. VKM Ac-1817D	1273687	S	11	66	77	0.00038
+Mycolicibacterium vaccae	1810	S	61	13	74	0.00036
+Mycolicibacterium smegmatis	1772	S	59	19	78	0.00038
+Mycolicibacterium aurum	1791	S	57	12	69	0.00034
+Mycolicibacterium thermoresistibile	1797	S	54	10	64	0.00031
+Mycolicibacterium gilvum	1804	S	51	26	77	0.00038
+Mycolicibacterium rutilum	370526	S	51	16	67	0.00033
+Mycolicibacterium vanbaalenii	110539	S	50	26	76	0.00037
+Mycolicibacterium chubuense	1800	S	47	8	55	0.00027
+Mycolicibacterium phlei	1771	S	46	19	65	0.00032
+Mycolicibacterium rhodesiae	36814	S	37	10	47	0.00023
+Mycolicibacterium litorale	758802	S	35	3	38	0.00019
+Mycolicibacterium goodii	134601	S	31	9	40	0.00020
+Mycobacteroides abscessus	36809	S	44	9	53	0.00026
+Mycobacteroides saopaulense	1578165	S	14	3	17	0.00008
+Mycobacteroides immunogenum	83262	S	13	4	17	0.00008
+Mycobacteroides chelonae	1774	S	10	26	36	0.00018
+Mycolicibacter sinensis	875328	S	33	3	36	0.00018
+Mycolicibacter terrae	1788	S	25	4	29	0.00014
+Hoyosella subflava	639313	S	13	0	13	0.00006
+Rhodococcus opacus	37919	S	84	26	110	0.00054
+Rhodococcus hoagii	43767	S	59	26	85	0.00042
+Rhodococcus ruber	1830	S	51	33	84	0.00041
+Rhodococcus sp. PBTS 1	1653478	S	43	14	57	0.00028
+Rhodococcus sp. MTM3W5.2	1805827	S	34	9	43	0.00021
+Rhodococcus coprophilus	38310	S	33	9	42	0.00021
+Rhodococcus sp. WMMA185	679318	S	30	4	34	0.00017
+Rhodococcus sp. S2-17	1990687	S	27	7	34	0.00017
+Rhodococcus rhodochrous	1829	S	24	30	54	0.00026
+Rhodococcus jostii	132919	S	24	15	39	0.00019
+Rhodococcus erythropolis	1833	S	12	129	141	0.00069
+Rhodococcus sp. B7740	1564114	S	11	2	13	0.00006
+Nocardia brasiliensis	37326	S	98	23	121	0.00059
+Nocardia farcinica	37329	S	70	39	109	0.00053
+Nocardia cyriacigeorgica	135487	S	65	25	90	0.00044
+Nocardia seriolae	37332	S	50	12	62	0.00030
+Nocardia soli	134962	S	44	13	57	0.00028
+Nocardia terpenica	455432	S	44	9	53	0.00026
+Nocardia nova	37330	S	38	7	45	0.00022
+Corynebacterium variabile	1727	S	32	93	125	0.00061
+Corynebacterium vitaeruminis	38305	S	25	6	31	0.00015
+Corynebacterium sphenisci	191493	S	24	11	35	0.00017
+Corynebacterium jeikeium	38289	S	20	99	119	0.00058
+Corynebacterium timonense	441500	S	20	4	24	0.00012
+Corynebacterium humireducens	1223514	S	19	4	23	0.00011
+Corynebacterium falsenii	108486	S	17	40	57	0.00028
+Corynebacterium marinum	349751	S	17	8	25	0.00012
+Corynebacterium frankenforstense	1230998	S	16	4	20	0.00010
+Corynebacterium atypicum	191610	S	15	9	24	0.00012
+Corynebacterium provencense	1737425	S	15	2	17	0.00008
+Corynebacterium sp. 2184	2079535	S	15	4	19	0.00009
+Corynebacterium doosanense	1121358	S	15	13	28	0.00014
+Corynebacterium testudinoris	136857	S	13	5	18	0.00009
+Corynebacterium ureicelerivorans	401472	S	12	5	17	0.00008
+Corynebacterium halotolerans	225326	S	12	1	13	0.00006
+Corynebacterium sp. 2183	2080740	S	12	1	13	0.00006
+Corynebacterium terpenotabidum	89154	S	11	5	16	0.00008
+Corynebacterium urealyticum	43771	S	10	60	70	0.00034
+Corynebacterium uterequi	1072256	S	10	1	11	0.00005
+Corynebacterium mycetoides	38302	S	10	8	18	0.00009
+Gordonia bronchialis	2054	S	97	40	137	0.00067
+Gordonia iterans	1004901	S	63	39	102	0.00050
+Gordonia polyisoprenivorans	84595	S	62	11	73	0.00036
+Gordonia rubripertincta	36822	S	53	51	104	0.00051
+Gordonia terrae	2055	S	49	20	69	0.00034
+Gordonia sp. 1D	1737359	S	49	22	71	0.00035
+Gordonia phthalatica	1136941	S	42	21	63	0.00031
+Gordonia sp. KTR9	337191	S	37	11	48	0.00024
+Gordonia sp. YC-JH1	2059875	S	25	40	65	0.00032
+Dietzia timorensis	499555	S	26	38	64	0.00031
+Dietzia lutea	546160	S	25	12	37	0.00018
+Dietzia psychralcaliphila	139021	S	18	6	24	0.00012
+Dietzia sp. JS16-p6b	2052657	S	16	5	21	0.00010
+Dietzia sp. oral taxon 368	712270	S	14	12	26	0.00013
+Tsukamurella tyrosinosolvens	57704	S	49	15	64	0.00031
+Tsukamurella paurometabola	2061	S	27	5	32	0.00016
+Segniliparus rotundus	286802	S	20	0	20	0.00010
+Microbacterium sp. No. 7	1714373	S	56	51	107	0.00052
+Microbacterium hominis	162426	S	41	22	63	0.00031
+Microbacterium foliorum	104336	S	36	13	49	0.00024
+Microbacterium paludicola	300019	S	31	7	38	0.00019
+Microbacterium sp. TPU 3598	1938334	S	30	6	36	0.00018
+Microbacterium sp. BH-3-3-3	1906742	S	30	18	48	0.00024
+Microbacterium sp. LKL04	912630	S	27	7	34	0.00017
+Microbacterium sp. PM5	2014534	S	24	3	27	0.00013
+Microbacterium sp. PAMC 28756	1795053	S	24	66	90	0.00044
+Microbacterium aurum	36805	S	22	9	31	0.00015
+Microbacterium pygmaeum	370764	S	21	2	23	0.00011
+Microbacterium testaceum	2033	S	18	3	21	0.00010
+Microbacterium sp. XT11	367477	S	17	4	21	0.00010
+Microbacterium chocolatum	84292	S	16	6	22	0.00011
+Leifsonia xyli	1575	S	60	15	75	0.00037
+Leifsonia sp. 21MFCrub1.1	1798223	S	33	37	70	0.00034
+Agromyces flavus	589382	S	57	12	69	0.00034
+Agromyces aureus	453304	S	39	9	48	0.00024
+Agromyces sp. 30A	2080742	S	24	4	28	0.00014
+Clavibacter michiganensis	28447	S	120	44	164	0.00080
+Microterricola viridarii	412690	S	92	21	113	0.00055
+Curtobacterium sp. BH-2-1-1	1905847	S	30	13	43	0.00021
+Curtobacterium sp. MR_MD2014	1561023	S	28	12	40	0.00020
+Curtobacterium pusillum	69373	S	21	7	28	0.00014
+Agrococcus jejuensis	399736	S	47	7	54	0.00026
+Agrococcus carbonis	684552	S	41	14	55	0.00027
+Cryobacterium sp. LW097	1978566	S	36	14	50	0.00025
+Cryobacterium arcticum	670052	S	21	9	30	0.00015
+Cryobacterium sp. GCJ02	2220095	S	14	5	19	0.00009
+Frondihabitans sp. PAMC 28766	1795630	S	26	3	29	0.00014
+Frondihabitans sp. 762G35	1446794	S	19	2	21	0.00010
+Plantibacter flavus	150123	S	24	2	26	0.00013
+Rathayibacter tritici	33888	S	19	2	21	0.00010
+Cnuibacter physcomitrellae	1619308	S	22	73	95	0.00047
+Mycetocola sp. CGMCC 1.16372	2079792	S	20	1	21	0.00010
+Salinibacterium sp. CGMCC 1.16371	2079791	S	18	2	20	0.00010
+Microcella alkaliphila	279828	S	13	1	14	0.00007
+Humibacter sp. BT305	2282656	S	13	49	62	0.00030
+Arthrobacter alpinus	656366	S	37	15	52	0.00025
+Arthrobacter crystallopoietes	37928	S	28	10	38	0.00019
+Arthrobacter sp. ERGS1:01	1704044	S	28	13	41	0.00020
+Arthrobacter sp. YC-RL1	1652545	S	25	9	34	0.00017
+Arthrobacter sp. U41	1849032	S	23	8	31	0.00015
+Arthrobacter sp. FB24	290399	S	16	12	28	0.00014
+Arthrobacter sp. QXT-31	1357915	S	15	6	21	0.00010
+Arthrobacter sp. DCT5	2211210	S	15	4	19	0.00009
+Arthrobacter sp. YN	2020486	S	12	6	18	0.00009
+Kocuria flava	446860	S	38	18	56	0.00027
+Kocuria turfanensis	388357	S	32	7	39	0.00019
+Kocuria palustris	71999	S	17	15	32	0.00016
+Kocuria sp. BT304	1702043	S	11	71	82	0.00040
+Pseudarthrobacter sulfonivorans	121292	S	22	6	28	0.00014
+Pseudarthrobacter chlorophenolicus	85085	S	13	7	20	0.00010
+Pseudarthrobacter phenanthrenivorans	361575	S	13	16	29	0.00014
+Micrococcus luteus	1270	S	43	49	92	0.00045
+Sinomonas atrocyanea	37927	S	22	3	25	0.00012
+Glutamicibacter arilaitensis	256701	S	20	15	35	0.00017
+Neomicrococcus aestuarii	556325	S	15	29	44	0.00022
+Rothia mucilaginosa	43675	S	13	6	19	0.00009
+Zhihengliuella sp. ISTPL4	2058657	S	12	34	46	0.00023
+Psychromicrobium lacuslunae	1618207	S	11	0	11	0.00005
+Renibacterium salmoninarum	1646	S	10	1	11	0.00005
+Phycicoccus dokdonensis	443156	S	106	33	139	0.00068
+Intrasporangium calvum	53358	S	100	32	132	0.00065
+Janibacter indicus	857417	S	93	60	153	0.00075
+Arsenicicoccus sp. oral taxon 190	1658671	S	82	50	132	0.00065
+Serinicoccus sp. JLT9	1758689	S	58	16	74	0.00036
+Ornithinimicrobium sp. AMA3305	2283195	S	50	12	62	0.00030
+Cellulosimicrobium sp. TH-20	1980001	S	53	32	85	0.00042
+Cellulosimicrobium cellulans	1710	S	41	20	61	0.00030
+Isoptericola variabilis	139208	S	45	27	72	0.00035
+Isoptericola dokdonensis	372663	S	31	15	46	0.00023
+Xylanimonas cellulosilytica	186189	S	47	14	61	0.00030
+Cellulomonas flavigena	1711	S	62	23	85	0.00042
+Cellulomonas gilvus	11	S	46	31	77	0.00038
+Cellulomonas fimi	1708	S	45	19	64	0.00031
+Cellulomonas sp. PSBB021	2003551	S	38	32	70	0.00034
+Paraoerskovia marina	545619	S	26	12	38	0.00019
+Brachybacterium ginsengisoli	1331682	S	32	11	43	0.00021
+Brachybacterium sp. P6-10-X1	1903186	S	32	6	38	0.00019
+Brachybacterium faecium	43669	S	22	7	29	0.00014
+Brachybacterium sp. VM2412	2017484	S	19	7	26	0.00013
+Brachybacterium sp. VR2415	2017485	S	17	6	23	0.00011
+Brachybacterium saurashtrense	556288	S	14	4	18	0.00009
+Dermabacter vaginalis	1630135	S	10	56	66	0.00032
+Beutenbergia cavernae	84757	S	57	9	66	0.00032
+Miniimonas sp. S16	2171623	S	50	56	106	0.00052
+Luteipulveratus mongoliensis	571913	S	51	7	58	0.00028
+Dermacoccus nishinomiyaensis	1274	S	30	21	51	0.00025
+Kytococcus sedentarius	1276	S	26	31	57	0.00028
+Brevibacterium linens	1703	S	21	32	53	0.00026
+Brevibacterium sandarakinum	629680	S	15	5	20	0.00010
+Brevibacterium siliguriense	1136497	S	14	2	16	0.00008
+Sanguibacter keddieii	60920	S	45	21	66	0.00032
+Austwickia chelonae	100225	S	13	1	14	0.00007
+Amycolatopsis methanolica	1814	S	71	20	91	0.00045
+Amycolatopsis mediterranei	33910	S	71	0	71	0.00035
+Amycolatopsis albispora	1804986	S	66	32	98	0.00048
+Amycolatopsis sp. AA4	1896961	S	60	14	74	0.00036
+Amycolatopsis orientalis	31958	S	51	30	81	0.00040
+Amycolatopsis sp. BJA-103	1911175	S	34	9	43	0.00021
+Amycolatopsis keratiniphila	129921	S	26	30	56	0.00027
+Amycolatopsis japonica	208439	S	23	16	39	0.00019
+Pseudonocardia dioxanivorans	240495	S	94	24	118	0.00058
+Pseudonocardia sp. AL041005-10	445576	S	56	31	87	0.00043
+Pseudonocardia sp. HH130629-09	1641402	S	45	63	108	0.00053
+Pseudonocardia sp. HH130630-07	1690815	S	38	39	77	0.00038
+Actinoalloteichus sp. AHMU CJ021	2072503	S	49	12	61	0.00030
+Actinoalloteichus hoggarensis	1470176	S	36	34	70	0.00034
+Actinoalloteichus hymeniacidonis	340345	S	33	14	47	0.00023
+Saccharomonospora marina	632569	S	37	9	46	0.00023
+Saccharomonospora cyanea	40989	S	30	12	42	0.00021
+Saccharomonospora azurea	40988	S	29	7	36	0.00018
+Saccharomonospora viridis	1852	S	17	2	19	0.00009
+Saccharomonospora glauca	40990	S	15	5	20	0.00010
+Actinosynnema pretiosum	42197	S	25	36	61	0.00030
+Actinosynnema mirum	40567	S	15	93	108	0.00053
+Saccharothrix espanaensis	103731	S	79	36	115	0.00056
+Lentzea guizhouensis	1586287	S	72	20	92	0.00045
+Allokutzneria albata	211114	S	63	22	85	0.00042
+Kutzneria albida	43357	S	58	14	72	0.00035
+Saccharopolyspora erythraea	1836	S	56	15	71	0.00035
+Alloactinosynnema sp. L-07	1653480	S	56	16	72	0.00035
+Kibdelosporangium phytohabitans	860235	S	48	7	55	0.00027
+Prauserella marina	530584	S	39	3	42	0.00021
+Nocardioides sp. JS614	196162	S	94	32	126	0.00062
+Nocardioides sp. CF8	110319	S	82	28	110	0.00054
+Nocardioides dokdonensis	450734	S	55	24	79	0.00039
+Nocardioides sp. 78	2045452	S	45	17	62	0.00030
+Aeromicrobium choanae	1736691	S	47	13	60	0.00029
+Aeromicrobium erythreum	2041	S	44	17	61	0.00030
+Aeromicrobium marinum	219314	S	41	12	53	0.00026
+Aeromicrobium sp. 592	2079793	S	40	11	51	0.00025
+Aeromicrobium sp. A1-2	2107713	S	30	5	35	0.00017
+Friedmanniella luteola	546871	S	63	13	76	0.00037
+Friedmanniella sagamiharensis	546874	S	59	15	74	0.00036
+Pimelobacter simplex	2045	S	92	28	120	0.00059
+Micropruina glycogenica	75385	S	77	49	126	0.00062
+Marmoricola scoriae	642780	S	71	29	100	0.00049
+Kribbella flavida	182640	S	57	12	69	0.00034
+Actinopolymorpha singaporensis	117157	S	53	6	59	0.00029
+Tessaracoccus flavescens	399497	S	55	64	119	0.00058
+Tessaracoccus aquimaris	1332264	S	35	23	58	0.00028
+Tessaracoccus sp. T2.5-30	1909732	S	34	13	47	0.00023
+Tessaracoccus sp. Marseille-P5995	2161816	S	21	47	68	0.00033
+Tessaracoccus flavus	1610493	S	18	18	36	0.00018
+Microlunatus phosphovorus	29405	S	39	6	45	0.00022
+Microlunatus soli	630515	S	29	2	31	0.00015
+Acidipropionibacterium acidipropionici	1748	S	35	52	87	0.00043
+Acidipropionibacterium virtanenii	2057246	S	18	3	21	0.00010
+Auraticoccus monumenti	675864	S	54	9	63	0.00031
+Propionibacterium freudenreichii	1744	S	37	128	165	0.00081
+Cutibacterium avidum	33010	S	15	6	21	0.00010
+Pseudopropionibacterium propionicum	1750	S	18	10	28	0.00014
+Micromonospora sp. WMMA2032	2039870	S	51	29	80	0.00039
+Micromonospora rifamycinica	291594	S	50	20	70	0.00034
+Micromonospora echinospora	1877	S	49	14	63	0.00031
+Micromonospora echinaurantiaca	47857	S	49	24	73	0.00036
+Micromonospora inositola	47865	S	48	24	72	0.00035
+Micromonospora krabiensis	307121	S	47	17	64	0.00031
+Micromonospora echinofusca	47858	S	43	22	65	0.00032
+Micromonospora viridifaciens	1881	S	39	16	55	0.00027
+Micromonospora auratinigra	261654	S	39	20	59	0.00029
+Micromonospora coxensis	356852	S	37	23	60	0.00029
+Micromonospora sp. B006	2201999	S	32	19	51	0.00025
+Micromonospora purpureochromogenes	47872	S	31	18	49	0.00024
+Micromonospora zamorensis	709883	S	31	8	39	0.00019
+Micromonospora coriariae	285665	S	30	10	40	0.00020
+Micromonospora chokoriensis	356851	S	28	8	36	0.00018
+Micromonospora siamensis	299152	S	26	14	40	0.00020
+Micromonospora narathiwatensis	299146	S	23	11	34	0.00017
+Micromonospora aurantiaca	47850	S	19	126	145	0.00071
+Actinoplanes missouriensis	1866	S	73	49	122	0.00060
+Actinoplanes sp. N902-109	649831	S	72	33	105	0.00051
+Actinoplanes derwentensis	113562	S	61	21	82	0.00040
+Actinoplanes friuliensis	196914	S	55	21	76	0.00037
+Plantactinospora sp. KBS50	2024580	S	41	13	54	0.00026
+Plantactinospora sp. BB1	2071627	S	10	23	33	0.00016
+Plantactinospora sp. BC1	2108470	S	10	23	33	0.00016
+Salinispora tropica	168695	S	31	5	36	0.00018
+Salinispora arenicola	168697	S	19	3	22	0.00011
+Verrucosispora maris	1003110	S	31	11	42	0.00021
+Streptosporangium roseum	2001	S	85	31	116	0.00057
+Streptosporangium sp. 'caverna'	2202249	S	46	13	59	0.00029
+Nonomuraea sp. ATCC 55076	1909395	S	112	27	139	0.00068
+Nocardiopsis dassonvillei	2014	S	60	17	77	0.00038
+Nocardiopsis gilva	280236	S	52	8	60	0.00029
+Nocardiopsis alba	53437	S	18	6	24	0.00012
+Thermobifida fusca	2021	S	28	5	33	0.00016
+Actinomadura amylolytica	1411117	S	54	25	79	0.00039
+Thermomonospora curvata	2020	S	43	13	56	0.00027
+Frankia inefficax	298654	S	75	15	90	0.00044
+Frankia sp. EAN1pec	298653	S	70	18	88	0.00043
+Frankia alni	1859	S	55	30	85	0.00042
+Frankia sp. QA3	710111	S	45	22	67	0.00033
+Frankia casuarinae	106370	S	35	9	44	0.00022
+Frankia symbiont of Datisca glomerata	656024	S	33	7	40	0.00020
+Jatrophihabitans sp. GAS493	1907575	S	26	6	32	0.00016
+Frankineae bacterium MT45	1882833	S	22	4	26	0.00013
+Actinomyces radicidentis	111015	S	32	33	65	0.00032
+Actinomyces oris	544580	S	27	18	45	0.00022
+Actinomyces sp. oral taxon 414	712122	S	25	16	41	0.00020
+Actinomyces sp. Z16	2079536	S	16	1	17	0.00008
+Actinomyces sp. Chiba101	1851395	S	14	6	20	0.00010
+Actinomyces hongkongensis	178339	S	12	22	34	0.00017
+Actinomyces sp. oral taxon 897	2081702	S	11	1	12	0.00006
+Actinomyces sp. 2129	2321394	S	10	1	11	0.00005
+Trueperella pyogenes	1661	S	14	25	39	0.00019
+Bifidobacterium pseudolongum	1694	S	27	10	37	0.00018
+Bifidobacterium longum	216816	S	22	44	66	0.00032
+Bifidobacterium bifidum	1681	S	17	7	24	0.00012
+Bifidobacterium scardovii	158787	S	15	0	15	0.00007
+Bifidobacterium breve	1685	S	13	30	43	0.00021
+Bifidobacterium adolescentis	1680	S	13	2	15	0.00007
+Bifidobacterium choerinum	35760	S	11	24	35	0.00017
+Bifidobacterium angulatum	1683	S	10	1	11	0.00005
+Gardnerella vaginalis	2702	S	13	41	54	0.00026
+Geodermatophilus obscurus	1861	S	54	22	76	0.00037
+Blastococcus saxobsidens	138336	S	49	14	63	0.00031
+Modestobacter marinus	477641	S	48	18	66	0.00032
+Jiangella alkaliphila	419479	S	76	24	100	0.00049
+Jiangella sp. DSM 45060	1798224	S	70	20	90	0.00044
+Catenulispora acidiphila	304895	S	76	19	95	0.00047
+Nakamurella multipartita	53461	S	44	13	57	0.00028
+Nakamurella panacisegetis	1090615	S	28	5	33	0.00016
+Stackebrandtia nassauensis	283811	S	46	2	48	0.00024
+Kineococcus radiotolerans	131568	S	31	19	50	0.00025
+Thermobispora bispora	2006	S	29	6	35	0.00017
+Actinopolyspora erythraea	414996	S	26	2	28	0.00014
+Actinobacteria bacterium IMCC26256	1650658	S	19	0	19	0.00009
+Acidothermus cellulolyticus	28049	S	11	0	11	0.00005
+Gordonibacter pamelaeae	471189	S	16	7	23	0.00011
+Gordonibacter massiliensis	1841863	S	11	0	11	0.00005
+Gordonibacter urolithinfaciens	1335613	S	10	10	20	0.00010
+Eggerthella lenta	84112	S	21	59	80	0.00039
+Adlercreutzia equolifaciens	446660	S	16	1	17	0.00008
+Olsenella sp. Marseille-P2300	1805478	S	16	12	28	0.00014
+Olsenella sp. GAM18	2109685	S	11	2	13	0.00006
+Olsenella umbonata	604330	S	10	24	34	0.00017
+Olsenella sp. oral taxon 807	712411	S	10	2	12	0.00006
+Collinsella aerofaciens	74426	S	17	15	32	0.00016
+Conexibacter woesei	191495	S	123	18	141	0.00069
+Rubrobacter radiotolerans	42256	S	28	0	28	0.00014
+Rubrobacter xylanophilus	49319	S	27	0	27	0.00013
+Euzebya sp. DY32-46	1608957	S	54	1	55	0.00027
+Acidimicrobium ferrooxidans	53635	S	20	0	20	0.00010
+Bacillus cereus	1396	S	76	461	537	0.00263
+Bacillus thuringiensis	1428	S	10	69	79	0.00039
+Bacillus subtilis	1423	S	18	101	119	0.00058
+Bacillus cellulosilyticus	1413	S	21	5	26	0.00013
+Bacillus infantis	324767	S	19	10	29	0.00014
+Bacillus coagulans	1398	S	18	27	45	0.00022
+Bacillus pseudofirmus	79885	S	18	11	29	0.00014
+Bacillus simplex	1478	S	17	18	35	0.00017
+Bacillus glycinifermentans	1664069	S	13	8	21	0.00010
+Bacillus sp. FJAT-45348	2011012	S	11	4	15	0.00007
+Bacillus halodurans	86665	S	10	4	14	0.00007
+Anoxybacillus flavithermus	33934	S	17	36	53	0.00026
+Paenibacillus mucilaginosus	61624	S	23	1	24	0.00012
+Paenibacillus sp. RUD330	2023772	S	14	5	19	0.00009
+Paenibacillus sp. 32O-W	1695218	S	13	2	15	0.00007
+Paenibacillus odorifer	189426	S	12	7	19	0.00009
+Paenibacillus glucanolyticus	59843	S	11	6	17	0.00008
+Paenibacillus lautus	1401	S	10	17	27	0.00013
+Paenibacillus beijingensis	1126833	S	10	2	12	0.00006
+Paenibacillus physcomitrellae	1619311	S	10	10	20	0.00010
+Brevibacillus brevis	1393	S	24	8	32	0.00016
+Thermobacillus composti	377615	S	26	4	30	0.00015
+Staphylococcus cohnii	29382	S	14	28	42	0.00021
+Staphylococcus felis	46127	S	13	9	22	0.00011
+Planococcus maritimus	192421	S	11	9	20	0.00010
+Sporosarcina ureae	1571	S	12	9	21	0.00010
+Solibacillus silvestris	76853	S	11	15	26	0.00013
+Tumebacillus avium	1903704	S	18	6	24	0.00012
+Tumebacillus algifaecis	1214604	S	10	2	12	0.00006
+Alicyclobacillus acidocaldarius	405212	S	24	0	24	0.00012
+Listeria ivanovii	1638	S	10	4	14	0.00007
+Listeria innocua	1642	S	10	6	16	0.00008
+Laceyella sp. FBKL4.010	2071623	S	21	5	26	0.00013
+Lactobacillus jensenii	109790	S	11	10	21	0.00010
+Lactobacillus murinus	1622	S	10	20	30	0.00015
+Streptococcus suis	1307	S	30	131	161	0.00079
+Lactococcus lactis	1358	S	12	25	37	0.00018
+Clostridium botulinum	1491	S	39	13	52	0.00025
+Clostridium pasteurianum	1501	S	15	6	21	0.00010
+Clostridium beijerinckii	1520	S	12	38	50	0.00025
+Clostridium carboxidivorans	217159	S	10	4	14	0.00007
+Clostridium perfringens	1502	S	10	4	14	0.00007
+Desulfosporosinus acidiphilus	885581	S	10	4	14	0.00007
+[Eubacterium] rectale	39491	S	12	3	15	0.00007
+Roseburia hominis	301301	S	10	34	44	0.00022
+Faecalibacterium prausnitzii	853	S	26	65	91	0.00045
+Flavonifractor plautii	292800	S	23	4	27	0.00013
+Ethanoligenens harbinense	253239	S	10	0	10	0.00005
+Clostridioides difficile	1496	S	35	59	94	0.00046
+Paeniclostridium sordellii	1505	S	11	6	17	0.00008
+Peptoclostridium acidaminophilum	1731	S	10	0	10	0.00005
+Ruminiclostridium cellulolyticum	1521	S	18	8	26	0.00013
+Symbiobacterium thermophilum	2734	S	36	0	36	0.00018
+Thermaerobacter marianensis	73919	S	26	1	27	0.00013
+Eubacterium limosum	1736	S	14	0	14	0.00007
+Intestinimonas butyriciproducens	1297617	S	14	39	53	0.00026
+Clostridiales bacterium CCNA10	2109688	S	10	34	44	0.00022
+Oscillibacter sp. PEA192	2109687	S	12	28	40	0.00020
+Heliobacterium modesticaldum	35701	S	10	12	22	0.00011
+Selenomonas sp. oral taxon 126	712528	S	13	5	18	0.00009
+Selenomonas sputigena	69823	S	10	0	10	0.00005
+Megamonas hypermegale	158847	S	17	0	17	0.00008
+Veillonella parvula	29466	S	16	1	17	0.00008
+Parvimonas micra	33033	S	10	92	102	0.00050
+Limnochorda pilosa	1555112	S	19	0	19	0.00009
+Candidatus Promineofilum breve	1806508	S	781	5	786	0.00385
+Caldilinea aerophila	133453	S	213	12	225	0.00110
+Roseiflexus sp. RS-1	357808	S	48	6	54	0.00026
+Roseiflexus castenholzii	120962	S	31	8	39	0.00019
+Chloroflexus aurantiacus	1108	S	19	0	19	0.00009
+Anaerolinea thermophila	167964	S	41	0	41	0.00020
+Brevefilum fermentans	1986204	S	22	0	22	0.00011
+Anaerolineaceae bacterium oral taxon 439	1889813	S	12	0	12	0.00006
+Sphaerobacter thermophilus	2057	S	26	0	26	0.00013
+Thermomicrobium roseum	500	S	13	0	13	0.00006
+Dehalogenimonas formicexedens	1839801	S	14	3	17	0.00008
+Nostoc linckia	92942	S	14	14	28	0.00014
+Nostoc carneum	374162	S	11	34	45	0.00022
+Nostoc sp. NIES-4103	2005458	S	11	11	22	0.00011
+Trichormus azollae	1164	S	22	9	31	0.00015
+Anabaena cylindrica	1165	S	11	8	19	0.00009
+Calothrix parietina	32054	S	15	5	20	0.00010
+Calothrix parasitica	1973486	S	13	1	14	0.00007
+Calothrix sp. PCC 7507	99598	S	12	2	14	0.00007
+Calothrix brevissima	938406	S	12	15	27	0.00013
+Rivularia sp. PCC 7116	373994	S	10	0	10	0.00005
+Sphaerospermopsis kisseleviana	289435	S	17	5	22	0.00011
+Nodularia spumigena	70799	S	14	0	14	0.00007
+Fischerella sp. NIES-3754	1752063	S	13	14	27	0.00013
+Fischerella sp. NIES-4106	2005456	S	10	0	10	0.00005
+Scytonema sp. NIES-4073	2005464	S	13	4	17	0.00008
+Synechococcus sp. PCC 7336	195250	S	15	0	15	0.00007
+Synechococcus sp. PCC 7502	1173263	S	14	0	14	0.00007
+Synechococcus sp. KORDI-100	1280380	S	10	20	30	0.00015
+Synechococcus lividus	33070	S	10	3	13	0.00006
+Cyanobium sp. NIES-981	1851505	S	18	4	22	0.00011
+Cyanobium gracile	59930	S	17	3	20	0.00010
+Leptolyngbya sp. NIES-3755	1752064	S	12	0	12	0.00006
+Prochlorococcus marinus	1219	S	22	1	23	0.00011
+Pseudanabaena sp. PCC 7367	82654	S	10	0	10	0.00005
+Moorea producens	1155739	S	46	0	46	0.00023
+Oscillatoria nigro-viridis	482564	S	19	2	21	0.00010
+Planktothrix agardhii	1160	S	14	1	15	0.00007
+Cyanothece sp. PCC 7424	65393	S	12	4	16	0.00008
+Geitlerinema sp. PCC 7407	1173025	S	13	2	15	0.00007
+Crinalium epipsammum	241425	S	12	1	13	0.00006
+Geminocystis sp. NIES-3708	1615909	S	16	3	19	0.00009
+Geminocystis herdmanii	669359	S	15	3	18	0.00009
+Gloeocapsa sp. PCC 7428	1173026	S	11	1	12	0.00006
+Microcystis aeruginosa	1126	S	16	6	22	0.00011
+Gloeobacter violaceus	33072	S	26	1	27	0.00013
+Gloeobacter kilaueensis	1416614	S	13	0	13	0.00006
+Chroococcidiopsis thermalis	54299	S	11	5	16	0.00008
+Deinococcus maricopensis	309887	S	47	1	48	0.00024
+Deinococcus gobiensis	502394	S	32	3	35	0.00017
+Deinococcus ficus	317577	S	24	1	25	0.00012
+Deinococcus peraridilitoris	432329	S	24	0	24	0.00012
+Deinococcus wulumuqiensis	980427	S	24	6	30	0.00015
+Deinococcus actinosclerus	1768108	S	23	10	33	0.00016
+Deinococcus sp. NW-56	2080419	S	23	2	25	0.00012
+Deinococcus swuensis	1182571	S	22	0	22	0.00011
+Deinococcus radiodurans	1299	S	18	4	22	0.00011
+Deinococcus geothermalis	68909	S	18	4	22	0.00011
+Deinococcus puniceus	1182568	S	14	0	14	0.00007
+Deinococcus irradiatisoli	2202254	S	13	0	13	0.00006
+Deinococcus soli Cha et al. 2016	1309411	S	12	8	20	0.00010
+Truepera radiovictrix	332249	S	18	0	18	0.00009
+Thermus oshimai	56957	S	17	21	38	0.00019
+Meiothermus silvanus	52022	S	15	2	17	0.00008
+Meiothermus ruber	277	S	12	0	12	0.00006
+Oceanithermus profundus	187137	S	24	2	26	0.00013
+Marinithermus hydrothermalis	186192	S	12	2	14	0.00007
+Fimbriimonas ginsengisoli	1005039	S	29	0	29	0.00014
+Thermobaculum terrenum	166501	S	15	20	35	0.00017
+Flavobacterium psychrophilum	96345	S	192	298	490	0.00240
+Flavobacterium columnare	996	S	173	145	318	0.00156
+Flavobacterium indicum	312277	S	138	38	176	0.00086
+Flavobacterium branchiophilum	55197	S	116	18	134	0.00066
+Flavobacterium sp. MEBiC07310	2201181	S	84	12	96	0.00047
+Flavobacterium commune	1306519	S	75	16	91	0.00045
+Flavobacterium gilvum	1492737	S	75	13	88	0.00043
+Flavobacterium sp. HYN0086	2249356	S	73	24	97	0.00048
+Flavobacterium sp. AJ004	1981981	S	61	13	74	0.00036
+Flavobacterium faecale	1355330	S	60	9	69	0.00034
+Flavobacterium crassostreae	1763534	S	57	20	77	0.00038
+Flavobacterium johnsoniae	986	S	55	106	161	0.00079
+Flavobacterium sp. CJ74	2294119	S	53	5	58	0.00028
+Flavobacterium sp. HYN0056	2183896	S	46	13	59	0.00029
+Flavobacterium sp. HYN0059	2175091	S	42	5	47	0.00023
+Flavobacterium sp. HYN0048	2162713	S	37	4	41	0.00020
+Flavobacterium sp. HYN0049	2172098	S	35	4	39	0.00019
+Flavobacterium arcticum	1784713	S	28	5	33	0.00016
+Chryseobacterium indologenes	253	S	99	88	187	0.00092
+Chryseobacterium taklimakanense	536441	S	91	208	299	0.00147
+Chryseobacterium camelliae	1265445	S	62	213	275	0.00135
+Chryseobacterium sp. T16E-39	2015076	S	49	7	56	0.00027
+Chryseobacterium glaciei	1685010	S	45	6	51	0.00025
+Chryseobacterium sp. IHB B 17019	1721091	S	40	7	47	0.00023
+Chryseobacterium gallinarum	1324352	S	39	105	144	0.00071
+Chryseobacterium sp. StRB126	878220	S	28	8	36	0.00018
+Chryseobacterium piperi	558152	S	17	3	20	0.00010
+Polaribacter vadi	1774273	S	49	9	58	0.00028
+Polaribacter sp. MED152	313598	S	44	9	53	0.00026
+Polaribacter reichenbachii	996801	S	43	9	52	0.00025
+Polaribacter sp. ALD11	2058137	S	33	15	48	0.00024
+Polaribacter sp. KT25b	1855336	S	32	7	39	0.00019
+Polaribacter sp. SA4-12	1312072	S	31	7	38	0.00019
+Polaribacter sp. Hel1_33_78	1336804	S	29	7	36	0.00018
+Polaribacter sp. KT 15	1896175	S	25	59	84	0.00041
+Polaribacter sp. SA4-10	754397	S	21	3	24	0.00012
+Polaribacter sp. BM10	1529069	S	12	26	38	0.00019
+Capnocytophaga canimorsus	28188	S	34	20	54	0.00026
+Capnocytophaga stomatis	1848904	S	32	27	59	0.00029
+Capnocytophaga sputigena	1019	S	23	19	42	0.00021
+Capnocytophaga haemolytica	45243	S	23	3	26	0.00013
+Capnocytophaga sp. oral taxon 323	1705617	S	17	62	79	0.00039
+Capnocytophaga gingivalis	1017	S	16	5	21	0.00010
+Capnocytophaga sp. oral taxon 878	1316596	S	13	17	30	0.00015
+Flavobacteriaceae bacterium 3519-10	531844	S	70	5	75	0.00037
+Flavobacteriaceae bacterium UJ101	1150389	S	50	10	60	0.00029
+Flavobacteriaceae bacterium	1871037	S	49	7	56	0.00027
+Flavobacteriaceae bacterium MAR_2010_188	1250295	S	24	1	25	0.00012
+Tenacibaculum todarodis	1850252	S	39	19	58	0.00028
+Tenacibaculum maritimum	107401	S	33	8	41	0.00020
+Tenacibaculum jejuense	584609	S	32	5	37	0.00018
+Tenacibaculum dicentrarchi	669041	S	30	34	64	0.00031
+Tenacibaculum sp. SZ-18	754423	S	30	6	36	0.00018
+Cellulophaga algicola	59600	S	105	39	144	0.00071
+Cellulophaga baltica	76594	S	34	2	36	0.00018
+Cellulophaga lytica	979	S	20	16	36	0.00018
+Elizabethkingia anophelis	1117645	S	49	24	73	0.00036
+Elizabethkingia meningoseptica	238	S	44	7	51	0.00025
+Elizabethkingia bruuniana	1756149	S	14	41	55	0.00027
+Elizabethkingia ursingii	1756150	S	11	3	14	0.00007
+Gramella salexigens	1913577	S	31	4	35	0.00017
+Gramella sp. SH35	2126553	S	31	2	33	0.00016
+Gramella sp. MAR_2010_147	1250205	S	23	4	27	0.00013
+Gramella sp. MAR_2010_102	1250231	S	22	3	25	0.00012
+Gramella flava	1486245	S	20	15	35	0.00017
+Gramella forsetii	411153	S	15	5	20	0.00010
+Winogradskyella sp. PG-2	754409	S	44	5	49	0.00024
+Winogradskyella sp. RHA_55	1249933	S	43	22	65	0.00032
+Winogradskyella sp. J14-2	1936080	S	31	3	34	0.00017
+Winogradskyella sp. PC-19	754417	S	28	20	48	0.00024
+Nonlabens marinus	930802	S	23	15	38	0.00019
+Nonlabens sp. Hel1_33_55	1336802	S	22	9	31	0.00015
+Nonlabens sp. MB-3u-79	2058134	S	21	9	30	0.00015
+Nonlabens dokdonensis	328515	S	16	5	21	0.00010
+Nonlabens spongiae	331648	S	16	17	33	0.00016
+Riemerella anatipestifer	34085	S	119	259	378	0.00185
+Maribacter sp. T28	1836467	S	31	11	42	0.00021
+Maribacter sp. HTCC2170	313603	S	19	3	22	0.00011
+Maribacter cobaltidurans	1178778	S	19	13	32	0.00016
+Maribacter sp. MAR_2009_60	1250153	S	11	17	28	0.00014
+Maribacter sp. 1_2014MBL_MicDiv	1644130	S	10	15	25	0.00012
+Formosa agariphila	320324	S	37	9	46	0.00023
+Formosa sp. Hel1_33_131	1336794	S	37	5	42	0.00021
+Formosa sp. Hel1_31_208	1798225	S	23	4	27	0.00013
+Formosa sp. Hel3_A1_48	1336795	S	16	10	26	0.00013
+Lutibacter profundi	1622118	S	47	6	53	0.00026
+Lutibacter sp. LPB0138	1850246	S	47	39	86	0.00042
+Lacinutrix sp. Bg11-31	2057808	S	37	8	45	0.00022
+Lacinutrix sp. 5H-3-7-4	983544	S	31	22	53	0.00026
+Lacinutrix venerupis	1486034	S	17	7	24	0.00012
+Myroides odoratus	256	S	36	3	39	0.00019
+Myroides odoratimimus	76832	S	19	142	161	0.00079
+Aquimarina sp. AD10	1714849	S	25	3	28	0.00014
+Aquimarina sp. BL5	1714860	S	24	6	30	0.00015
+Aquimarina sp. AD1	1714848	S	23	7	30	0.00015
+Olleya aquimaris	639310	S	39	32	71	0.00035
+Olleya sp. Bg11-27	2058135	S	25	8	33	0.00016
+Kordia sp. SMS9	2282170	S	55	3	58	0.00028
+Dokdonia sp. Dokd-P16	2173169	S	12	24	36	0.00018
+Mariniflexile sp. TRM1-10	2027857	S	51	5	56	0.00027
+Salegentibacter sp. T436	1729720	S	28	69	97	0.00048
+Salegentibacter salegens	143223	S	17	4	21	0.00010
+Zunongwangia profunda	398743	S	46	113	159	0.00078
+Siansivirga zeaxanthinifaciens	762954	S	45	15	60	0.00029
+Muricauda ruestringensis	111501	S	22	1	23	0.00011
+Muricauda lutaonensis	516051	S	21	0	21	0.00010
+Algibacter alginicilyticus	1736674	S	41	16	57	0.00028
+Flagellimonas sp. HME9304	1383885	S	39	2	41	0.00020
+Seonamhaeicola sp. S2-3	1936081	S	37	10	47	0.00023
+Croceibacter atlanticus	313588	S	37	9	46	0.00023
+Weeksella virosa	1014	S	33	9	42	0.00021
+Arenibacter algicola	616991	S	32	4	36	0.00018
+Sediminicola sp. YIK13	1453352	S	31	6	37	0.00018
+Tamlana sp. UJ94	2069432	S	29	7	36	0.00018
+Aequorivita sublithincola	101385	S	29	2	31	0.00015
+Robiginitalea biformata	252307	S	28	1	29	0.00014
+Ornithobacterium rhinotracheale	28251	S	28	0	28	0.00014
+Zobellia galactanivorans	63186	S	27	2	29	0.00014
+Wenyingzhuangia fucanilytica	1790137	S	27	7	34	0.00017
+Gillisia sp. Hel1_33_143	1336796	S	26	17	43	0.00021
+Aureitalea sp. RR4-38	2094025	S	24	1	25	0.00012
+Psychroflexus torquis	57029	S	23	1	24	0.00012
+Gilvibacter sp. SZ-19	754429	S	17	3	20	0.00010
+Flavivirga eckloniae	1803846	S	15	1	16	0.00008
+Fluviicola taffensis	191579	S	178	10	188	0.00092
+Owenweeksia hongkongensis	253245	S	48	1	49	0.00024
+Candidatus Sulcia muelleri	336810	S	16	53	69	0.00034
+Runella sp. HYN0085	2259595	S	193	10	203	0.00100
+Runella slithyformis	106	S	176	7	183	0.00090
+Spirosoma aerolatum	1211326	S	47	1	48	0.00024
+Spirosoma pollinicola	2057025	S	43	16	59	0.00029
+Spirosoma radiotolerans	1379870	S	37	7	44	0.00022
+Spirosoma rigui	564064	S	34	4	38	0.00019
+Spirosoma montaniterrae	1178516	S	33	1	34	0.00017
+Leadbetterella byssophila	316068	S	186	64	250	0.00123
+Fibrella aestuarina	651143	S	47	1	48	0.00024
+Fibrella sp. ES10-3-2-2	1834519	S	44	8	52	0.00025
+Cytophaga hutchinsonii	985	S	80	2	82	0.00040
+Pseudarcicella sp. HME7025	2183547	S	78	22	100	0.00049
+Dyadobacter fermentans	94254	S	66	3	69	0.00034
+Arcticibacterium luteifluviistationis	1784714	S	24	11	35	0.00017
+Hymenobacter sp. APR13	1356852	S	59	16	75	0.00037
+Hymenobacter sp. sh-6	2319843	S	59	5	64	0.00031
+Hymenobacter sedentarius	1411621	S	57	6	63	0.00031
+Hymenobacter sp. PAMC 26628	1484118	S	46	12	58	0.00028
+Hymenobacter swuensis	1446467	S	44	9	53	0.00026
+Hymenobacter sp. PAMC 26554	1484116	S	42	4	46	0.00023
+Hymenobacter nivis	1850093	S	39	12	51	0.00025
+Hymenobacter sp. DG25B	1385664	S	26	25	51	0.00025
+Hymenobacter sp. DG25A	1385663	S	24	26	50	0.00025
+Pontibacter akesuensis	388950	S	42	23	65	0.00032
+Pontibacter actiniarum	323450	S	40	21	61	0.00030
+Pontibacter korlensis	400092	S	31	7	38	0.00019
+Rufibacter sp. DG31D	1379910	S	31	2	33	0.00016
+Rufibacter sp. DG15C	1379909	S	27	11	38	0.00019
+Rufibacter tibetensis	512763	S	16	3	19	0.00009
+Algoriphagus sp. M8-2	1727163	S	61	4	65	0.00032
+Algoriphagus machipongonensis	388413	S	27	1	28	0.00014
+Aquiflexum balticum	280473	S	66	8	74	0.00036
+Cyclobacterium amurskyense	320787	S	38	1	39	0.00019
+Cyclobacterium marinum	104	S	21	4	25	0.00012
+Belliella baltica	232259	S	52	31	83	0.00041
+Echinicola vietnamensis	390884	S	29	32	61	0.00030
+Echinicola strongylocentroti	1795355	S	20	1	21	0.00010
+Chryseolinea sp. KIS68-18	2321403	S	225	5	230	0.00113
+Cytophagales bacterium TFI 002	1945892	S	35	11	46	0.00023
+Flammeovirgaceae bacterium 311	1257021	S	62	5	67	0.00033
+Marivirga tractuosa	1006	S	45	35	80	0.00039
+Flammeovirga sp. MY04	1191459	S	26	1	27	0.00013
+Bernardetia litoralis	999	S	66	7	73	0.00036
+Candidatus Cardinium hertigii	247481	S	10	6	16	0.00008
+Candidatus Amoebophilus asiaticus	281120	S	13	0	13	0.00006
+Persicobacter sp. JZB09	1085624	S	39	1	40	0.00020
+Chitinophaga pinensis	79329	S	69	7	76	0.00037
+Chitinophaga sp. MD30	2033437	S	48	4	52	0.00025
+Chitinophaga caeni	2029983	S	44	6	50	0.00025
+Arachidicoccus sp. KIS59-12	2341117	S	95	16	111	0.00054
+Arachidicoccus sp. BS20	1850526	S	59	119	178	0.00087
+Niabella ginsenosidivorans	1176587	S	73	15	88	0.00043
+Niabella soli	446683	S	72	20	92	0.00045
+Niastella koreensis	354356	S	122	22	144	0.00071
+Pseudoflavitalea sp. 5GH32-13	2315862	S	100	8	108	0.00053
+Filimonas lacunae	477680	S	95	20	115	0.00056
+Flavisolibacter tropicus	1492898	S	78	18	96	0.00047
+Bacteroides fragilis	817	S	34	8	42	0.00021
+Bacteroides coprosuis	151276	S	30	5	35	0.00017
+Bacteroides heparinolyticus	28113	S	19	13	32	0.00016
+Bacteroides ovatus	28116	S	19	2	21	0.00010
+Bacteroides caecimuris	1796613	S	18	18	36	0.00018
+Bacteroides cellulosilyticus	246787	S	17	7	24	0.00012
+Bacteroides caccae	47678	S	14	0	14	0.00007
+Bacteroides zoogleoformans	28119	S	13	9	22	0.00011
+Bacteroides salanitronis	376805	S	13	10	23	0.00011
+Bacteroides thetaiotaomicron	818	S	12	1	13	0.00006
+Bacteroides helcogenes	290053	S	11	0	11	0.00005
+Prevotella intermedia	28131	S	22	16	38	0.00019
+Prevotella dentalis	52227	S	21	11	32	0.00016
+Prevotella ruminicola	839	S	13	0	13	0.00006
+Prevotella enoeca	76123	S	10	6	16	0.00008
+Fermentimonas caenicola	1562970	S	32	4	36	0.00018
+Porphyromonas gingivalis	837	S	15	4	19	0.00009
+Petrimonas mucosa	1642646	S	21	2	23	0.00011
+Tannerella forsythia	28112	S	31	7	38	0.00019
+Tannerella sp. oral taxon HOT-286	712710	S	24	3	27	0.00013
+Alistipes finegoldii	214856	S	22	9	31	0.00015
+Alistipes shahii	328814	S	20	14	34	0.00017
+Mucinivorans hirudinis	1433126	S	12	1	13	0.00006
+Bacteroidales bacterium CF	1400053	S	19	7	26	0.00013
+Candidatus Azobacteroides pseudotrichonymphae	511435	S	11	0	11	0.00005
+Odoribacter splanchnicus	28118	S	29	3	32	0.00016
+Proteiniphilum saccharofermentans	1642647	S	28	2	30	0.00015
+Barnesiella viscericola	397865	S	26	41	67	0.00033
+Paludibacter propionicigenes	185300	S	22	0	22	0.00011
+Muribaculum intestinale	1796646	S	11	0	11	0.00005
+Draconibacterium orientale	1168034	S	57	7	64	0.00031
+Alkalitalea saponilacus	889453	S	35	2	37	0.00018
+Marinifilaceae bacterium SPP2	1717717	S	34	1	35	0.00017
+Salinivirga cyanobacteriivorans	1307839	S	27	0	27	0.00013
+Mucilaginibacter gotjawali	1550579	S	66	5	71	0.00035
+Mucilaginibacter sp. PAMC 26640	1300914	S	58	10	68	0.00033
+Mucilaginibacter mallensis	652787	S	42	5	47	0.00023
+Mucilaginibacter paludis	423351	S	39	2	41	0.00020
+Mucilaginibacter sp. BJC16-A31	1234841	S	35	4	39	0.00019
+Pedobacter ginsengisoli	363852	S	63	11	74	0.00036
+Pedobacter cryoconitis	188932	S	51	10	61	0.00030
+Pedobacter heparinus	984	S	48	7	55	0.00027
+Pedobacter sp. PACM 27299	1727164	S	39	15	54	0.00026
+Pedobacter steynii	430522	S	35	6	41	0.00020
+Sphingobacterium sp. ML3W	1538644	S	59	50	109	0.00053
+Sphingobacterium sp. 21	743722	S	43	13	56	0.00027
+Sphingobacterium mizutaii	1010	S	33	23	56	0.00027
+Solitalea canadensis	995	S	86	7	93	0.00046
+Pseudopedobacter saltans	151895	S	58	225	283	0.00139
+Sphingobacteriaceae bacterium GW460-11-11-14-LB5	1986952	S	57	10	67	0.00033
+Haliscomenobacter hydrossis	2350	S	546	7	553	0.00271
+Saprospira grandis	1008	S	20	1	21	0.00010
+Rhodothermaceae bacterium RA	1779382	S	20	32	52	0.00025
+Rhodothermaceae bacterium	2026787	S	14	22	36	0.00018
+Rhodothermus marinus	29549	S	56	1	57	0.00028
+Salinibacter ruber	146919	S	32	0	32	0.00016
+Bacteroidetes bacterium Omega	1457365	S	24	0	24	0.00012
+Chlorobaculum limnaeum	274537	S	73	6	79	0.00039
+Chlorobaculum parvum	274539	S	13	1	14	0.00007
+Chlorobaculum tepidum	1097	S	11	2	13	0.00006
+Chlorobium chlorochromatii	337090	S	42	0	42	0.00021
+Chlorobium phaeobacteroides	1096	S	18	11	29	0.00014
+Pelodictyon luteolum	1100	S	18	4	22	0.00011
+Ignavibacterium album	591197	S	30	2	32	0.00016
+Gemmatirosa kalamazoonesis	861299	S	205	22	227	0.00111
+Gemmatimonas aurantiaca	173480	S	37	0	37	0.00018
+Gemmatimonas phototrophica	1379270	S	36	0	36	0.00018
+Fibrobacter succinogenes	833	S	10	0	10	0.00005
+Opitutus sp. GAS368	1882749	S	854	70	924	0.00453
+Opitutus terrae	107709	S	217	16	233	0.00114
+Lacunisphaera limnophila	1838286	S	220	23	243	0.00119
+Opitutaceae bacterium TAV5	794903	S	151	2	153	0.00075
+Ereboglobus luteus	1796921	S	59	0	59	0.00029
+Verrucomicrobium spinosum	2736	S	178	0	178	0.00087
+Verrucomicrobium sp. GAS474	1882831	S	78	1	79	0.00039
+Akkermansia glycaniphila	1679444	S	16	0	16	0.00008
+Akkermansia muciniphila	239935	S	15	1	16	0.00008
+Verrucomicrobia bacterium	2026799	S	143	8	151	0.00074
+Verrucomicrobia bacterium IMCC26134	1637999	S	67	13	80	0.00039
+Planctomyces sp. SH-PL14	1632864	S	133	28	161	0.00079
+Planctomyces sp. SH-PL62	1636152	S	128	47	175	0.00086
+Pirellula staleyi	125	S	64	0	64	0.00031
+Rubinisphaera brasiliensis	119	S	48	0	48	0.00024
+Planctopirus limnophila	120	S	36	0	36	0.00018
+Fuerstia marisgermanicae	1891926	S	32	0	32	0.00016
+Rhodopirellula baltica	265606	S	21	0	21	0.00010
+Thermogutta terrifontis	1331910	S	14	0	14	0.00007
+Gemmata obscuriglobus	114	S	214	11	225	0.00110
+Gemmata sp. SH-PL17	1630693	S	178	8	186	0.00091
+Paludisphaera borealis	1387353	S	98	37	135	0.00066
+Singulisphaera acidiphila	466153	S	68	10	78	0.00038
+Isosphaera pallida	128	S	54	0	54	0.00026
+Candidatus Kuenenia stuttgartiensis	174633	S	11	0	11	0.00005
+Phycisphaera mikurensis	547188	S	145	4	149	0.00073
+Simkania negevensis	83561	S	48	0	48	0.00024
+Kiritimatiella glycovorans	1307763	S	20	40	60	0.00029
+Victivallales bacterium CCUG 44730	2094242	S	18	19	37	0.00018
+Nitrospira defluvii	330214	S	1445	304	1749	0.00858
+Nitrospira moscoviensis	42253	S	62	4	66	0.00032
+Candidatus Nitrospira inopinata	1715989	S	45	4	49	0.00024
+Nitrospira japonica	1325564	S	43	2	45	0.00022
+Turneriella parva	29510	S	816	0	816	0.00400
+Leptospira biflexa	172	S	38	0	38	0.00019
+Leptospira interrogans	173	S	29	6	35	0.00017
+Leptospira santarosai	28183	S	18	8	26	0.00013
+Leptospira borgpetersenii	174	S	13	0	13	0.00006
+Spirochaeta thermophila	154	S	11	0	11	0.00005
+Sediminispirochaeta smaragdinae	55206	S	12	3	15	0.00007
+Terriglobus roseus	392734	S	28	2	30	0.00015
+Terriglobus saanensis	870903	S	19	1	20	0.00010
+Candidatus Koribacter versatilis	658062	S	37	0	37	0.00018
+Granulicella mallensis	940614	S	18	0	18	0.00009
+Granulicella tundricola	940615	S	14	0	14	0.00007
+Acidobacterium capsulatum	33075	S	20	0	20	0.00010
+Acidobacteriaceae bacterium SBC82	2211140	S	17	0	17	0.00008
+Luteitalea pratensis	1855912	S	144	0	144	0.00071
+Candidatus Solibacter usitatus	332163	S	100	0	100	0.00049
+Chloracidobacterium thermophilum	458033	S	41	7	48	0.00024
+Candidatus Saccharibacteria bacterium YM_S32_TM7_50_20	2056494	S	43	0	43	0.00021
+Candidatus Saccharibacteria oral taxon TM7x	1476577	S	16	6	22	0.00011
+Candidatus Gracilibacteria bacterium HOT-871	1540872	S	25	1	26	0.00013
+bacterium 2013Arg42i	1561003	S	12	0	12	0.00006
+Fusobacterium nucleatum	851	S	13	7	20	0.00010
+Aminomonas paucivorans	81412	S	13	3	16	0.00008
+Flexistipes sinusarabici	2352	S	12	0	12	0.00006
+Elusimicrobium minutum	423605	S	11	4	15	0.00007
+Caldithrix abyssi	187145	S	20	0	20	0.00010
+Homo sapiens	9606	S	6120	562	6682	0.03277
+Halobiforma lacisalsi	229731	S	18	2	20	0.00010
+Halopiger xanaduensis	387343	S	11	0	11	0.00005
+Haloferax gibbonsii	35746	S	13	8	21	0.00010
+Salinigranum rubrum	755307	S	11	2	13	0.00006
+Halomicrobium mukohataei	57705	S	10	0	10	0.00005
+Halobacterium hubeiense	1407499	S	13	8	21	0.00010
+Pandoravirus dulcis	1349409	S	10	0	10	0.00005
+uncultured crAssphage	1211417	S	14	0	14	0.00007

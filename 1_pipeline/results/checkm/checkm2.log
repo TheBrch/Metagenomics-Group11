@@ -1,0 +1,10 @@
+[12/08/2026 04:16:19 AM] INFO: Running CheckM2 version 1.0.2
+[12/08/2026 04:16:19 AM] INFO: Custom database path provided for predict run. Checking database at /home/projects/co_23260/data/databases/CheckM2_database/uniref100.KO.1.dmnd...
+[12/08/2026 04:16:26 AM] INFO: Running quality prediction workflow with 40 threads.
+[12/08/2026 04:17:31 AM] INFO: Calling genes in 3340 bins with 40 threads:
+[12/08/2026 05:24:59 AM] INFO: Calculating metadata for 3340 bins with 40 threads:
+[12/08/2026 05:25:08 AM] INFO: Annotating input genomes with DIAMOND using 40 threads
+[12/08/2026 06:23:58 AM] INFO: Processing DIAMOND output
+[12/08/2026 06:24:13 AM] INFO: Predicting completeness and contamination using ML models.
+[12/08/2026 06:26:28 AM] INFO: Parsing all results and constructing final output table.
+[12/08/2026 06:26:29 AM] INFO: CheckM2 finished successfully.
