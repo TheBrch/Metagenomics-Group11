@@ -6,7 +6,7 @@ Analysis of long-read (PacBio HiFi)
 
 The project has three parts:
 
-1. Analysis pipeline
+1. [Analysis pipeline](#1-pipeline)
 2. Data visualization (WIP)
 3. Final poster (WIP)
 
