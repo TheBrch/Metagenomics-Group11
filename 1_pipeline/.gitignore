@@ -4,6 +4,7 @@
 SRA/
 raw_reads/*.fastq
 results/all_bins/
+results/assembly/*/contigs.fasta.gz
 results/checkm/diamond_output/
 results/checkm/protein_files/
 results/drep/data/
