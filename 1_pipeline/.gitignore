@@ -1,7 +1,8 @@
 *.bam
 *.sam
-.snakemake
+.snakemake/
 SRA/
 raw_reads/*.fastq
 results/fastplong/*.fastq.gz
 snakemake.*log
+tmp/
