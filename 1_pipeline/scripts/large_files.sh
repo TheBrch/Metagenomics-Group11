@@ -60,18 +60,13 @@ tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
 list=$tmp/list
 
-# list the .gitignore files this script wrote (they start with MARK)
-generated() { grep -rlZ --include=.gitignore -xF "$MARK" "$dir" || true; }
+# remove the .gitignore files this script wrote last time
+{ grep -rlZ --include=.gitignore -xF "$MARK" "$dir" || true; } |
+  xargs -0r rm -f
 
-# find large files: anything git would track,
-# plus what this script ignored last time
-{
-  git ls-files -z -co --exclude-standard -- "$dir"
-  generated | while IFS= read -r -d '' g; do
-    d=$(dirname "$g")
-    sed -n "s|^/|$d/|p" "$g" | tr '\n' '\0'
-  done
-} | while IFS= read -r -d '' f; do
+# find large files: anything git would track
+git ls-files -z -co --exclude-standard -- "$dir" |
+while IFS= read -r -d '' f; do
   if [ -f "$f" ] && [ ! -L "$f" ] && [ "$(stat -c %s "$f")" -gt "$limit" ]
   then
     printf '%s\0' "$f"
@@ -88,10 +83,6 @@ while IFS= read -r -d '' f; do
     echo "ERROR: $g was not written by this script" >&2
     exit 1
   fi
-done <"$list"
-generated | xargs -0r rm -f
-while IFS= read -r -d '' f; do
-  g=$(dirname "$f")/.gitignore
   [ -e "$g" ] || echo "$MARK" >"$g"
   echo "/$(basename "$f")" >>"$g"
 done <"$list"
