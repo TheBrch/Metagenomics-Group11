@@ -1,3 +1,4 @@
 .snakemake
 raw_reads/*.fastq
+SRA/
 snakemake.*log

@@ -41,10 +41,36 @@ rule large_files:
         "bash {input.script} --limit-mb {params.limit_mb} results {output}"
 
 
+rule fasterq_dump:
+    input:
+        "SRA/{sample}.sra",
+    output:
+        "raw_reads/{sample}.fastq",
+    conda:
+        "envs/sra.yaml"
+    threads: 8
+    params:
+        outdir="raw_reads",
+    shell:
+        "fasterq-dump {input} -e {threads} -t 'SRA/tmp_fasterq_dump_{wildcards.sample}' -O {params.outdir}"
+
+
+rule prefetch:
+    output:
+        temp("SRA/{sample}.sra"),
+    conda:
+        "envs/sra.yaml"
+    shell:
+        """
+        prefetch {wildcards.sample} --max-size u -p -o {output} \
+            && vdb-validate {output}
+        """
+
+
 # Replaces bbduk + fastp
 rule fastplong:
     input:
-        infile1="raw_reads/{sample}.fastq",
+        infile1=ancient("raw_reads/{sample}.fastq"),
         adapters="pacbio_adapters.fa",
     output:
         out="results/fastplong/{sample}.fastplong.trim.fastq.gz",
@@ -67,7 +93,7 @@ rule fastplong:
 # Replaces FastQC
 rule nanoplot:
     input:
-        "raw_reads/{sample}.fastq",
+        ancient("raw_reads/{sample}.fastq"),
     output:
         "results/nanoplot/{sample}/{sample}_NanoPlot-report.html",
     envmodules:
