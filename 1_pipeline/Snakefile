@@ -3,12 +3,6 @@ SAMPLES = ["SRR35571890", "SRR35571891", "SRR35571892", "SRR35571893", "SRR35571
 
 rule all:
     input:
-        "results/large_files.sha256",
-
-
-# Sync git:  git rm -r -q --cached results && git add results
-rule large_files:
-    input:
         # fastplong report
         expand("results/fastplong/{sample}.html", sample=SAMPLES),
         # NanoPlot
@@ -32,13 +26,6 @@ rule large_files:
         ),
         # GTDB-tk
         "results/gtdbtk/classify.done",
-        script="scripts/large_files.sh",
-    output:
-        "results/large_files.sha256",
-    params:
-        limit_mb=95,
-    shell:
-        "bash {input.script} --limit-mb {params.limit_mb} results {output}"
 
 
 rule fasterq_dump:
@@ -432,3 +419,16 @@ rule pipeline_map:
         """
         slitherflow auto . --snakemake {params.snakemake} -o {output.svg} --png --overwrite-spec -- -s {input}
         """
+
+
+# Sync git:  git rm -r -q --cached results && git add results
+rule large_files:
+    input:
+        rules.all.input,
+        script="scripts/large_files.sh",
+    output:
+        "results/large_files.sha256",
+    params:
+        limit_mb=95,
+    shell:
+        "bash {input.script} --limit-mb {params.limit_mb} results {output}"
