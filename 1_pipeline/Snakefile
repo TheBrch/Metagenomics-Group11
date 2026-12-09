@@ -428,7 +428,11 @@ rule large_files:
         script="scripts/large_files.sh",
     output:
         "results/large_files.sha256",
+    envmodules:
+        "tools",
+        "pigz/2.8",
+    threads: workflow.cores
     params:
         limit_mb=95,
     shell:
-        "bash {input.script} --limit-mb {params.limit_mb} results {output}"
+        "bash {input.script} --limit-mb {params.limit_mb} --threads {threads} results {output}"
