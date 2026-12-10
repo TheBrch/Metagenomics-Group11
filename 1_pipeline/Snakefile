@@ -26,6 +26,7 @@ rule all:
         ),
         # GTDB-tk
         "results/gtdbtk/classify.done",
+        "results/gtdbtk_infer/gtdbtk.unrooted.tree",
 
 
 rule fasterq_dump:
@@ -404,6 +405,26 @@ rule gtdb_tk:
         export GTDBTK_DATA_PATH={params.db}
         gtdbtk classify_wf --genome_dir {params.indir} --out_dir {params.outdir} --extension fa --cpus {threads} --skip_ani_screen
         touch {output.flag}
+        """
+
+
+rule gtdbtk_infer:
+    input:
+        flag="results/gtdbtk/classify.done",
+    output:
+        tree="results/gtdbtk_infer/gtdbtk.unrooted.tree",
+    envmodules:
+        "tools",
+        "gtdbtk/2.6.1",
+    threads: 40
+    params:
+        msa="results/gtdbtk/align/gtdbtk.bac120.user_msa.fasta.gz",
+        outdir="results/gtdbtk_infer",
+        db=rules.gtdb_tk.params.db,
+    shell:
+        """
+        export GTDBTK_DATA_PATH={params.db}
+        gtdbtk infer --msa_file {params.msa} --out_dir {params.outdir} --cpus {threads}
         """
 
 
