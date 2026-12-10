@@ -400,7 +400,7 @@ rule gtdb_tk:
         indir="results/drep/dereplicated_genomes/",
     shell:
         """
-        gtdbtk classify_wf --genome_dir {params.indir} --out_dir {params.outdir} --extension fa --cpus {threads} --skip_ani_screen
+        gtdbtk classify_wf --genome_dir {params.indir} --out_dir {params.outdir} --extension fa --cpus {threads} --place_species
         touch {output.flag}
         """
 
