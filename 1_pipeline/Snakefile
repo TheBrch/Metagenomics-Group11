@@ -393,14 +393,16 @@ rule gtdb_tk:
         flag="results/gtdbtk/classify.done",
     envmodules:
         "tools",
-        "gtdbtk/2.1.1",
+        "gtdbtk/2.6.1",
     threads: 40
     params:
         outdir="results/gtdbtk",
         indir="results/drep/dereplicated_genomes/",
+        db="/home/databases/metagenomics/gtdb/data/releases/release220",
     shell:
         """
-        gtdbtk classify_wf --genome_dir {params.indir} --out_dir {params.outdir} --extension fa --cpus {threads}
+        export GTDBTK_DATA_PATH={params.db}
+        gtdbtk classify_wf --genome_dir {params.indir} --out_dir {params.outdir} --extension fa --cpus {threads} --skip_ani_screen
         touch {output.flag}
         """
 
