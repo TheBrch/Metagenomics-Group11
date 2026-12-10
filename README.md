@@ -23,7 +23,7 @@ Run it from `1_pipeline/` (Snakemake 8.20.5, conda and environment modules):
 sbatch config.sh
 ```
 
-Optional rules, run as `snakemake -c <cores> --use-envmodules <rule>`:
+Optional rules, run as `snakemake -c <cores> --use-envmodules --use-conda <rule>`:
 
 - `pipeline_draft`: writes a [slitherFlow](https://github.com/mikemartinez99/slitherFlow) starter yaml configuration, `results/pipeline_map.yaml`.
   It runs only when that file is missing, so hand edits are kept.
