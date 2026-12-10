@@ -1,0 +1,99 @@
+{
+    "version": "2.6.1",
+    "command_line": "gtdbtk classify_wf --genome_dir results/drep/dereplicated_genomes/ --out_dir results/gtdbtk --extension fa --cpus 40 --skip_ani_screen",
+    "database_version": "r220",
+    "database_path": "/home/databases/metagenomics/gtdb/data/releases/release220",
+    "steps": [
+        {
+            "name": "identify",
+            "output_dir": "results/gtdbtk",
+            "starts_at": "2026-12-10T19:59:48.558343",
+            "ends_at": "2026-12-10T20:14:42.711523",
+            "duration": "0:14:54",
+            "status": "completed",
+            "genes": false,
+            "extension": "fa",
+            "write_single_copy_genes": false,
+            "genome_dir": "results/drep/dereplicated_genomes/",
+            "batchfile": null,
+            "output_files": {
+                "all": [
+                    "results/gtdbtk/identify/gtdbtk.failed_genomes.tsv",
+                    "results/gtdbtk/identify/gtdbtk.translation_table_summary.tsv"
+                ],
+                "ar53": [
+                    "results/gtdbtk/identify/gtdbtk.ar53.markers_summary.tsv"
+                ],
+                "bac120": [
+                    "results/gtdbtk/identify/gtdbtk.bac120.markers_summary.tsv"
+                ]
+            }
+        },
+        {
+            "name": "align",
+            "output_dir": "results/gtdbtk",
+            "starts_at": "2026-12-10T20:14:42.711820",
+            "ends_at": "2026-12-10T20:18:45.158820",
+            "duration": "0:04:02",
+            "status": "completed",
+            "identify_dir": "results/gtdbtk",
+            "skip_gtdb_refs": false,
+            "taxa_filter": null,
+            "min_perc_aa": 10,
+            "custom_msa_filters": false,
+            "skip_trimming": false,
+            "rnd_seed": null,
+            "cols_per_gene": null,
+            "min_consensus": null,
+            "max_consensus": null,
+            "min_perc_taxa": null,
+            "outgroup_taxon": null,
+            "output_files": {
+                "bac120": [
+                    "results/gtdbtk/align/gtdbtk.bac120.filtered.tsv",
+                    "results/gtdbtk/align/gtdbtk.bac120.msa.fasta",
+                    "results/gtdbtk/align/gtdbtk.bac120.user_msa.fasta"
+                ],
+                "ar53": [
+                    "results/gtdbtk/align/gtdbtk.ar53.filtered.tsv",
+                    "results/gtdbtk/align/gtdbtk.ar53.msa.fasta",
+                    "results/gtdbtk/align/gtdbtk.ar53.user_msa.fasta"
+                ]
+            }
+        },
+        {
+            "name": "classify",
+            "output_dir": "results/gtdbtk",
+            "starts_at": "2026-12-10T20:18:45.159073",
+            "ends_at": "2026-12-10T21:24:45.776088",
+            "duration": "1:06:00",
+            "status": "completed",
+            "align_dir": "results/gtdbtk",
+            "genome_dir": "results/drep/dereplicated_genomes/",
+            "batchfile": null,
+            "scratch_dir": null,
+            "debug_option": false,
+            "full_tree": false,
+            "skip_ani_screen": true,
+            "output_files": {
+                "ar53": [
+                    "results/gtdbtk/classify/gtdbtk.ar53.summary.tsv"
+                ],
+                "bac120": [
+                    "results/gtdbtk/classify/gtdbtk.backbone.bac120.classify.tree",
+                    "results/gtdbtk/classify/gtdbtk.bac120.classify.tree.8.tree",
+                    "results/gtdbtk/classify/gtdbtk.bac120.classify.tree.3.tree",
+                    "results/gtdbtk/classify/gtdbtk.bac120.classify.tree.1.tree",
+                    "results/gtdbtk/classify/gtdbtk.bac120.classify.tree.6.tree",
+                    "results/gtdbtk/classify/gtdbtk.bac120.classify.tree.4.tree",
+                    "results/gtdbtk/classify/gtdbtk.bac120.classify.tree.5.tree",
+                    "results/gtdbtk/classify/gtdbtk.bac120.classify.tree.7.tree",
+                    "results/gtdbtk/classify/gtdbtk.bac120.tree.mapping.tsv",
+                    "results/gtdbtk/classify/gtdbtk.bac120.summary.tsv"
+                ]
+            }
+        }
+    ],
+    "output_dir": "results/gtdbtk",
+    "path": "results/gtdbtk/gtdbtk.json"
+}
