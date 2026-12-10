@@ -25,7 +25,9 @@ sbatch config.sh
 
 Optional rules, run as `snakemake -c <cores> --use-envmodules <rule>`:
 
-- `pipeline_map`: uses [slitherFlow](https://github.com/mikemartinez99/slitherFlow) to draw the subway diagram above.
+- `pipeline_draft`: writes a [slitherFlow](https://github.com/mikemartinez99/slitherFlow) starter yaml configuration, `results/pipeline_map.yaml`.
+  It runs only when that file is missing, so hand edits are kept.
+- `pipeline_map`: draws the subway diagram above from that yaml configuration.
 - `large_files`: lists results over 95 MiB in `.gitignore` files and packs them into a split archive for a GitHub release.
   Afterwards run `git rm -r -q --cached results && git add results`.
 

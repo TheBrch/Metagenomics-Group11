@@ -428,19 +428,30 @@ rule gtdbtk_infer:
         """
 
 
-rule pipeline_map:
-    input:
-        workflow.snakefile,
+rule pipeline_draft:
     output:
-        svg="results/pipeline_map.svg",
-        png="results/pipeline_map.png",
+        yaml="results/pipeline_map.yaml",
     conda:
         "envs/slitherflow.yaml"
     params:
         snakemake=__import__("shutil").which("snakemake") or "snakemake",
     shell:
         """
-        slitherflow auto . --snakemake {params.snakemake} -o {output.svg} --png --overwrite-spec -- -s {input}
+        slitherflow draft . --snakemake {params.snakemake} -o {output.yaml}
+        """
+
+
+rule pipeline_map:
+    input:
+        yaml="results/pipeline_map.yaml",
+    output:
+        svg="results/pipeline_map.svg",
+        png="results/pipeline_map.png",
+    conda:
+        "envs/slitherflow.yaml"
+    shell:
+        """
+        slitherflow render {input.yaml} -o {output.svg} --png
         """
 
 
