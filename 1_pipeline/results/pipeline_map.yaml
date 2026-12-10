@@ -2,72 +2,140 @@
 # Rename stations, add tools/outputs, regroup lines and tune rows, then render with:
 #   slitherflow render this.yaml -o map.svg --png --pdf
 
-title: "1_pipeline"
-subtitle: "v1.0  ·  Snakemake"
-palette: okabe-ito             # line colours: okabe-ito, tol-bright, tol-vibrant, tol-muted, ibm, tab10, or a list of colours
-input: {label: "Input", sublabel: "", file: "IN"}   # file: text on the input icon, e.g. "FASTQ", "CSV", "NC"
+title: "Pipeline"
+subtitle: "Snakemake"
+palette: okabe-ito # line colours: okabe-ito, tol-bright, tol-vibrant, tol-muted, ibm, tab10, or a list of colours
 
-trunk:                      # steps every run goes through
+trunk: # steps every run goes through
   stations:
-    - {name: "Prefetch", tool: "", rule: prefetch}
-    - {name: "Fasterq dump", tool: "", rule: fasterq_dump}
-    - {name: "Fastplong", tool: "", rule: fastplong, feeds: [{line: line5, station: "Bbmap"}]}
-  lines: [line4, line1, line3, line2, line5]   # top -> bottom on the trunk
+    - {
+        name: "Download reads",
+        tool: "prefetch · SRA accession IDs",
+        rule: prefetch,
+      }
+    - {
+        name: "FASTQ conversion",
+        tool: "fasterq-dump",
+        rule: fasterq_dump,
+        outputs:
+          [
+            {
+              file: "FASTQ",
+              label: "PacBio HiFi reads",
+              color: "#57606a",
+              dx: -90,
+              dy: -90,
+            },
+          ],
+      }
+    - { name: "Trimming & filtering", tool: "fastplong", rule: fastplong }
+  lines: [
+      align_silva,
+      align_resfinder,
+      assembly,
+      qc,
+      kmers_kraken2,
+      kmers_kraken,
+    ] # top -> bottom on the trunk
+  split_gap: 90
 
 lines:
-  line1:
-    name: "Kraken"
-    row: -1            # negative = above the trunk
+  qc:
+    name: "Trimming & QC"
+    color: "#000000"
+    row: 0.6
+    to: { line: binning, station: "Read mapping" }
+    stations: []
+  kmers_kraken:
+    name: "K-mers & mapping"
+    color: "#E69F00"
+    row: 1.8
     to: "none"
     stations:
-      - {name: "Kraken", tool: "", rule: kraken}
-  line2:
-    name: "Kraken2"
-    row: 1
+      - { name: "Read classification", tool: "Kraken", rule: kraken }
+  kmers_kraken2:
+    name: "K-mers & mapping"
+    color: "#E69F00"
+    row: 1.2
     to: "none"
     stations:
-      - {name: "Kraken2", tool: "", rule: kraken2}
-      - {name: "Bracken", tool: "", rule: bracken}
-  line3:
-    name: "Kma resfinder"
+      - { name: "Read classification", tool: "Kraken2", rule: kraken2 }
+      - { name: "Abundance estimation", tool: "Bracken", rule: bracken }
+  align_resfinder:
+    name: "Alignment & fragment counts"
+    color: "#CC79A7"
+    row: -0.6
+    to: "none"
+    stations:
+      - {
+          name: "AMR gene counts",
+          tool: "KMA · ResFinder",
+          rule: kma_resfinder,
+        }
+  align_silva:
+    name: "Alignment & fragment counts"
+    color: "#CC79A7"
+    row: -1.2
+    to: "none"
+    stations:
+      - { name: "rRNA gene counts", tool: "KMA · SILVA", rule: kma_silva }
+  assembly:
+    name: "Assembly"
+    color: "#D55E00"
     row: 0
     to: "none"
     stations:
-      - {name: "Kma resfinder", tool: "", rule: kma_resfinder}
-  line4:
-    name: "Kma silva"
-    row: -2            # negative = above the trunk
-    to: "none"
-    stations:
-      - {name: "Kma silva", tool: "", rule: kma_silva}
-  line5:
-    name: "Assembly"
-    row: 2
-    to: "none"
-    stations:
-      - {name: "Assembly", tool: "", rule: assembly}
-      - {name: "Rename", tool: "", rule: rename, feeds: [{line: line5, station: "Metabat2"}]}
-      - {name: "Bbmap", tool: "", rule: bbmap}
-      - {name: "Samtools", tool: "", rule: samtools}
-      - {name: "Jgi summarize", tool: "", rule: jgi_summarize}
-      - {name: "Metabat2", tool: "", rule: metabat2}
-      - {name: "Checkm2", tool: "", rule: checkm2}
-      - {name: "Make drep fofn", tool: "", rule: make_drep_fofn}
-      - {name: "Drep", tool: "", rule: dRep}
-      - {name: "Gtdb tk", tool: "", rule: gtdb_tk}
-  side6:
-    name: "Nanoplot"
-    from: "Fasterq dump"
-    row: -2.6            # negative = above the trunk
+      - { name: "Assembly", tool: "metaMDBG", rule: assembly }
+      - {
+          name: "Contig filtering",
+          tool: "BBMap rename.sh · ≥1 kb",
+          rule: rename,
+        }
+  read_qc:
+    name: "Trimming & QC"
+    color: "#000000"
+    from: "FASTQ conversion"
+    row: -0.7
     # optional: true       # uncomment to draw it dashed, if these steps only run for some configs
     to: "none"
     stations:
-      - {name: "Nanoplot", tool: "", rule: nanoplot}
-  branch7:                    # branch of line5 (same colour and legend entry)
-    from: {line: line5, station: "Checkm2"}
-    row: 2.6
-    to: {line: line5, station: "Drep"}
+      - { name: "Read QC", tool: "NanoPlot", rule: nanoplot, x: 470 }
+  binning:
+    name: "Binning"
+    color: "#009E73"
+    from: { line: assembly, station: "Contig filtering" }
+    row: 0
     stations:
-      - {name: "Drep quality table", tool: "", rule: drep_quality_table}
+      - { name: "Read mapping", tool: "minimap2", rule: bbmap }
+      - { name: "BAM sorting", tool: "samtools", rule: samtools }
+      - {
+          name: "Contig depth",
+          tool: "jgi_summarize_bam_contig_depths",
+          rule: jgi_summarize,
+        }
+      - { name: "Binning", tool: "MetaBAT2", rule: metabat2 }
+  binqc:
+    name: "Binning QC"
+    color: "#56B4E9"
+    from: { line: binning, station: "Binning" }
+    row: 0
+    stations:
+      - { name: "Completeness & contamination", tool: "CheckM2", rule: checkm2 }
+      - { name: "Bin list", tool: "bash", rule: make_drep_fofn }
+      - { name: "Dereplication", tool: "dRep", rule: dRep, label: below }
+  quality_table: # branch of binqc (same colour and legend entry)
+    from: { line: binqc, station: "Completeness & contamination" }
+    row: -0.6
+    to: { line: binqc, station: "Dereplication" }
+    stations:
+      - { name: "Quality table", tool: "Python", rule: drep_quality_table }
+  taxonomy:
+    name: "Taxonomy"
+    color: "#0072B2"
+    from: { line: binqc, station: "Dereplication" }
+    row: 0
+    stations:
+      - { name: "Classification", tool: "GTDB-Tk classify_wf", rule: gtdb_tk }
+      - { name: "Phylogeny", tool: "GTDB-Tk infer", rule: gtdbtk_infer }
 
 footnote: ""

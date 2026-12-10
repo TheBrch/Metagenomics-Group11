@@ -1,77 +1,105 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2256 983" width="2256" height="983">
-<rect width="2256" height="983" fill="#ffffff"/>
-<text x="48.0" y="56.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328" text-anchor="start">1_pipeline</text>
-<text x="48.0" y="84.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#59636e" text-anchor="start">v1.0  ·  Snakemake</text>
-<path d="M418.0,465.0 L418.0,182.0 Q418.0,160.0 440.0,160.0 L673.0,160.0" fill="none" stroke="#0072B2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M112.0,518.0 L596.0,518.0 Q618.0,518.0 633.6,533.6 L842.4,742.4 Q858.0,758.0 880.0,758.0 L2178.0,758.0" fill="none" stroke="#56B4E9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M112.0,508.0 L596.0,508.0 Q618.0,508.0 633.6,523.6 L722.4,612.4 Q738.0,628.0 760.0,628.0 L1058.0,628.0" fill="none" stroke="#E69F00" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M112.0,498.0 L596.0,498.0 Q618.0,498.0 640.0,498.0 L918.0,498.0" fill="none" stroke="#CC79A7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M112.0,488.0 L596.0,488.0 Q618.0,488.0 633.6,472.4 L722.4,383.6 Q738.0,368.0 760.0,368.0 L918.0,368.0" fill="none" stroke="#009E73" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M112.0,478.0 L596.0,478.0 Q618.0,478.0 633.6,462.4 L842.4,253.6 Q858.0,238.0 880.0,238.0 L918.0,238.0" fill="none" stroke="#D55E00" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1836.0,836.0 L1938.0,836.0 Q1960.0,836.0 1975.6,820.4 L2030.0,766.0" fill="none" stroke="#ffffff" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1758.0,758.0 L1820.4,820.4 Q1836.0,836.0 1858.0,836.0 L1938.0,836.0 Q1960.0,836.0 1975.6,820.4 L2030.0,766.0" fill="none" stroke="#56B4E9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M600.7,543.7 L734.4,677.4 Q750.0,693.0 772.0,693.0 L1111.0,693.0 Q1133.0,693.0 1148.6,708.6 L1185.3,745.3" fill="none" stroke="#ffffff" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M588.0,531.0 L734.4,677.4 Q750.0,693.0 772.0,693.0 L1111.0,693.0 Q1133.0,693.0 1148.6,708.6 L1198.0,758.0" fill="none" stroke="#56B4E9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1076.0,758.0 L1600.0,758.0" fill="none" stroke="#ffffff" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1058.0,758.0 L1618.0,758.0" fill="none" stroke="#56B4E9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="235.0" y="465.0" width="26" height="66.0" rx="13.0" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
-<text x="248.0" y="554.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Prefetch</text>
-<rect x="405.0" y="465.0" width="26" height="66.0" rx="13.0" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
-<text x="418.0" y="554.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Fasterq dump</text>
-<rect x="575.0" y="465.0" width="26" height="66.0" rx="13.0" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
-<text x="588.0" y="444.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Fastplong</text>
-<circle cx="918.0" cy="368.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
-<text x="918.0" y="334.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Kraken</text>
-<circle cx="918.0" cy="628.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
-<text x="918.0" y="664.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Kraken2</text>
-<circle cx="1058.0" cy="628.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
-<text x="1058.0" y="664.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Bracken</text>
-<circle cx="918.0" cy="498.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
-<text x="918.0" y="534.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Kma resfinder</text>
-<circle cx="918.0" cy="238.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
-<text x="918.0" y="204.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Kma silva</text>
-<circle cx="918.0" cy="758.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
-<text x="918.0" y="794.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Assembly</text>
-<circle cx="1058.0" cy="758.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
-<text x="1058.0" y="724.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Rename</text>
-<circle cx="1198.0" cy="758.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
-<text x="1198.0" y="794.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Bbmap</text>
-<circle cx="1338.0" cy="758.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
-<text x="1338.0" y="794.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Samtools</text>
-<circle cx="1478.0" cy="758.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
-<text x="1478.0" y="794.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Jgi summarize</text>
-<circle cx="1618.0" cy="758.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
-<text x="1618.0" y="724.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Metabat2</text>
-<circle cx="1758.0" cy="758.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
-<text x="1758.0" y="724.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Checkm2</text>
-<circle cx="1898.0" cy="758.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
-<text x="1898.0" y="794.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Make drep fofn</text>
-<circle cx="2038.0" cy="758.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
-<text x="2038.0" y="724.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Drep</text>
-<circle cx="2178.0" cy="758.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
-<text x="2178.0" y="794.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Gtdb tk</text>
-<circle cx="673.0" cy="160.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
-<text x="673.0" y="126.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Nanoplot</text>
-<circle cx="1898.0" cy="836.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
-<text x="1898.0" y="872.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Drep quality table</text>
-<path d="M47.0,469.0 H80.0 L93.0,482.0 V527.0 H47.0 Z" fill="#ffffff" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M80.0,469.0 V482.0 H93.0" fill="none" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/>
-<rect x="42.0" y="496.0" width="56.0" height="18" rx="3" fill="#57606a"/>
-<text x="70.0" y="510.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">IN</text>
-<text x="70.0" y="440.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Input</text>
-<line x1="48" y1="901.3" x2="2208.5" y2="901.3" stroke="#d0d7de" stroke-width="1.5"/>
-<line x1="48" y1="937.3" x2="94" y2="937.3" stroke="#009E73" stroke-width="7" stroke-linecap="round"/>
-<text x="106.0" y="942.3" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Kraken</text>
-<line x1="180.52" y1="937.3" x2="226.52" y2="937.3" stroke="#E69F00" stroke-width="7" stroke-linecap="round"/>
-<text x="238.5" y="942.3" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Kraken2</text>
-<line x1="320.46000000000004" y1="937.3" x2="366.46000000000004" y2="937.3" stroke="#CC79A7" stroke-width="7" stroke-linecap="round"/>
-<text x="378.5" y="942.3" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Kma resfinder</text>
-<line x1="504.9200000000001" y1="937.3" x2="550.9200000000001" y2="937.3" stroke="#D55E00" stroke-width="7" stroke-linecap="round"/>
-<text x="562.9" y="942.3" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Kma silva</text>
-<line x1="659.7" y1="937.3" x2="705.7" y2="937.3" stroke="#56B4E9" stroke-width="7" stroke-linecap="round"/>
-<text x="717.7" y="942.3" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Assembly</text>
-<line x1="807.0600000000001" y1="937.3" x2="853.0600000000001" y2="937.3" stroke="#0072B2" stroke-width="7" stroke-linecap="round"/>
-<text x="865.1" y="942.3" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Nanoplot</text>
-<circle cx="964.4200000000001" cy="937.3" r="9" fill="#ffffff" stroke="#1f2328" stroke-width="3"/>
-<text x="981.4" y="942.3" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Step</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2416 714" width="2416" height="714">
+<rect width="2416" height="714" fill="#ffffff"/>
+<text x="48.0" y="56.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2328" text-anchor="start">Pipeline</text>
+<text x="48.0" y="84.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#59636e" text-anchor="start">Snakemake</text>
+<path d="M354.0,278.0 L354.0,247.0 Q354.0,225.0 376.0,225.0 L470.0,225.0" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1025.7,316.0 L1602.2,316.0" fill="none" stroke="#009E73" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1602.2,316.0 L2044.8,316.0" fill="none" stroke="#56B4E9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2044.8,316.0 L2324.8,316.0" fill="none" stroke="#0072B2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M48.0,341.0 L592.0,341.0 Q614.0,341.0 629.6,356.6 L807.4,534.4 Q823.0,550.0 845.0,550.0 L885.6,550.0" fill="none" stroke="#E69F00" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M48.0,331.0 L592.0,331.0 Q614.0,331.0 629.6,346.6 L739.4,456.4 Q755.0,472.0 777.0,472.0 L1061.3,472.0" fill="none" stroke="#E69F00" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M48.0,321.0 L592.0,321.0 Q614.0,321.0 629.6,336.6 L671.4,378.4 Q687.0,394.0 709.0,394.0 L1065.7,394.0 Q1087.7,394.0 1103.2,378.4 L1157.7,324.0" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M48.0,311.0 L610.5,311.0 Q614.0,311.0 616.5,313.5 L616.5,313.5 Q619.0,316.0 622.5,316.0 L1025.7,316.0" fill="none" stroke="#D55E00" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M48.0,301.0 L592.0,301.0 Q614.0,301.0 629.6,285.4 L661.4,253.6 Q677.0,238.0 699.0,238.0 L885.6,238.0" fill="none" stroke="#CC79A7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M48.0,291.0 L592.0,291.0 Q614.0,291.0 629.6,275.4 L729.4,175.6 Q745.0,160.0 767.0,160.0 L885.6,160.0" fill="none" stroke="#CC79A7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M48.0,321.0 L592.0,321.0 Q614.0,321.0 629.6,336.6 L671.4,378.4 Q687.0,394.0 709.0,394.0 L1065.7,394.0 Q1087.7,394.0 1103.2,378.4 L1157.7,324.0" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1820.2,238.0 L1944.8,238.0 Q1966.8,238.0 1982.3,253.6 L2036.8,308.0" fill="none" stroke="#ffffff" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1742.2,316.0 L1804.6,253.6 Q1820.2,238.0 1842.2,238.0 L1944.8,238.0 Q1966.8,238.0 1982.3,253.6 L2036.8,308.0" fill="none" stroke="#56B4E9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="171.0" y="278.0" width="26" height="76.0" rx="13.0" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="184.0" y="377.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Download reads</text>
+<text x="184.0" y="394.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">prefetch · SRA accession IDs</text>
+<rect x="341.0" y="278.0" width="26" height="76.0" rx="13.0" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="354.0" y="377.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">FASTQ conversion</text>
+<text x="354.0" y="394.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">fasterq-dump</text>
+<rect x="511.0" y="278.0" width="26" height="76.0" rx="13.0" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="524.0" y="377.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Trimming &amp; filtering</text>
+<text x="524.0" y="394.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">fastplong</text>
+<circle cx="885.6" cy="550.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="885.6" y="586.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Read classification</text>
+<text x="885.6" y="603.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">Kraken</text>
+<circle cx="885.6" cy="472.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="885.6" y="508.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Read classification</text>
+<text x="885.6" y="525.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">Kraken2</text>
+<circle cx="1061.3" cy="472.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1061.3" y="508.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Abundance estimation</text>
+<text x="1061.3" y="525.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">Bracken</text>
+<circle cx="885.6" cy="238.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="885.6" y="204.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">AMR gene counts</text>
+<text x="885.6" y="221.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">KMA · ResFinder</text>
+<circle cx="885.6" cy="160.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="885.6" y="126.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">rRNA gene counts</text>
+<text x="885.6" y="143.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">KMA · SILVA</text>
+<circle cx="885.6" cy="316.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="885.6" y="352.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Assembly</text>
+<text x="885.6" y="369.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">metaMDBG</text>
+<circle cx="1025.7" cy="316.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1025.7" y="282.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Contig filtering</text>
+<text x="1025.7" y="299.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">BBMap rename.sh · ≥1 kb</text>
+<circle cx="470.0" cy="225.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="470.0" y="191.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Read QC</text>
+<text x="470.0" y="208.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">NanoPlot</text>
+<circle cx="1165.7" cy="316.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1165.7" y="282.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Read mapping</text>
+<text x="1165.7" y="299.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">minimap2</text>
+<circle cx="1305.7" cy="316.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1305.7" y="352.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">BAM sorting</text>
+<text x="1305.7" y="369.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">samtools</text>
+<circle cx="1462.2" cy="316.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1462.2" y="352.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Contig depth</text>
+<text x="1462.2" y="369.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">jgi_summarize_bam_contig_depths</text>
+<circle cx="1602.2" cy="316.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1602.2" y="282.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Binning</text>
+<text x="1602.2" y="299.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">MetaBAT2</text>
+<circle cx="1742.2" cy="316.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1742.2" y="352.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Completeness &amp; contamination</text>
+<text x="1742.2" y="369.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">CheckM2</text>
+<circle cx="1904.8" cy="316.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1904.8" y="352.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Bin list</text>
+<text x="1904.8" y="369.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">bash</text>
+<circle cx="2044.8" cy="316.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="2044.8" y="352.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Dereplication</text>
+<text x="2044.8" y="369.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">dRep</text>
+<circle cx="1882.2" cy="238.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="1882.2" y="204.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Quality table</text>
+<text x="1882.2" y="221.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">Python</text>
+<circle cx="2184.8" cy="316.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="2184.8" y="352.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Classification</text>
+<text x="2184.8" y="369.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">GTDB-Tk classify_wf</text>
+<circle cx="2324.8" cy="316.0" r="11" fill="#ffffff" stroke="#1f2328" stroke-width="3.2"/>
+<text x="2324.8" y="352.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">Phylogeny</text>
+<text x="2324.8" y="369.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">GTDB-Tk infer</text>
+<path d="M344.1,281.1 L291.0,228.0" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 4" stroke-linecap="round"/>
+<path d="M241.0,172.0 H274.0 L287.0,185.0 V230.0 H241.0 Z" fill="#ffffff" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M274.0,172.0 V185.0 H287.0" fill="none" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="236.0" y="199.0" width="56.0" height="18" rx="3" fill="#57606a"/>
+<text x="264.0" y="213.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">FASTQ</text>
+<text x="230.0" y="205.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="end">PacBio</text>
+<text x="230.0" y="221.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="end">HiFi reads</text>
+<line x1="48" y1="631.8" x2="2367.8" y2="631.8" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="48" y1="667.8" x2="94" y2="667.8" stroke="#000000" stroke-width="7" stroke-linecap="round"/>
+<text x="106.0" y="672.8" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Trimming &amp; QC</text>
+<line x1="232.46" y1="667.8" x2="278.46000000000004" y2="667.8" stroke="#E69F00" stroke-width="7" stroke-linecap="round"/>
+<text x="290.5" y="672.8" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">K-mers &amp; mapping</text>
+<line x1="439.18" y1="667.8" x2="485.18" y2="667.8" stroke="#CC79A7" stroke-width="7" stroke-linecap="round"/>
+<text x="497.2" y="672.8" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Alignment &amp; fragment counts</text>
+<line x1="727.52" y1="667.8" x2="773.52" y2="667.8" stroke="#D55E00" stroke-width="7" stroke-linecap="round"/>
+<text x="785.5" y="672.8" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Assembly</text>
+<line x1="874.88" y1="667.8" x2="920.88" y2="667.8" stroke="#009E73" stroke-width="7" stroke-linecap="round"/>
+<text x="932.9" y="672.8" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Binning</text>
+<line x1="1014.8199999999999" y1="667.8" x2="1060.82" y2="667.8" stroke="#56B4E9" stroke-width="7" stroke-linecap="round"/>
+<text x="1072.8" y="672.8" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Binning QC</text>
+<line x1="1177.02" y1="667.8" x2="1223.02" y2="667.8" stroke="#0072B2" stroke-width="7" stroke-linecap="round"/>
+<text x="1235.0" y="672.8" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Taxonomy</text>
+<circle cx="1334.38" cy="667.8" r="9" fill="#ffffff" stroke="#1f2328" stroke-width="3"/>
+<text x="1351.4" y="672.8" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start">Step</text>
 </svg>
