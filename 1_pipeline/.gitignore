@@ -10,6 +10,7 @@ results/checkm/protein_files/
 results/drep/data/
 results/drep/dereplicated_genomes/
 results/fastplong/*.fastq.gz
+results/gtdbtk_infer/infer/intermediate_results/
 results/metabat2/*/*.fa
 snakemake.*log
 tmp/
