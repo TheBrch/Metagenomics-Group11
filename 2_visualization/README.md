@@ -38,3 +38,4 @@ Tables in `tables/` hold the numbers behind each figure; `genomes_gtdb.csv` list
 - The low-DO samples have about 20 times more sequencing data (52-60 Gbp vs 2.6-3.4 Gbp), so differences may reflect depth and not only oxygen. Only 2 low-DO and 3 high-DO samples: no statistical tests.
 - "Novel" means no species or genus name in GTDB-Tk; it is not proof of a new species.
 - "Found in" comes from dRep clusters (95% ANI) of bins with >=50% completeness and <10% contamination.
+- Taxonomy: GTDB-Tk with GTDB release R220.Í
