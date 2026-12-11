@@ -10,7 +10,7 @@ suppressPackageStartupMessages({library(dplyr); library(tidyr); library(ggplot2)
 
 # ---- paths (script folder; override output folder with env var G11_OUT for testing)
 args <- commandArgs(FALSE); f <- sub("^--file=", "", args[grep("^--file=", args)])
-HERE <- if (length(f)) dirname(normalizePath(f)) else getwd()
+HERE <- if (exists("snakemake")) dirname(snakemake@scriptdir) else if (length(f)) dirname(dirname(normalizePath(f))) else getwd()
 RES  <- file.path(HERE, "..", "1_pipeline", "results")
 OUT  <- Sys.getenv("G11_OUT", HERE)
 FIG <- file.path(OUT, "figures"); TAB <- file.path(OUT, "tables")
@@ -19,7 +19,7 @@ dir.create(FIG, showWarnings = FALSE, recursive = TRUE); dir.create(TAB, showWar
 # ---- sample labels: matched to the SRA titles of BioProject PRJNA1333415 by read count
 SAMPLES <- c("SRR35571890", "SRR35571891", "SRR35571892", "SRR35571893", "SRR35571894")
 COND <- c(SRR35571890 = "Low", SRR35571891 = "Low", SRR35571892 = "High", SRR35571893 = "High", SRR35571894 = "High")
-source(file.path(HERE, "colors.R"))
+source(file.path(HERE, "scripts", "colors.R"))
 COLS <- unname(CL[COND[SAMPLES]])
 LAB <- setNames(paste0(COND[SAMPLES], " O2 (", substring(SAMPLES, 9, 11), ")"), SAMPLES)
 XL <- sub(" O2", "\nO2", unname(LAB))

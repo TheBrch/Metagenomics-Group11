@@ -1,0 +1,59 @@
+VISUALIZE_FIGURES = [
+    "AMR_ALR_by_class",
+    "AMR_ALR_total",
+    "AMR_CLR_PCA",
+    "Kraken2_phyla",
+    "SILVA_genus_CLR_PCA",
+    "SILVA_phyla",
+    "SILVA_top_genera",
+    "bins_completeness_vs_contamination",
+    "bins_quality",
+    "genomes_named_vs_novel",
+    "genomes_overlap_by_phylum",
+]
+
+
+rule all:
+    input:
+        expand("figures/{f}.png", f=VISUALIZE_FIGURES),
+        expand(
+            "figures/{f}.{ext}",
+            f=["tree_ggtree", "paper_comparison", "qc_reads"],
+            ext=["png", "pdf"],
+        ),
+
+
+rule visualize:
+    output:
+        expand("figures/{f}.png", f=VISUALIZE_FIGURES),
+        "tables/genomes_gtdb.csv",
+        "tables/sample_summary.csv",
+    script:
+        "scripts/visualize.R"
+
+
+rule tree:
+    input:
+        genomes="tables/genomes_gtdb.csv",
+    output:
+        expand("figures/tree_ggtree.{ext}", ext=["png", "pdf"]),
+    script:
+        "scripts/tree.R"
+
+
+rule paper_comparison:
+    input:
+        genomes="tables/genomes_gtdb.csv",
+    output:
+        expand("figures/paper_comparison.{ext}", ext=["png", "pdf"]),
+    script:
+        "scripts/paper_comparison.R"
+
+
+rule qc_reads:
+    input:
+        samples="tables/sample_summary.csv",
+    output:
+        expand("figures/qc_reads.{ext}", ext=["png", "pdf"]),
+    script:
+        "scripts/qc_reads.R"

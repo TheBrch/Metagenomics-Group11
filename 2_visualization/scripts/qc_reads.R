@@ -8,7 +8,7 @@ suppressPackageStartupMessages({
   library("patchwork")
   library("here")
 })
-source(here("2_visualization", "colors.R"))
+source(here("2_visualization", "scripts", "colors.R"))
 
 
 # Loading data
