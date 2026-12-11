@@ -3,12 +3,10 @@
 
 # Loading packages
 suppressPackageStartupMessages({
+  library("tidyverse")
   library("ape")
   library("ggtree")
-  library("ggplot2")
   library("ggnewscale")
-  library("dplyr")
-  library("purrr")
   library("here")
 })
 source(here("2_visualization", "colors.R"))

@@ -4,9 +4,8 @@
 
 # Loading packages
 suppressPackageStartupMessages({
+  library("tidyverse")
   library("readxl")
-  library("dplyr")
-  library("ggplot2")
   library("here")
 })
 source(here("2_visualization", "colors.R"))
