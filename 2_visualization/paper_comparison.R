@@ -12,8 +12,20 @@ source(here("2_visualization", "colors.R"))
 
 
 # Loading data
-paper <- here("2_visualization", "data", "LACSD_MAGs_Characteristics.xlsx") |>
-  read_excel(sheet = "LACSD_MAGS")
+paper_path <- here("2_visualization", "data", "LACSD_MAGs_Characteristics.xlsx")
+paper_url <- "https://figshare.com/ndownloader/files/59183915"
+download_paper <- insistently(
+  function() {
+    download.file(paper_url, paper_path, mode = "wb")
+    stopifnot(file.size(paper_path) > 0)
+  },
+  rate = rate_delay(5, max_times = 3)
+)
+
+if (!isTRUE(file.size(paper_path) > 0)) {
+  download_paper()
+}
+paper <- read_excel(paper_path, sheet = "LACSD_MAGS")
 genomes <- here("2_visualization", "tables", "genomes_gtdb.csv") |>
   read.csv() |>
   filter(Completeness >= 75)
