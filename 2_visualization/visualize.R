@@ -19,12 +19,11 @@ dir.create(FIG, showWarnings = FALSE, recursive = TRUE); dir.create(TAB, showWar
 # ---- sample labels: matched to the SRA titles of BioProject PRJNA1333415 by read count
 SAMPLES <- c("SRR35571890", "SRR35571891", "SRR35571892", "SRR35571893", "SRR35571894")
 COND <- c(SRR35571890 = "Low", SRR35571891 = "Low", SRR35571892 = "High", SRR35571893 = "High", SRR35571894 = "High")
-CL <- c(Low = "#2a78d6", High = "#eb6834")
+source(file.path(HERE, "colors.R"))
 COLS <- unname(CL[COND[SAMPLES]])
 SHADES <- c("#104281", "#6fa8ea", "#eb6834", "#f2a077", "#b34a1a")
 LAB <- setNames(paste0(COND[SAMPLES], " O2 (", substring(SAMPLES, 9, 11), ")"), SAMPLES)
 XL <- sub(" O2", "\nO2", unname(LAB))
-PAL <- c("#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4", "#008300", "#7a5af8", "#c24d86", "#bbbbb5")
 
 theme_set(theme_classic(base_size = 13) + theme(plot.title = element_text(hjust = 0.5, size = 13)))
 save <- function(p, name, w, h) ggsave(file.path(FIG, name), p, width = w, height = h, dpi = 300, bg = "white")
