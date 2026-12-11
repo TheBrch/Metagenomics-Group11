@@ -188,7 +188,8 @@ p <- ggplot(dl, aes(x, n, fill = quality)) +
   geom_col(position = position_stack(reverse = TRUE), colour = "white", width = 0.65) +
   geom_text(data = d, aes(x, tot + 15, label = tot), inherit.aes = FALSE, vjust = 0) +
   scale_fill_manual(values = setNames(c("#104281", "#2a78d6", "#9ec5f4"), levels(dl$quality))) +
-  labs(x = NULL, y = "Number of bins", title = "Bin quality (CheckM2)", fill = NULL)
+  labs(x = NULL, y = "Number of bins", title = "Bin quality (CheckM2)", fill = NULL) +
+  theme(legend.position = "inside", legend.position.inside = c(0.98, 0.98), legend.justification = c(1, 1))
 save(p, "bins_quality.png", 7.5, 4.8)
 
 dd <- q %>% filter(oxygen %in% c("High", "Low")) %>%
