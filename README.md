@@ -52,5 +52,5 @@ See [2_visualization/README.md](2_visualization/README.md) for every figure.
 Run it from `2_visualization/` (Snakemake 8.20.5, R with the packages in `requirements_R.txt`):
 
 ```bash
-snakemake -c1
+snakemake -c all
 ```

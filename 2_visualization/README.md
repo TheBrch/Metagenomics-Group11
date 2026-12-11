@@ -13,7 +13,7 @@ The condition of each sample was matched to the SRA titles of BioProject PRJNA13
 
 ```bash
 Rscript -e 'install.packages("BiocManager"); BiocManager::install(readLines("2_visualization/requirements_R.txt"))'   # once; ggtree is on Bioconductor
-cd 2_visualization && snakemake -c1   # all figures, reruns only what changed; one script: Rscript 2_visualization/scripts/visualize.R
+cd 2_visualization && snakemake -c all   # all figures, reruns only what changed; one script: Rscript 2_visualization/scripts/visualize.R
 ```
 
 `python_version/visualize.py` is the first Python version of the same analysis. It gives identical numbers (every table was compared with the R output), but the R script is the one used for the poster figures. Output folder of the R script can be changed with the environment variable `G11_OUT`.
