@@ -225,7 +225,7 @@ d <- ov; d$phylum <- factor(rownames(ov), levels = rev(rownames(ov)))
 dl <- pivot_longer(d, c(Low, Both, High), names_to = "k", values_to = "v") %>%
   mutate(k = factor(c(Low = "Low O2 only", Both = "Both", High = "High O2 only")[k], levels = c("Low O2 only", "Both", "High O2 only")))
 p <- ggplot(dl, aes(phylum, v, fill = k)) + geom_col(position = position_stack(reverse = TRUE), colour = "white") + coord_flip() +
-  scale_fill_manual(values = setNames(c(CL[["Low"]], "#7a5af8", CL[["High"]]), levels(dl$k))) +
+  scale_fill_manual(values = setNames(unname(CL[c("Low", "Both", "High")]), levels(dl$k))) +
   labs(x = NULL, y = "Genome clusters (species level, 95% ANI)", title = "Phyla: clusters found in Low, High or both", fill = NULL)
 save(p, "genomes_overlap_by_phylum.png", 8.5, 5)
 
