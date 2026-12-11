@@ -7,7 +7,7 @@ Analysis of long-read (PacBio HiFi)
 The project has three parts:
 
 1. [Analysis pipeline](#1-pipeline)
-2. Data visualization (WIP)
+2. [Data visualization](#2-data-visualization)
 3. Final poster (WIP)
 
 ## 1. Pipeline
@@ -39,4 +39,18 @@ Download the `large_files.tar.gz.part*` files into the repository root, then:
 ```bash
 cat large_files.tar.gz.part* | tar -xzpf -
 sha256sum -c 1_pipeline/results/large_files.sha256
+```
+
+## 2. Data visualization
+
+![Circular GTDB-Tk tree of the bacterial genomes, coloured by phylum](2_visualization/figures/tree_ggtree.png)
+
+R scripts that turn the pipeline results into the poster figures and tables:
+read QC, community composition, AMR abundance, bin quality, taxonomy, the genome tree and a comparison with the paper's genomes.
+See [2_visualization/README.md](2_visualization/README.md) for every figure.
+
+Run it from `2_visualization/` (Snakemake 8.20.5, R with the packages in `requirements_R.txt`):
+
+```bash
+snakemake -c1
 ```
