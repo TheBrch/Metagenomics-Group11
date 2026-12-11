@@ -21,7 +21,6 @@ SAMPLES <- c("SRR35571890", "SRR35571891", "SRR35571892", "SRR35571893", "SRR355
 COND <- c(SRR35571890 = "Low", SRR35571891 = "Low", SRR35571892 = "High", SRR35571893 = "High", SRR35571894 = "High")
 source(file.path(HERE, "colors.R"))
 COLS <- unname(CL[COND[SAMPLES]])
-SHADES <- c("#104281", "#6fa8ea", "#eb6834", "#f2a077", "#b34a1a")
 LAB <- setNames(paste0(COND[SAMPLES], " O2 (", substring(SAMPLES, 9, 11), ")"), SAMPLES)
 XL <- sub(" O2", "\nO2", unname(LAB))
 
