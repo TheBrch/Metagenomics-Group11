@@ -2,3 +2,11 @@ dplyr
 tidyr
 ggplot2
 stringr
+tidyverse
+ape
+ggtree
+ggnewscale
+patchwork
+here
+readxl
+jsonlite
