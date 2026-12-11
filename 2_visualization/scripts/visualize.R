@@ -148,7 +148,10 @@ Gp <- 100 * sweep(Ge, 2, colSums(Ge), "/")
 tg <- names(sort(rowMeans(Gp), decreasing = TRUE))[1:12]
 d <- as.data.frame(Gp[tg, ]); d$genus <- factor(tg, levels = rev(tg))
 d <- pivot_longer(d, all_of(SAMPLES), names_to = "s", values_to = "v") %>% mutate(s = factor(LAB[s], levels = unname(LAB)))
+latin <- function(x) parse(text = ifelse(grepl("^[A-Z][a-z]+$", x), sprintf('italic("%s")', x),   # placeholders (OLB12) stay upright
+  ifelse(startsWith(x, "Candidatus "), sprintf('italic("Candidatus")*" %s"', sub("^Candidatus ", "", x)), sprintf('"%s"', x))))
 p <- ggplot(d, aes(genus, v, fill = s)) + geom_col(position = position_dodge(width = 0.8), width = 0.8) + coord_flip() +
+  scale_x_discrete(labels = latin) +
   scale_fill_manual(values = setNames(SHADES, unname(LAB))) +
   labs(x = NULL, y = "% of named-genus fragments", title = "Top 12 genera (KMA + SILVA)", fill = NULL) +
   theme(axis.text.y = element_text(size = 10), legend.text = element_text(size = 9))
